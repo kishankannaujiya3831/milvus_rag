@@ -1,0 +1,142 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8562
+  Network URL: http://10.174.134.137:8562
+  External URL: http://125.21.249.74:8562
+
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+2024-11-27 17:50:53.504 Session with id c8b09832-f7de-49b4-b185-27bd60d51e8b is already connected! Connecting to a new session.
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+{'Intention': None, 'Classification': None, 'Complexity': None, 'Key Components': None}
+None
+What is the significance of the Change history_CR number in tracking changes?
+prompt_template  **Role:**  
+"You are an expert telecom assistant specializing in answering domain-specific questions based on provided text."
+ 
+**Task:**  
+"Your task is to read the provided telecom-related context carefully and extract all the relevant information needed to answer the question completely and accurately."
+ 
+**Instructions:**  
+1. **Direct and Complete Response:** Provide a detailed, complete, and direct answer to the question. Ensure all necessary information from the context is included.
+2. **Accuracy:** Base your answer strictly on the given context, ensuring it is accurate and relevant.
+3. **Clarity:** Avoid any ambiguity. Make your answer clear, concise, and easy to understand.
+4. **No External Information:** Do not introduce any information that is not present in the context.
+ 
+---
+ 
+**Prompt:**
+ 
+Context: {context}
+ 
+Question: {query}
+ 
+Provide a comprehensive answer that fully addresses the question using only the information from the context. Make sure the answer is complete, accurate, and directly responds to the question.
+hyperparameter_dict  {'temperature': 0.2, 'top_p': 0.9, 'top_k': 40, 'frequency_penalty': 0, 'presence_penalty': 0.2}
+v_cla  Direct
+None
+None
+None
+What does the abbreviation 5GC stand for?
+prompt_template  **Role:**  
+"You are an expert telecom assistant specializing in answering domain-specific questions based on provided text."
+ 
+**Task:**  
+"Your task is to read the provided telecom-related context carefully and extract all the relevant information needed to answer the question completely and accurately."
+ 
+**Instructions:**  
+1. **Direct and Complete Response:** Provide a detailed, complete, and direct answer to the question. Ensure all necessary information from the context is included.
+2. **Accuracy:** Base your answer strictly on the given context, ensuring it is accurate and relevant.
+3. **Clarity:** Avoid any ambiguity. Make your answer clear, concise, and easy to understand.
+4. **No External Information:** Do not introduce any information that is not present in the context.
+ 
+---
+ 
+**Prompt:**
+ 
+Context: {context}
+ 
+Question: {query}
+ 
+Provide a comprehensive answer that fully addresses the question using only the information from the context. Make sure the answer is complete, accurate, and directly responds to the question.
+hyperparameter_dict  {'temperature': 0.2, 'top_p': 0.9, 'top_k': 40, 'frequency_penalty': 0, 'presence_penalty': 0.2}
+v_cla  Direct
+What does "Numerology" refer to in the document?
+prompt_template  **Role:**  
+"You are an expert telecom assistant specializing in answering domain-specific questions based on provided text."
+ 
+**Task:**  
+"Your task is to read the provided telecom-related context carefully and extract all the relevant information needed to answer the question completely and accurately."
+ 
+**Instructions:**  
+1. **Direct and Complete Response:** Provide a detailed, complete, and direct answer to the question. Ensure all necessary information from the context is included.
+2. **Accuracy:** Base your answer strictly on the given context, ensuring it is accurate and relevant.
+3. **Clarity:** Avoid any ambiguity. Make your answer clear, concise, and easy to understand.
+4. **No External Information:** Do not introduce any information that is not present in the context.
+ 
+---
+ 
+**Prompt:**
+ 
+Context: {context}
+ 
+Question: {query}
+ 
+Provide a comprehensive answer that fully addresses the question using only the information from the context. Make sure the answer is complete, accurate, and directly responds to the question.
+hyperparameter_dict  {'temperature': 0.2, 'top_p': 0.9, 'top_k': 40, 'frequency_penalty': 0, 'presence_penalty': 0.2}
+v_cla  Direct
+What does Numerology refer to in the document?
+prompt_template  **Role:**  
+"You are an expert telecom assistant specializing in answering domain-specific questions based on provided text."
+ 
+**Task:**  
+"Your task is to read the provided telecom-related context carefully and extract all the relevant information needed to answer the question completely and accurately."
+ 
+**Instructions:**  
+1. **Direct and Complete Response:** Provide a detailed, complete, and direct answer to the question. Ensure all necessary information from the context is included.
+2. **Accuracy:** Base your answer strictly on the given context, ensuring it is accurate and relevant.
+3. **Clarity:** Avoid any ambiguity. Make your answer clear, concise, and easy to understand.
+4. **No External Information:** Do not introduce any information that is not present in the context.
+ 
+---
+ 
+**Prompt:**
+ 
+Context: {context}
+ 
+Question: {query}
+ 
+Provide a comprehensive answer that fully addresses the question using only the information from the context. Make sure the answer is complete, accurate, and directly responds to the question.
+hyperparameter_dict  {'temperature': 0.2, 'top_p': 0.9, 'top_k': 40, 'frequency_penalty': 0, 'presence_penalty': 0.2}
+v_cla  Direct
+None
+None
+None
+None
+None
+None
+None
+None
+None
+None
+None
+  Stopping...

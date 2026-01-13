@@ -1,0 +1,167 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8546
+  Network URL: http://10.174.134.137:8546
+  External URL: http://125.21.249.74:8546
+
+2024-09-24 14:13:24.015 Uncaught app exception
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 589, in _run_script
+    exec(code, module.__dict__)
+  File "/home/EKRAUMJ/milvus_rag/parent_heading_rewriting_append_v5/parent_heading_rewriting_append_v5.py", line 18, in <module>
+    from cns_llm_api import get_response_from_llama3, get_rewritten_query
+  File "/home/EKRAUMJ/milvus_rag/cns_llm_api.py", line 3, in <module>
+    from prompt_template import queryExpansionTemplate
+ImportError: cannot import name 'queryExpansionTemplate' from 'prompt_template' (/home/EKRAUMJ/milvus_rag/prompt_template.py)
+2024-09-24 14:13:24.188 Uncaught app exception
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 589, in _run_script
+    exec(code, module.__dict__)
+  File "/home/EKRAUMJ/milvus_rag/parent_heading_rewriting_append_v5/parent_heading_rewriting_append_v5.py", line 18, in <module>
+    from cns_llm_api import get_response_from_llama3, get_rewritten_query
+  File "/home/EKRAUMJ/milvus_rag/cns_llm_api.py", line 3, in <module>
+    from prompt_template import queryExpansionTemplate
+ImportError: cannot import name 'queryExpansionTemplate' from 'prompt_template' (/home/EKRAUMJ/milvus_rag/prompt_template.py)
+2024-09-24 14:13:25.326 Uncaught app exception
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 589, in _run_script
+    exec(code, module.__dict__)
+  File "/home/EKRAUMJ/milvus_rag/parent_heading_rewriting_append_v5/parent_heading_rewriting_append_v5.py", line 18, in <module>
+    from cns_llm_api import get_response_from_llama3, get_rewritten_query
+  File "/home/EKRAUMJ/milvus_rag/cns_llm_api.py", line 3, in <module>
+    from prompt_template import queryExpansionTemplate
+ImportError: cannot import name 'queryExpansionTemplate' from 'prompt_template' (/home/EKRAUMJ/milvus_rag/prompt_template.py)
+2024-09-24 14:14:16.556 Uncaught app exception
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 589, in _run_script
+    exec(code, module.__dict__)
+  File "/home/EKRAUMJ/milvus_rag/parent_heading_rewriting_append_v5/parent_heading_rewriting_append_v5.py", line 18, in <module>
+    from cns_llm_api import get_response_from_llama3, get_rewritten_query
+  File "/home/EKRAUMJ/milvus_rag/cns_llm_api.py", line 3
+    from prompt_template import 
+                                ^
+SyntaxError: invalid syntax
+Overriding of current TracerProvider is not allowed
+2024-09-24 14:14:31.979 Uncaught app exception
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 589, in _run_script
+    exec(code, module.__dict__)
+  File "/home/EKRAUMJ/milvus_rag/parent_heading_rewriting_append_v5/parent_heading_rewriting_append_v5.py", line 122, in <module>
+    result = prompt_fun(prompt)
+NameError: name 'prompt_fun' is not defined
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+None
+what is 5g?
+None
+what is 5g?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context and query, here's a comprehensive answer:
+
+**Answer:** 5G refers to the fifth generation of wireless mobile telecommunications technology, which offers significantly faster data speeds, lower latency, and greater connectivity compared to its predecessors (4G). In the context of mobility and traffic management, 5G is designed to optimize user experience by efficiently managing network resources, handling increased traffic demands, and providing seamless handovers between different networks.
+
+This answer synthesizes relevant information from multiple documents, including:
+
+* The overview on 5G mobility and traffic management
+* Mechanisms for interworking solutions (Table 48)
+* Solutions for the 5G_ HO_Go strategy
+
+**Citation:** This answer is supported by Section [insert section number] of the provided documentation.
+
+Please note that this answer focuses on the core concepts of 5G, its purpose in mobility and traffic management, and its relationship to previous generations (4G).
+printing LLM API Response Done
+None
+None
+None
+What is the difference between Tuning and Optimization services for VoNR?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The main difference between Tuning and Optimization services for VoNR (Voice over New Radio) is that Tuning focuses on achieving high performance of 5G network during the pre-launch phase, ensuring new commercial 5G voice customers achieve a high level of performance with minimal impact to legacy VoLTE usage. On the other hand, Optimization targets improving network performance and reducing latency, packet loss, and jitter, while also considering Voice and MBB strategies.
+printing LLM API Response Done
+What is the typical overhead on ESS DL due to the above and CRS rate matching in non-MBSFN subframes?
+
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Typical overhead on ESS DL is around 30-35%.
+printing LLM API Response Done
+None
+None
+None
+I have a scenario with poor CQ! = 10 , Rsrp = -120 and is bieng served by cell which is 4.5 KM away. I have a near by cell whihc is 1.2 km away as well.
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the given information, the issue is likely caused by own_cell due to no_traffic, which was verified using AVG_RRC_CONN_USERS. Additionally, site_infrastructure could be a secondary cause. The swap_sector check revealed that there were 0 users at the cell, and this detail was confirmed using KPI AVG_RRC_CONN_USERS.
+printing LLM API Response Done
+I have a scenario with poor CQ! = 10 , Rsrp = -120 and is bieng served by cell which is 4.5 KM away. I have a near by cell whihc is 1.2 km away as well.
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on your scenario, I would say that the primary cause of this issue is likely due to "own_cell" (i.e., the cell serving the user), with a secondary factor related to site infrastructure (specifically, no traffic). The check conducted revealed that there were 0 users at the cell, which was verified using the KPI AVG_RRC_CONN_USERS.
+printing LLM API Response Done
+hI have a scenario with poor CQ! = 10 , Rsrp = -120 and is bieng served by cell which is 4.5 KM away. I have a near by cell whihc is 1.2 km away as well. Based on this scenario provide recommendations based on provided documents only
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided scenario, I recommend checking for the following issues:
+
+* IRAT HO KPIs are degraded due to poor CQ! = 10.
+* Timing advance overshooting may occur due to average location of users (90th percentile of TA) being greater than or equal to ovshooting_factor times the theoretical radius of the cell as defined by ta_sitearea_dist, considering the serving area and cell configuration.
+* Inter-frequency mobility might be too late, as the value of parameters actIfHo and actRsrqInterFreqMobility from MO lnbtsParameters threshold3InterFreq, threshold3aInterFreq, hysThreshold3InterFreq, offsetFreqInter, threshold3RsrqInterFreq, threshold3aRsrqInterFreq, hysThreshold3RsrqInterFreq, measQuantInterFreq, a3OffsetRsrpInterFreq, hysA3OffsetRsrpInterFreq, a3OffsetRsrqInterFreq, and hysA3OffsetRsrqInterFreq from MO lnhoif might be set higher than those in the neighbors in the serving area.
+
+These checks are based on RCA (Root Cause Analysis) and IRAT HO KPIs degradation, which is related to topology information. Additionally, user settings such as thr_overlap, max_dist, thr_perfkpis, isolated_distm, isolation_nb_hours, ovshooting_factor, ta_sitearea_dist, and thr_hours_degraded should be reviewed.
+
+Recommendations:
+
+1. Check IRAT HO KPIs degradation.
+2. Verify timing advance overshooting.
+3. Investigate inter-frequency mobility too late.
+4. Review user settings for overlapping, poor radio conditions at cell edge or underlay band deployment.
+5. Consider RCA verifications to identify potential issues related to cell configuration and serving area.
+
+These recommendations are based solely on the provided documents.
+printing LLM API Response Done
+None
+None
+None
+None
+None
+None
+  Stopping...

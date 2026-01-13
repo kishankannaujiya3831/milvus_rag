@@ -1,0 +1,26 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8540
+  Network URL: http://10.174.134.137:8540
+  External URL: http://125.21.249.74:8540
+
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+None
+None
+what is 5g?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context, 5G refers to a new generation of wireless technology that unlocks new sources of spectrum in both mid-band and high-band radio frequencies. It uses a global standard for the air interface called New Radio (NR) defined by the 3GPP organization.
+
+In summary, 5G is a next-generation wireless technology that offers unprecedented peak rates, low latency, and improved coverage through its different frequency bands: Low band, Mid-band, and High-band or millimeter wave.
+printing LLM API Response Done
+Eval Part
+  Stopping...

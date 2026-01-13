@@ -1,0 +1,340 @@
+,0
+0,"The main factor contributing to network degradation in 5G is the interference from overlapping frequencies.
+
+NG-RAN enables seamless mobility for UEs during handovers by establishing a downlink forwarding tunnel for each PDU session, which allows for the transfer of QoS flows between the source and target NG-RAN nodes. This ensures that the UE can maintain continuous connectivity even when switching between different networks. Additionally, NG-RAN provides mechanisms such as Too Late Inter-system Handover detection to prevent network degradation caused by handovers."
+1,"The Physical Layer plays a crucial role in ensuring robust NR (New Radio) communication by performing various tasks that enable reliable data transmission between the User Equipment (UE) and the gNB (gigahertz NodeB). Some of these key roles include:
+
+1. **Transport Channel Processing**: The Physical Layer offers transport channels to the MAC sublayer, which are then used for logical channel allocation. This process ensures that data is transmitted efficiently and reliably.
+
+2. **Logical Channel Mapping**: The Physical Layer maps logical channels to RLC (Radio Link Control) channels, ensuring that data is properly segmented and reassembled at the receiving end.
+
+3. **Code Block Segmentation and CRC Attachment**: The Physical Layer performs code block segmentation and attaches CRCs (Cyclic Redundancy Checks) to ensure error detection and correction.
+
+4. **Channel Coding**: The Physical Layer applies LDPC coding to enhance channel reliability, which is essential for robust NR communication.
+
+5. **Physical-Layer Hybrid-ARQ Processing**: This process involves the use of hybrid automatic repeat request (HARQ) techniques to improve error correction and retransmission efficiency.
+
+6. **Rate Matching and Scrambling**: The Physical Layer performs rate matching and scrambling to ensure that data is transmitted efficiently and securely.
+
+7. **Modulation and Layer Mapping**: The Physical Layer maps data to assigned resources and antenna ports, utilizing various modulation schemes (π/2 BPSK, QPSK, 16QAM, 64QAM, and 256QAM) to optimize transmission efficiency.
+
+8. **Demodulation Reference Signal Transmission**: The UE transmits demodulation reference signals on each layer on each frequency hop in which the PUSCH is transmitted, aiding receiver phase tracking.
+
+9. **Uplink Physical Layer Model**: The UL-SCH physical layer model is described in TS 38.202 [20], providing a detailed understanding of uplink transmission processes.
+
+10. **Configured Grant Uplink Control Information (CG-UCI) Transmission**: In configured grants operation with shared spectrum channel access, the CG-UCI can be transmitted in PUSCH scheduled by configured uplink grant, ensuring efficient use of resources.
+
+In summary, the Physical Layer plays a vital role in ensuring robust NR communication by performing various tasks that guarantee reliable data transmission between the UE and gNB."
+2,"### **Introduction:**  
+Paging optimization is crucial in NR networks to minimize false alarms and reduce power consumption.
+
+### **Chain of Thought (Reasoning Steps)**:  
+
+1.  The context highlights the importance of paging optimization for UEs in RRC_IDLE, RRC_INACTIVE, and RRC_CONNECTED states.
+2.  It explains how the Paging Attempt Count is increased with each new attempt to prevent false alarms and reduce power consumption.
+3.  Additionally, it discusses the use of DRX cycles to minimize continuous monitoring of paging channels.
+
+### **Conclusion:**  
+Paging optimization is important in NR networks as it helps reduce false alarms and conserve power by implementing efficient DRX cycles and managing Paging Attempt Counts."
+3,"QoS (Quality of Service) management plays a crucial role in improving resource allocation in 5G New Radio (NR). The QoS model in NR is based on QoS Flows, which are identified within PDU sessions by a QoS Flow ID (QFI) carried in an encapsulation header over NG-U. This allows for fine-grained QoS differentiation and ensures that each flow receives the required level of service.
+
+The 5G QoS model supports both GBR (Guaranteed Bit Rate) QoS Flows and non-GBR QoS Flows, which are characterized by a QoS profile provided by 5GC to NG-RAN and QoS rules provided by 5GC to the UE. This enables the allocation of resources based on the specific QoS requirements of each flow.
+
+In NR, the QoS architecture is designed to ensure that packets belonging to different PDU sessions are mapped to different Data Radio Bearers (DRBs). The NG-RAN maps these packets to DRBs, and NAS-level packet filters in the UE and 5GC associate UL and DL packets with QoS Flows. This ensures that resources are allocated efficiently based on the QoS requirements of each flow.
+
+The dynamic resource schedulers in MAC (Media Access Control) of gNB allocate physical layer resources for downlink and uplink, taking into account the UE buffer status and QoS requirements of each UE and associated radio bearers. The schedulers may also assign resources based on radio conditions at the UE identified through measurements made at the gNB or reported by the UE.
+
+Furthermore, the QoS-aware packet scheduling is supported by uplink buffer status reports (measuring data buffered in logical channel queues in the UE) and power headroom reports (measuring the difference between nominal UE maximum transmit power and estimated power for uplink transmission). These measurements provide support for power-aware packet scheduling, ensuring that resources are allocated efficiently based on the QoS requirements of each flow.
+
+In summary, QoS management improves resource allocation in NR by providing a fine-grained QoS differentiation mechanism, enabling efficient allocation of resources based on specific QoS requirements, and supporting QoS-aware packet scheduling. This ensures that packets belonging to different PDU sessions are mapped to appropriate DRBs, and resources are allocated efficiently based on the QoS requirements of each flow."
+4,"The significance of Sidelink in NR (New Radio) shared spectrum lies in its ability to support operation in shared spectrum for both mode 1 and mode 2 for ProSe (Public Safety and Resilience) use case only. This means that Sidelink can coexist with LTE sidelink, allowing NR sidelink transmissions to share co-channel resources with LTE sidelink transmissions.
+
+In a shared spectrum environment, the UE autonomously selects sidelink resource(s) from resource pool(s) provided by broadcast system information or dedicated signalling while inside NG-RAN coverage or by pre-configuration while outside NG-RAN coverage. This flexibility enables the UE to dynamically allocate resources for NR sidelink communication, which is essential for efficient coexistence with LTE sidelink.
+
+One of the key features of Sidelink in NR shared spectrum is its support for dynamic co-channel coexistence. This mechanism allows a resource pool for NR sidelink transmissions to overlap with a resource pool for LTE sidelink transmissions, enabling seamless coexistence between the two systems.
+
+Sidelink relay is not supported in a resource pool that uses dynamic co-channel coexistence, which means that the UE must be able to dynamically allocate resources and manage coexistence without relying on a dedicated relay node.
+
+The significance of Sidelink in NR shared spectrum also extends to its support for ProSe use case. The UE can perform cell reselection based on the availability of certain carrier frequencies, with priority given to frequencies providing both NR sidelink communication configuration and V2X sidelink communication configuration.
+
+In summary, the significance of Sidelink in NR shared spectrum lies in its ability to support efficient coexistence with LTE sidelink, dynamic resource allocation, and seamless operation in a shared spectrum environment."
+5,"Based on the provided context, NG-RAN supports power savings in UEs through several mechanisms:
+
+1. **Autonomous Cell Switch-off**: The NG-RAN node can autonomously decide to switch off a cell to lower energy consumption (inactive state) based on cell load information and configured settings. This allows for efficient management of energy resources.
+
+2. **Cell Activation Procedure**: If basic coverage is ensured by NG-RAN node cells, the NG-RAN node owning non-capacity boosting cells may request re-activation over the Xn interface if capacity needs in such cells demand to do so. This ensures that UEs are not unnecessarily powered down.
+
+3. **Paging on Limited Set of Beams**: The solution also builds upon the possibility for an NG-RAN node to page certain UEs (e.g., stationary UEs) in RRC_INACTIVE state on a limited set of beams, instead of paging on all the beams within the cell. This reduces power consumption by limiting the number of beams used for paging.
+
+4. **Idle Mode UE Prevention**: During switch-off time period of the boost cell, the NG-RAN node may prevent idle mode UEs from camping on this cell and may prevent incoming handovers to the same cell. This prevents unnecessary power consumption while the cell is in an inactive state.
+
+5. **Energy Saving Function Configuration**: Operators can configure the energy saving function through the NG-RAN node, allowing them to control various aspects of power savings, including autonomous cell switch-off, policies for cell switch-off decision, and minimum time an NG-RAN node's cell should remain activated upon reception of a re-activation request.
+
+These mechanisms collectively support power savings in UEs by optimizing energy consumption, reducing unnecessary power usage, and allowing operators to configure settings that meet their specific needs."
+6,"Based on the provided context, the RACH (Radio Access Control) procedure in NR mobility addresses several challenges related to intra-system and inter-system mobility issues. Specifically, it aims to detect and correct problems such as:
+
+1. Connection failure due to intra-system or inter-system mobility.
+2. Inter-system Unnecessary HO (too early inter-system HO from NR to E-UTRAN with no radio link failure).
+3. Inter-system HO ping-pong.
+4. PSCell change failure.
+5. Inter-system voice fallback failure.
+6. Fast MCG recovery failure or a sub-optimal Fast MCG recovery.
+
+The RACH procedure also enables observability of successful handovers due to intra-NR mobility and inter-RAT mobility, which is crucial for detecting sub-optimal successful handovers.
+
+In the context of NR mobility, the RACH procedure plays a significant role in ensuring reliable and efficient connectivity by addressing these challenges and providing means to distinguish them from NR coverage-related problems and other issues not related to mobility."
+7,"**Conclusion**: Resource allocation is critical in NR scheduling because it enables efficient utilization of radio resources, ensuring that each UE receives the necessary bandwidth for data transmission while minimizing interference between different UEs. This is crucial for maintaining network performance and reliability in 5G networks."
+8,"Reduced Capability (RedCap) UEs are designed to have lower complexity compared to non-RedCap UEs, with the intention of simplifying NR deployment. They support reduced capabilities in various aspects, including:
+
+1. **Bandwidth**: RedCap UEs are mandatory to support 20 MHz maximum UE channel bandwidth in FR1 and 100 MHz in FR2.
+2. **Peak Data Rate**: RedCap UEs have a reduced peak data rate of 10 Mbps, with or without a reduced baseband bandwidth of 5 MHz for unicast PDSCH/PUSCH in FR1.
+3. **Capabilities**: RedCap UEs do not support certain capabilities, including CA, MR-DC, DAPS, CPA, CPC, and IAB, as defined in TS 38.306 [11].
+4. **Radio Capabilities**: The network is responsible for preventing RedCap UEs from using radio capabilities not intended for them.
+5. **Identification**: RedCap UEs can be identified by the network during Random Access procedure via MSG3/MSGA or MSG1, and optionally via MSG1/MSGA (PRACH occasion or PRACH preamble).
+6. **IFRI**: RedCap UEs have access to a specific IFRI in SIB1, which is absent for eRedCap UEs.
+7. **Frequency Access**: Information on allowed frequencies for RedCap UE access can be provided in system information.
+
+By supporting these reduced capabilities, RedCap UEs contribute to NR deployment by:
+
+* Simplifying the network's configuration and management
+* Reducing the complexity of NR equipment and software
+* Enabling faster and more efficient deployment of NR networks
+* Providing a cost-effective solution for deploying NR in areas where non-RedCap UEs are not feasible
+
+Overall, RedCap UEs play an important role in enabling NR deployment in various scenarios, including areas with limited resources or where non-RedCap UEs are not suitable."
+9,"The context does not explicitly mention ""cross-link interference management"" in NR. However, it does discuss co-channel coexistence with LTE sidelink, which allows NR sidelink transmissions to share co-channel resources with LTE sidelink transmissions.
+
+According to TS 38.321 [6], TS 38.213 [38] and TS 38.214 [56], dynamic co-channel coexistence is used in NR sidelink transmission, where a resource pool for NR sidelink transmissions overlaps with a resource pool for LTE sidelink transmissions. This mechanism enables NR sidelink transmissions to share co-channel resources with LTE sidelink transmissions.
+
+In this context, the purpose of co-channel coexistence (not explicitly referred to as ""cross-link interference management"") in NR is to allow NR sidelink transmissions to share co-channel resources with LTE sidelink transmissions, enabling efficient use of available bandwidth."
+10,The abbreviation 5GC stands for 5G Core Network.
+11,"The NG-U interface in NG-RAN provides non-guaranteed delivery of user plane PDUs (Protocol Data Units) between the NG-RAN node and the UPF (User Plane Function). This means that the NG-U interface allows for the transmission of user plane data between these two components without ensuring that all packets are delivered successfully. The NG-U interface is part of the NG-RAN architecture, which enables the efficient management of user plane data in 5G networks.
+
+In more detail, the NG-U interface uses IP transport and GTP-U (General Packet Radio Telecommunications Protocol-User Plane) over UDP/IP to carry user plane PDUs between the NG-RAN node and the UPF. This allows for the transmission of user plane data between these components without the need for guaranteed delivery.
+
+The NG-U interface plays a crucial role in the NG-RAN architecture, enabling the efficient management of user plane data in 5G networks. It provides non-guaranteed delivery of user plane PDUs, which is suitable for applications that do not require guaranteed delivery of packets.
+
+It's worth noting that further details about the NG-U interface can be found in TS 38.410 [16], which provides additional information on the protocol stack and functionality of the NG-RAN architecture."
+12,"There is no mention of ""Numerology"" in the provided context. The context appears to be related to telecom-related documents and specifications, specifically 3GPP (3rd Generation Partnership Project) technical reports and standards. The text mentions various document titles, revision levels, change requests, and categories, but does not reference ""Numerology""."
+13,"In the context of the NG-RAN architecture, a gNB (gNodeB) is defined as a type of node that provides NR user plane and control plane protocol terminations towards the UE (User Equipment). In other words, a gNB acts as a base station for 5G New Radio (NR) technology, responsible for managing communication between the UE and the 5GC (5G Core).
+
+A gNB can be either an NG-RAN node that provides NR user plane and control plane protocol terminations towards the UE, or it can be an ng-eNB (eNodeB), which provides E-UTRA (Evolved Universal Terrestrial Radio Access) user plane and control plane protocol terminations towards the UE. The gNBs and ng-eNBs are interconnected with each other through the Xn interface and also connected to the 5GC via NG interfaces, specifically the NG-C interface for AMF (Access and Mobility Management Function) and the NG-U interface for UPF (User Plane Function)."
+14,"A Conditional Handover (CHO) is defined as a handover that is executed by the User Equipment (UE) when one or more handover execution conditions are met. In other words, it is a type of handover where the UE evaluates the execution condition(s) upon receiving the CHO configuration and stops evaluating them once a handover is executed.
+
+According to the provided context, the CHO configuration contains the configuration of CHO candidate cell(s) generated by the candidate gNB(s) and execution condition(s) generated by the source gNB. The execution condition may consist of one or two trigger conditions (CHO events A3/A5), and only single RS type is supported.
+
+During a CHO, the UE starts evaluating the execution condition(s) upon receiving the CHO configuration and stops evaluating them once a handover is executed. Before any CHO execution condition is satisfied, the UE executes the HO procedure as described in clause 9.2.3.2 or LTM cell switch procedure as described in clause 9.2.3.5, regardless of any previously received CHO configuration.
+
+CHO is also supported for the Intra-Access Stratum (IAB)-Multi-tenancy (MT) in context of intra- and inter-donor IAB-node migration and BH RLF recovery. However, it is not supported for NG-C based handover in this release of the specification.
+
+In a CHO scenario, the preparation and execution phase of the conditional handover procedure is performed without involvement of the 5GC; i.e., preparation messages are directly exchanged between gNBs. The release of resources at the source gNB during the completion phase is triggered by the target gNB.
+
+The CHO process involves several steps:
+
+1. The source gNB decides to use CHO and requests it for one or more candidate cells belonging to one or more candidate gNBs.
+2. The candidate gNB(s) sends a CHO response (HO REQUEST ACKNOWLEDGE) including configuration of CHO candidate cell(s) to the source gNB.
+3. The source gNB sends an RRCReconfiguration message to the UE, containing the configuration of CHO candidate cell(s) and CHO execution condition(s).
+4. The UE sends an RRCReconfigurationComplete message to the source gNB.
+5. If early data forwarding is applied, the source gNB sends the EARLY STATUS TRANSFER message.
+
+If at least one CHO candidate cell satisfies the corresponding CHO execution condition, the UE detaches from the source gNB, applies the stored corresponding configuration for that selected candidate cell, synchronizes to that candidate cell, and completes the RRC handover procedure by sending RRCReconfigurationComplete message to the target gNB."
+15,"The key differences between NG-C and NG-U interfaces can be identified based on their protocol stacks, transport network layers, and supported functions.
+
+NG-C (NG Control Plane Interface) provides a reliable transport of signalling messages using SCTP on top of IP, ensuring guaranteed delivery of application layer messages. In contrast, NG-U (NG User Plane Interface) uses GTP-U on top of UDP/IP to carry user plane PDUs, providing non-guaranteed delivery.
+
+Another significant difference lies in the supported functions. NG-C provides functions such as:
+
+* NG interface management
+* UE context management
+* UE mobility management
+* Transport of NAS messages
+* Paging
+* PDU Session Management
+* Configuration Transfer
+* Warning Message Transmission
+
+On the other hand, NG-U supports non-guaranteed delivery of user plane PDUs and offers functions like:
+
+* Data forwarding
+* Flow control
+
+In summary, the primary difference between NG-C and NG-U lies in their transport network layers (SCTP vs. GTP-U) and the level of delivery guarantee provided. NG-C ensures reliable signalling message transmission, while NG-U provides non-guaranteed delivery of user plane PDUs. Additionally, the supported functions differ between the two interfaces, with NG-C focusing on UE mobility management and NAS message transport, whereas NG-U focuses on data forwarding and flow control."
+16,"Based on the provided context, the Access and Mobility Management Function (AMF) hosts the following main functions:
+
+1. NAS signalling termination;
+2. NAS signalling security;
+3. AS Security control;
+4. Inter CN node signalling for mobility between 3GPP access networks;
+5. Idle mode UE Reachability (including control and execution of paging retransmission);
+6. Registration Area management;
+7. Support of intra-system and inter-system mobility;
+8. Access Authentication;
+9. Access Authorization including check of roaming rights;
+10. Mobility management control (subscription and policies);
+11. Support of Network Slicing;
+12. SMF selection;
+13. Selection of CIoT 5GS optimisations.
+
+In summary, the AMF is responsible for managing access and mobility-related functions in the network, including NAS signalling, security, and authentication, as well as controlling intra- and inter-system mobility, registration areas, and roaming rights. The AMF also supports Network Slicing and provides selection of CIoT 5GS optimisations."
+17,"In the context of NG-RAN, ""IAB"" stands for Integrated Access and Backhaul. It enables wireless relaying in NG-RAN by supporting access and backhauling via NR (New Radio). The IAB architecture allows for a more efficient and scalable network infrastructure.
+
+The IAB-node is a key component of this system, acting as both the terminating node for NR backhauling on the network side and the relay node that supports wireless relaying. It can operate in either SA mode or EN-DC (Enhanced NodeB) mode, depending on the requirements of the network.
+
+The significance of IAB lies in its ability to provide a flexible and efficient way to manage access and backhaul for NG-RAN networks. By integrating access and backhaul functions into a single node, IAB enables wireless relaying and reduces the need for separate infrastructure components.
+
+In addition to its technical benefits, IAB also provides an important framework for managing access control and security in NG-RAN networks. It supports various access control mechanisms, including RACH back off, RRC Connection Reject, RRC Connection Release, and UE-based access barring mechanisms.
+
+Overall, the IAB architecture plays a crucial role in enabling the efficient and secure operation of NG-RAN networks, providing a flexible and scalable infrastructure for wireless relaying and access management."
+18,"The functional split in NG-RAN architecture refers to the division of radio access network functions between two or more nodes, with each node providing specific services such as user plane and control plane protocol terminations towards the User Equipment (UE). This functional split is achieved through the use of interfaces such as Xn, NG-C, and NG-U.
+
+According to the context, an NG-RAN node can be either a gNB (gNodeB) or an ng-eNB (eNodeB), each providing different types of protocol terminations towards the UE. The gNBs are interconnected with each other via the Xn interface, while also being connected to the 5GC through the NG-C and NG-U interfaces.
+
+The functional split is further supported by the architecture, which enables Multi-Radio Dual Connectivity (MR-DC) operation. In this mode, a UE is configured to utilize radio resources provided by two distinct schedulers, located in two different NG-RAN nodes connected via a non-ideal backhaul. One node provides NR access, while the other node provides either E-UTRA or NR access.
+
+The functional split also enables radio access network sharing, where system information broadcast in a shared cell indicates a TAC (Time Allocation Code) and Cell Identity for each subset of PLMNs (Public Land Mobile Network), PNI-NPNs (Private Network Integrated Non-Integrated Network), and SNPNs (Small Network Public Network). Each Cell Identity associated with a subset of these networks identifies its serving NG-RAN node.
+
+In summary, the functional split in NG-RAN architecture refers to the division of radio access network functions between gNBs and ng-eNBs, enabling Multi-Radio Dual Connectivity operation, radio access network sharing, and supporting different types of protocol terminations towards the UE."
+19,"The document describes ""Dual Connectivity"" as a mechanism used in 5G networks to provide redundancy and improve reliability. According to the text, when a User Equipment (UE) initiates two redundant PDU Sessions over the 5G network, the 5GS sets up disjoint user plane paths for these sessions. This is achieved by configuring dual connectivity in one or two NG-RAN nodes, depending on the redundancy information received from the 5GC.
+
+The document explains that the RAN (Radio Access Network) ensures that the resources of the data radio bearers for the two redundant PDU sessions are isolated to prevent interference and ensure disjoint user plane paths. If the RAN cannot satisfy this requirement, the redundant PDU sessions may be kept or not kept according to its local configuration.
+
+The document also describes how dual connectivity is implemented in terms of NG-U tunnels, which are setup between a single UPF (User Plane Function) and a single NG-RAN node for redundant transmission of QoS (Quality of Service) flows. The two NG-U tunnels are transferred via disjointed transport layer paths, and the 5GC provides an indicator per QoS flow to the NG-RAN for the redundant transmission.
+
+In terms of uplink transmission, the NG-RAN node replicates packets and transmits them via the two NG-U tunnels. For downlink transmission, the NG-RAN node eliminates duplicated packets per QoS flow.
+
+Furthermore, the document discusses the concept of ""IAB-DU"" (Integrated Access and Backhaul Dual-Use) and ""IAB-MT"" (Integrated Access and Backhaul Multi-Tenant), which are related to dual connectivity. It explains that if an IAB-node supports enhanced frequency or spatial multiplexing capabilities, additional multiplexing modes can be supported.
+
+The document also describes how the scheduler on an IAB-DU or IAB-donor-DU node complies with the gNB-DU (gNodeB Dual-Use) resource configuration received via F1AP (Radio Access Network Architecture), which defines the usage of scheduling resources to account for duplexing constraints between the IAB-MT and collocated IAB-DU.
+
+In summary, the document describes dual connectivity as a mechanism that provides redundancy and reliability in 5G networks by configuring multiple NG-RAN nodes and using NG-U tunnels for redundant transmission of QoS flows. It also discusses the concepts of IAB-DU and IAB-MT and how they relate to dual connectivity."
+20,"QoS flow management in the NG-RAN node involves several key steps and mechanisms. According to the provided context, here's how QoS flow management is handled by the NG-RAN node:
+
+1. **QoS Flow Identification**: A QoS flow is identified within a PDU session by a QoS Flow ID (QFI) carried in an encapsulation header over NG-U.
+
+2. **QoS Profile and Rule Configuration**: The 5GC provides a QoS profile to the NG-RAN, which determines the treatment on the radio interface. Additionally, the 5GC provides QoS rules to the UE, which dictate the mapping between uplink User Plane traffic and QoS flows to the UE.
+
+3. **QoS Flow Characterization**: A QoS flow may be either Guaranteed Flow Bit Rate (GBR) or Non-GBR depending on its profile. The QoS profile of a QoS flow contains parameters such as 5G QoS Identifier, Allocation and Retention Priority (ARP), Guaranteed Flow Bit Rate (GFBR), Maximum Flow Bit Rate (MFBR), Maximum Packet Loss Rate, Delay Critical Resource Type, and Notification Control.
+
+4. **QoS Flow Mapping**: The NG-RAN maps packets belonging to different PDU sessions to different Data Radio Bearers (DRBs). NAS level packet filters in the UE and in the 5GC associate UL and DL packets with QoS Flows.
+
+5. **AS-level Mapping Rules**: AS-level mapping rules in the UE and in the NG-RAN associate UL and DL QoS flows with specific DRBs.
+
+6. **Resource Isolation**: The NG-RAN supports resource isolation between slices by means of RRM policies and protection mechanisms that avoid shortage of shared resources in one slice breaking the service level agreement for another slice.
+
+7. **Access Control**: By means of unified access control, operator-defined access categories can be used to enable differentiated handling for different slices.
+
+8. **QoS Flow Management Decision**: The NG-RAN makes decisions on QoS flow management based on the provided QoS profile and rules, as well as the current network conditions and resource availability.
+
+In summary, QoS flow management in the NG-RAN node involves identifying and characterizing QoS flows, mapping them to DRBs, ensuring resource isolation between slices, enforcing access control, and making decisions based on the provided QoS profile and rules."
+21,"The Session Management Function (SMF) in the 5GC hosts the following main functions:
+
+1. **Session Management**: This function is responsible for managing sessions between the UE and the network.
+2. **UE IP address allocation and management**: The SMF is involved in allocating and managing IP addresses for UEs.
+3. **Selection and control of UP function**: The SMF selects and controls the Uplink (UP) function, which routes traffic to the proper destination.
+4. **Configures traffic steering at UPF to route traffic to proper destination**: The SMF configures traffic steering at the User Plane Function (UPF) to route traffic to the correct destination.
+5. **Control part of policy enforcement and QoS**: The SMF is involved in controlling policy enforcement and Quality of Service (QoS) for user plane traffic.
+
+In summary, the Session Management Function (SMF) plays a crucial role in managing sessions, allocating IP addresses, selecting and controlling UP functions, configuring traffic steering, and enforcing policies and ensuring QoS."
+22,"**Answer:** 
+
+RACH-less LTM (Radio Access Capability for Handover - Less) is a procedure used in LTE networks for handovers between cells. It differs from regular RACH procedures in that it allows for a more efficient and faster handover process, especially during intra-gNB-DU (intra-NodeB-DU) mobility.
+
+In the context of LTM (Lateral Mobility), RACH-less LTM is used when the UE has already performed a random access procedure towards one or more candidate cells. This means that the UE does not need to perform another random access procedure before switching between these cells. Instead, it uses either a configured grant or a dynamic grant to access the target cell.
+
+The key differences between RACH-less LTM and regular RACH procedures are:
+
+1. **No Random Access Procedure**: In RACH-less LTM, the UE does not trigger a random access procedure if it does not have a valid PUCCH (Physical Uplink Control Channel) resource for triggered SRs (Scheduling Request) before completing the procedure.
+2. **Configured or Dynamic Grant**: The UE uses either a configured grant provided in the LTM candidate configuration or a dynamic grant signalled by the target cell to access the target cell.
+3. **Beam Identification**: The handover command may include a beam identifier for the beam to be used by the UE at the target cell, which can be determined based on a UE measurement report or left up to gNB (gNodeB) implementation.
+
+In contrast, regular RACH procedures involve the UE performing a random access procedure towards one or more candidate cells before switching between these cells. This process is typically used when the valid TA value is not provided in the cell switch command.
+
+Overall, RACH-less LTM provides a more efficient and faster handover process by eliminating the need for an additional random access procedure, making it suitable for intra-gNB-DU mobility scenarios."
+23,"NG-RAN supports network controlled mobility in the RRC_CONNECTED state, which includes measurements. This means that during the RRC_CONNECTED state, the UE performs sidelink transmission and reception based on configuration of the exceptional transmission resource pool or configured sidelink grant Type 1 and reception resource pool of the target cell as provided in the handover command."
+24,"The signalling procedures involved in the integration of IAB nodes are captured in TS 38.401 [4]. According to this document, the mobile IAB-node uses the mobile IAB-node authorization procedure defined in TS 38.401 [4] and the MBSR authorization procedure defined in TS 23.501 [3].
+
+During network integration, the RAN node shall indicate whether it intends to operate as a mobile IAB-node or as an IAB-node via an indicator in the RRCSetupComplete message. The parent node indicates support for mobile IAB-nodes by broadcasting a mobile-IAB-specific indicator in SIB1.
+
+The mobile IAB-node uses the mobile IAB-node network integration procedure as defined in TS 38.401 [4]. This procedure involves the establishment of redundant transport of F1-C traffic, which is captured in TS 37.340 [21] and TS 38.401 [4].
+
+Additionally, the mobile IAB-MT can perform the mobile IAB-MT migration procedures via Xn handover and/or via NG handover as defined in TS 38.401 [4]. The mobile IAB-node can also perform the mobile IAB-DU migration procedure, where a new logical mobile IAB-DU is established on the mobile IAB-node and the initial logical mobile IAB-DU is released some time later.
+
+It's worth noting that inter-donor partial migration is only supported for SA-mode. The intra-donor IAB-node migration procedure and inter-donor partial migration procedures are captured in TS 38.401 [4].
+
+In summary, the signalling procedures involved in the integration of IAB nodes include:
+
+* Mobile IAB-node authorization procedure
+* MBSR authorization procedure
+* RRCSetupComplete message indicator for mobile IAB-node operation
+* Mobile IAB-node network integration procedure
+* Xn handover and/or NG handover for mobile IAB-MT migration
+* Mobile IAB-DU migration procedure
+
+These procedures are captured in TS 38.401 [4] and provide the necessary signalling mechanisms for the integration of IAB nodes."
+25,"The NGAP (NG Application Protocol) plays a crucial role in the NG-C (NG Control Plane Interface) protocol stack. According to the provided context, NGAP is referred to as the application layer signalling protocol used on top of SCTP (Stream Control Transmission Protocol), which provides guaranteed delivery of application layer messages.
+
+In the context of NG-C, NGAP is utilized for various functions, including:
+
+1. NG interface management
+2. UE context management
+3. UE mobility management
+4. Transport of NAS (Non-Access Stratum) messages
+5. Paging
+6. Prolonging or terminating NG-U connectivity
+
+NGAP Broadcast Session Transport procedure is also triggered by the gNB (gNodeB) to set up NG-U resources and maintain NG-U connectivity, as specified in TS 23.247.
+
+In summary, NGAP acts as a signalling protocol for the NG-C interface, enabling various functions and procedures that are essential for managing UE connections, providing QoS (Quality of Service), and maintaining network resources."
+26,"Based on the provided context, the main differences between Early Data Forwarding (EDF) and Late Data Forwarding (LDF) in handovers can be summarized as follows:
+
+**Early Data Forwarding (EDF):**
+
+1. Initiated before the UE executes the handover: The source NG-RAN node initiates data forwarding to a candidate target node of interest before the UE completes the handover.
+2. Target NG-RAN node establishes downlink forwarding tunnels for QoS flows established for PDU sessions, based on the principles described in 9.2.3.2.2.
+3. The source NG-RAN node provides information on how to map QoS flows to DRBs and may suggest downlink data forwarding per QoS flow established for a PDU session.
+4. If ""lossless handover"" is required, the target NG-RAN node establishes a downlink forwarding tunnel for that DRB if all QoS flows mapped to that DRB are accepted for data forwarding.
+
+**Late Data Forwarding (LDF):**
+
+1. Initiated after the source NG-RAN node receives the HANDOVER SUCCESS message: The source NG-RAN node initiates late data forwarding once it knows which target NG-RAN node the UE has successfully accessed.
+2. U-plane handling follows the principles for DAPS handover in 9.2.3.2.2, except that HFN and PDCP SN are reset in the target gNB after the SN assignment is handed over to the target gNB.
+3. The source NG-RAN node initiates data forwarding once it knows which target NG-RAN node the UE has successfully accessed.
+4. If late data forwarding is applied, the behavior of Conditional Handover data forwarding follows the same principles as defined in 9.2.3.2.3 for intra-system handover data forwarding.
+
+In summary, the key differences between Early Data Forwarding and Late Data Forwarding are:
+
+* EDF is initiated before the UE executes the handover, while LDF is initiated after the source NG-RAN node receives the HANDOVER SUCCESS message.
+* EDF involves establishing downlink forwarding tunnels for QoS flows established for PDU sessions based on the principles described in 9.2.3.2.2, whereas LDF follows the same principles as DAPS handover in 9.2.3.2.2, with additional reset of HFN and PDCP SN in the target gNB.
+
+These differences highlight the distinct approaches taken by Early Data Forwarding and Late Data Forwarding in handling data during handovers, with EDF aiming to establish a connection before the UE completes the handover and LDF following a more reactive approach after the source NG-RAN node has confirmed the successful completion of the handover."
+27,"According to the provided context, energy saving in NG-RAN is achieved through the autonomous cell switch-off of an NG-RAN node owning a capacity booster cell, typically based on cell load information consistently with configured information. This decision may also be taken by O&M (Operations and Maintenance).
+
+The process involves the following steps:
+
+1. The NG-RAN node owning the capacity booster cell autonomously decides to switch off such cell to lower energy consumption.
+2. The NG-RAN node initiates handover actions to off-load the cell being switched off, indicating the reason for handover with an appropriate cause value.
+3. All neighbour NG-RAN nodes are informed by the NG-RAN node owning the concerned cell about the switch-off actions over the Xn interface through the NG-RAN node Configuration Update procedure.
+4. The NG-RAN node may prevent idle mode UEs from camping on this cell and prevent incoming handovers to the same cell during the switch off time period of the boost cell.
+
+Additionally, energy saving is also achieved by:
+
+1. The NG-RAN node owning a coverage cell requesting neighbouring NG-RAN nodes owning a capacity booster cell to switch on some SSB beams within the cell which are deactivated.
+2. The NG-RAN node paging certain UEs (e.g., stationary UEs) in RRC_INACTIVE state on a limited set of beams, instead of paging on all the beams within the cell.
+
+Overall, energy saving in NG-RAN is achieved through a combination of autonomous cell switch-off, handover actions, and optimized UE paging."
+28,"The significance of ""Dual Active Protocol Stack (DAPS) Handover"" in NG-RAN can be understood by analyzing the provided context.
+
+According to the context, DAPS handover is a type of handover configuration for DRBs (Data Radio Bearers) that follows specific behaviors compared to other handover configurations. Specifically, when a source gNB receives the HANDOVER SUCCESS message from the target gNB, it forwards downlink PDCP SDUs with SNs assigned by the source gNB.
+
+In addition, before receiving the HANDOVER SUCCESS message, the source gNB may forward downlink PDCP SDUs without SNs to the target gNB. This behavior is different from other handover configurations where the source NG-RAN node either discards or forwards uplink PDCP PDUs out of sequence.
+
+The context also mentions that for DRBs configured with DAPS handover, data forwarding after the source gNB receives the HANDOVER SUCCESS message follows the same behaviors as described above for non-DAPS handover configurations. This implies that DAPS handover provides a specific set of rules and behaviors for handling downlink PDCP SDUs during handover.
+
+In summary, the significance of ""Dual Active Protocol Stack (DAPS) Handover"" in NG-RAN lies in its specific set of rules and behaviors for handling downlink PDCP SDUs during handover, which differ from other handover configurations."
+29,"The term ""Non-Geosynchronous Orbit"" (NGO) is not explicitly defined in the provided context. However, based on general knowledge of space exploration and telecommunications, a geosynchronous orbit is a specific type of orbit where an object orbits the Earth at an altitude of approximately 36,000 kilometers, which allows it to maintain a fixed position relative to a point on the Earth's equator.
+
+A non-geosynchronous orbit, therefore, refers to any orbit that does not meet this specific criteria. In other words, it is an orbit where the object does not maintain a fixed position relative to a point on the Earth's equator due to its orbital path.
+
+In the context of the provided document, a geostationary orbit (GSO) is mentioned as a non-inclined geosynchronous orbit, which implies that it is a specific type of non-geosynchronous orbit. GSO orbits are characterized by their high altitude and equatorial position, allowing for stable communication links between satellites and ground stations.
+
+It's worth noting that the document does not provide a detailed explanation of non-geosynchronous orbits or their characteristics. Therefore, any further information about NGOs would require external knowledge or context beyond what is provided in the given text."

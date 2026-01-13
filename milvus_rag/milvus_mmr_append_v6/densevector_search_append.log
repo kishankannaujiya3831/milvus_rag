@@ -1,0 +1,171 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8561
+  Network URL: http://10.174.134.137:8561
+  External URL: http://125.21.249.74:8561
+
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Exception while exporting Span.
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connectionpool.py", line 789, in urlopen
+    response = self._make_request(
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connectionpool.py", line 536, in _make_request
+    response = conn.getresponse()
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connection.py", line 464, in getresponse
+    httplib_response = super().getresponse()
+  File "/usr/local/lib/python3.10/http/client.py", line 1374, in getresponse
+    response.begin()
+  File "/usr/local/lib/python3.10/http/client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "/usr/local/lib/python3.10/http/client.py", line 287, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connectionpool.py", line 843, in urlopen
+    retries = retries.increment(
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/util/retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/util/util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connectionpool.py", line 789, in urlopen
+    response = self._make_request(
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connectionpool.py", line 536, in _make_request
+    response = conn.getresponse()
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connection.py", line 464, in getresponse
+    httplib_response = super().getresponse()
+  File "/usr/local/lib/python3.10/http/client.py", line 1374, in getresponse
+    response.begin()
+  File "/usr/local/lib/python3.10/http/client.py", line 318, in begin
+    version, status, reason = self._read_status()
+  File "/usr/local/lib/python3.10/http/client.py", line 287, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/opentelemetry/sdk/trace/export/__init__.py", line 113, in on_end
+    self.span_exporter.export((span,))
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/opentelemetry/exporter/otlp/proto/http/trace_exporter/__init__.py", line 169, in export
+    return self._export_serialized_spans(serialized_data)
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/opentelemetry/exporter/otlp/proto/http/trace_exporter/__init__.py", line 139, in _export_serialized_spans
+    resp = self._export(serialized_data)
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/opentelemetry/exporter/otlp/proto/http/trace_exporter/__init__.py", line 114, in _export
+    return self._session.post(
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/adapters.py", line 682, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+None
+None
+Which are the KPIs recommended for VoNR optimization?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context, the KPIs recommended for VoNR optimization are:
+
+1. Total DRB Accessibility - Success rate for Mapped 5QI[1] [%]
+2. Total DRB Accessibility - Success rate for Mapped 5QI[5] [%]
+3. DRB Accessibility Success Rate for Voice Traffic 5QI[1] [%]
+4. DRB Accessibility Success Rate for IMS Signaling 5QI[5] [%]
+5. DRB Establishment Success Rate for Voice Traffic 5QI[1] [%]
+6. DRB Establishment Success Rate for IMS Signaling 5QI[5] [%]
+7. DRB Accessibility Success Rate for Emergency call [%]
+8. DRB Establishment Success Rate for Emergency call [%]
+
+These KPIs are categorized under the Type "Accessibility" and are used to measure the success rate of data radio bearer (DRB) establishment and accessibility for VoNR.
+
+Additionally, the following KPIs are recommended for Retainability:
+
+1. Percentage of Total Lost for Voice Traffic 5QI[1]
+2. Percentage of Active Lost for Voice Traffic 5QI[1] triggered by the gNodeB
+3. Percentage of Active Lost for IMS Signaling 5QI[5]
+4. Percentage of Total Lost for Emergency Calls
+
+These KPIs are used to measure the retainability of VoNR calls and identify potential issues with call loss or dropped calls.
+
+It is also important to note that Call Setup Success Ratio (CSSR) and Call Completion Success Ratio (CCSR) are S-KPIs that encompass Drop call Ratio and Handover Success Ratio, which are crucial for VoNR optimization.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+Which KPIs can be used to evaluate the performance of VoNR Integrity?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context, the KPIs that can be used to evaluate the performance of VoNR Integrity are:
+
+* Call Setup Time (CST)
+* Speech quality (MOS-LQOSWB)
+
+These KPIs are mentioned in the context as part of the VoNR 22Q3 KPIs Guideline and are related to the integrity aspect of VoNR.
+printing LLM API Response Done
+Eval Part
+None
+What is the settable value for threshold1Offset when configuring A5 trigger in McpcPSCellProfileUeCfg, considering sinrCandidateA5 and hysteresis?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context, the settable value for threshold1Offset when configuring A5 trigger in McpcPSCellProfileUeCfg considering sinrCandidateA5 and hysteresis is 10.
+
+This information can be found in the following sentence from the context:
+
+". threshold1Offset / 10. and. SS_SINRtarget > (gNB)McpcPSCellProfileUeCfg.sinrCandidateA5.threshold2 / 10 + (gNB)McpcPSCellProfileUeCfg.sinrCandidateA5.hysteresis / 10 + (gNB)McpcPSCellNrFreqRelProfileUeCfg.sinrCandidateA5Offsets. threshold2Offset / 10 are fulfilled for:(gNB)McpcPSCellProfileUeCfg.sinrCandidateA5.timeToTrigger."
+
+This sentence indicates that the value of threshold1Offset is divided by 10, which means the settable value for threshold1Offset is indeed 10.
+printing LLM API Response Done
+Eval Part
+What is the settable value for A5 trigger when configuring in McpcPSCellProfileUeCfg, considering sinrCandidateA5 and hysteresis?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context, the settable values for A5 trigger when configuring in McpcPSCellProfileUeCfg considering sinrCandidateA5 and hysteresis are:
+
+* NONERSRQ
+* SINR_ FALLBACK_ RSRQSINR_ NO_ FALLBACK_ RSRQ
+
+These settable values are mentioned in the context as part of the attribute used to add checks in McpcPSCellProfileUeCfg, specifically in the sinrCandidateA5AddTargEval attribute.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+None
+None
+  Stopping...

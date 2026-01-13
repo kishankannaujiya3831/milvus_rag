@@ -1,0 +1,70 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8540
+  Network URL: http://10.174.134.137:8540
+  External URL: http://14.143.254.10:8540
+
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+None
+None
+What is the main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC and NR CA?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC, and NR CA is to determine the optimal antenna configuration and power settings that will provide the best possible coverage and quality in a given environment.
+printing LLM API Response Done
+Eval Part
+What is the main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC and NR CA?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC, and NR CA is to determine the optimal antenna configuration and power settings that ensure reliable communication and meet the required KPIs (Key Performance Indicators) for the specific use cases and services.
+printing LLM API Response Done
+Eval Part
+None
+What is the main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC and NR CA?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC, and NR CA is to determine the optimal antenna configuration and power settings that ensure reliable communication and meet the required KPIs (Key Performance Indicators) for the specific use cases and services.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+None
+None
+what is 5g?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+5G is a fifth-generation wireless network technology that provides faster data speeds, lower latency, and greater connectivity than its predecessors (2G, 3G, and 4G). It enables new use cases such as massive machine-type communications, ultra-reliable low-latency communications, and enhanced mobile broadband.
+printing LLM API Response Done
+Eval Part
+None
+None
+  Stopping...

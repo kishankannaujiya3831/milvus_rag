@@ -1,0 +1,37 @@
+﻿question
+What is the significance of the Change history_CR number in tracking changes?
+What insights can be gained from the Change history_Subject/Comment field regarding the purpose of changes?
+"How does the Xn-C interface instance's setup and removal process impact node-related, non-UE associated signaling?"
+What implications does the Note 2 implementation of partitioning value ranges have on managing UE-associated signaling connections?
+What is the primary characteristic of a change that has been recorded in the Change history_Date as None?
+What is the significance of the Change history_CR being 0323 for a change involving Stage-2 corrections for NR sidelink communication?
+"How does the Change history_Rev being ""-"" for a change involving clarifying the use of PNI-NPN term in RAN specifications affect its management?"
+How does the combination of Change history_Date being None and Change history_CR being 0323 for a change involving Stage-2 corrections for NR sidelink communication affect its impact on network performance?
+What is the purpose of providing two transport layer addresses of different versions by the core network?
+How does the UE History Information collected by the source NG-RAN node contribute to Handover Preparation procedures?
+"What is the significance of updating the time UE stayed in cell for the latest PCell entry (i.e., the source cell) during CHO?"
+How does the collection and storage of UE History Information by the source NG-RAN node impact the overall network performance during handovers?
+What is the primary purpose of a UE reporting its coarse location information to the NG-RAN in connected mode?
+What are the key measurements required from both the UE and gNB for location verification based on multi-RTT with a single satellite in NTN?
+How does network signaling enable coordination of TDM (Time Division Multiplexing) and FDM (Frequency Division Multiplexing) cell resources between MAC in the gNB and the corresponding entity in the ng-eNB?
+What are the implications of an NR cell using spectrum that overlaps or is adjacent to spectrum in use for E-UTRA cells?
+What is the primary purpose of RAN-assisted codec adaptation?
+How does NG-RAN control QoS flow to DRB mapping rules for each PDU session?
+What is the significance of marking downlink packets with QFI by NG-RAN?
+How does NG-RAN's use of QFI signaling enable more efficient resource allocation for non-GBR QoS flows?
+What is the primary characteristic of a change history that has been recognized by an ML model?
+What is the significance of QoE measurement collection for DASH streaming services in NR cells?
+What are the key differences between BAP header rewriting configuration provided via F1AP versus that provided by an ML model?
+How does QoE measurement collection for DASH streaming services in NR cells relate to BAP header rewriting configuration provided via F1AP?
+What is the primary reason for a gNB to trigger the release of UE resources at the last serving gNB during UE context retrieval success?
+"What is the difference between using SRB0 and SRB1 for setting up a new RRC connection, and how does this impact the UE's security configuration?"
+What are the implications of a gNB not supporting MBS for a UE in RRC_INACTIVE state that joined an MBS multicast session?
+"What are the implications of a gNB not supporting MBS on the overall performance of a cellular network, considering factors like network load, UE density, and specific services or applications in use?"
+What is the significance of Change history_Date being None in the change record?
+"What are the implications of a handover from NR to UTRAN, particularly in terms of radio resources preparation?"
+"How does the source NR node determine whether SRVCC operation is possible for a UE, and what are the implications of this determination?"
+What are the broader implications of integrating ML models into existing infrastructure for coverage class recognition and optimization?
+What is the primary characteristic of a coverage class that has been recognized by an ML model?
+What is the relationship between uplink buffer status reports (BSRs) and scheduling requests (SRs) in NR?
+How do power headroom reports (PHRs) support power-aware packet scheduling in NR?
+What is the significance of measuring transport volume and radio environment measurements for a UE's uplink in NR?

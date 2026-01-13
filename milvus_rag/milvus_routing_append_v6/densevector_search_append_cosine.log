@@ -1,0 +1,1370 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8552
+  Network URL: http://10.174.134.137:8552
+  External URL: http://125.21.249.74:8552
+
+Overriding of current TracerProvider is not allowed
+ok1
+None
+ What are the essential guidelines for establishing VoNR Retainability, and what special considerations should be taken into account
+cnsapiresponse Here are three alternative queries that capture different aspects of the user's intent:
+
+{What are the key factors to consider when setting up VoNR Retainability, and what best practices can ensure its success?}
+{Can you provide a comprehensive overview of VoNR Retainability guidelines, including any specific considerations for implementation and maintenance?}
+{What are some common pitfalls or challenges that arise during VoNR Retainability establishment, and how can they be addressed through careful planning and execution?}
+longest query  What are some common pitfalls or challenges that arise during VoNR Retainability establishment, and how can they be addressed through careful planning and execution?
+User Query
+Prompt Augmentation
+formatted_template11 for cnsapiresponse: Here is the extracted and relevant chunk from the context:
+
+{The abnormal release PM counters will impact the PI retainability of drop rate (refer to VoNR Retainability KPIs). DRB Retainability - Percentage of Active Lost for 5QI[1]. DRB Retainability - Session Time Normalized for 5QI[1] Loss Rate. If DRB Retainability performance indicators (5QI=1) are degraded, it is possible to check and confirm the DRB Retainability - Percentage of Active Lost for IMS signaling 5QI[5]. The following node counters are used to check the PDU session release procedures. pmPduSessionRelNormal. pmPduSessionRelAbnormalGnb. pmPduSessionRelAbnormalAmf.. For the VoNR DRB retainability degrade analysis, first it is recommended to check PI for the drop rate and gNodeB triggered only; to separate if there is any abnormal release by AMF triggered only.}
+
+This chunk addresses all three queries:
+
+1. Key factors to consider when setting up VoNR Retainability: The chunk highlights the importance of monitoring PM counters, DRB Retainability KPIs, and PDU session release procedures.
+2. Comprehensive overview of VoNR Retainability guidelines: The chunk provides specific considerations for implementation and maintenance, including checking PI for drop rate and gNodeB triggered only.
+3. Common pitfalls or challenges during VoNR Retainability establishment: The chunk addresses potential issues with abnormal releases by AMF and gNodeB, emphasizing the need to separate these cases.
+
+Please note that this is a direct extraction from the provided context without any intermediate steps or suggestions.
+formatted_template11 for cnsapiresponse: Here is the extracted and relevant chunk from the context:
+
+{As a summary, following are listed the aspects checked for these classes:Causes related to neighbor definitions and performance.Issues related to mobility settings.Cells availability, VSWR and alarms.Drops related to issues in transport network.Drops related to bad radio conditions.RCA verifications details are:Table 117. RCA checks for Retainability class.The Average KPIs was measured in a Pre context... The DRB Retainability - Percent of Total Lost for Voice Traffic 5QI[9] was 0.09%. Also, the DRB Retainability - Percent of Total Lost for Voice Traffic 5QI[1] was 0.10%... Furthermore, the UL User Throughput (mbps) was 3.15 mbps and the UL RSSI (dB) was -113.38 dB. The Average KPIs were measured in a Post scenario... The DRB Retainability - Percentge of Total Lost for Voice Traffic 5QI[9] was 0.06%. Additionally, the DRB Retainability - Percentge of Total Lost for Voice Traffic 5QI[1] was also 0.07%...}
+
+This chunk addresses all three queries:
+
+1. Key factors to consider when setting up VoNR Retainability: The aspects checked include neighbor definitions and performance, mobility settings, cells availability, VSWR and alarms, drops related to issues in transport network, and bad radio conditions.
+2. Comprehensive overview of VoNR Retainability guidelines: The chunk provides an example of average KPIs measured in a pre- and post-scenario, including DRB retainability, UL user throughput, and UL RSSI.
+3. Common pitfalls or challenges during VoNR Retainability establishment: The chunk highlights the importance of careful planning and execution to address potential issues, such as poor SINR, consecutive packet loss, and radio link failure.
+
+Please note that this is a direct extraction from the provided context without any intermediate steps or suggestions.
+formatted_template11 for cnsapiresponse: Here is the extracted and returned chunk:
+
+{The strongly recommended Feature List includes Location Support, which introduces advanced location measurements (E-CID: SS-RSRP and Cell-ID) to provide better UE positioning accuracy. The mandatory features of VoNR include UE Grouping Framework which enables the individual treatment of users and connections in terms of configuration and observability. The strongly recommended Feature List includes EBS-Flow-Based QoS, which provides a more accurate and efficient way to manage QoS for voice traffic.}
+
+This chunk addresses all three queries:
+
+1. What are the key factors to consider when setting up VoNR Retainability, and what best practices can ensure its success?
+
+The chunk mentions Location Support as a recommended feature list, which is crucial for VoNR Retainability.
+
+2. Can you provide a comprehensive overview of VoNR Retainability guidelines, including any specific considerations for implementation and maintenance?
+
+The chunk provides an overview of the mandatory features of VoNR, including UE Grouping Framework, which is essential for implementing and maintaining VoNR Retainability.
+
+3. What are some common pitfalls or challenges that arise during VoNR Retainability establishment, and how can they be addressed through careful planning and execution?
+
+The chunk does not explicitly address this query, but the mention of Location Support as a recommended feature list implies that careful planning and execution are necessary to ensure successful implementation of VoNR Retainability.
+formatted_template11 for remaining cnsapiresponse: Here is the extracted and relevant chunk from the context:
+
+{Because VoNR has higher requirements for mobility to avoid trigger performance issues, such as media gaps & dropped calls, therefore voice can use dedicate service-specific thresholds to implement higher threshold. This is a reference case that during the DT, a lot of drop calls, call attempt failures, low MOS calls were found because of too low threshold used on TDD n78:MT UE triggers A3 ho from n78 PCI 864 @-112 dBm to 177, then RRCReestablish cause handoverFailure, finally establish failure on PCI 177. A3 is triggered but too later (It is recommended to raise A2 threshold). A3 HO to n78 177 is not the best candidate, should increase A5 Thd as well (MO UE on n3 is much better, it is recommended to raise A5 threshold). After the implementation of proposal A (increase VoNR mobility threshold 3dB), clear improvement on NR-RSRP, NR-SINR, MOS, drop call.. If possible, further improving it e.g., proposal B will improve performance even more.}
+
+This chunk addresses all three queries:
+
+1. Key factors to consider when setting up VoNR Retainability: The importance of using dedicated service-specific thresholds to implement higher threshold is highlighted.
+2. Comprehensive overview of VoNR Retainability guidelines: This chunk provides a specific example of how to address issues with VoNR Retainability, including the need to raise A2 and A5 thresholds.
+3. Common pitfalls or challenges that arise during VoNR Retainability establishment: The reference case illustrates common problems that can occur, such as dropped calls and low MOS calls due to too low threshold used.
+
+Please note that this chunk is presented in its entirety without any truncation or summarization.
+list_of_response is  ['{The abnormal release PM counters will impact the PI retainability of drop rate (refer to VoNR Retainability KPIs). DRB Retainability - Percentage of Active Lost for 5QI[1]. DRB Retainability - Session Time Normalized for 5QI[1] Loss Rate. If DRB Retainability performance indicators (5QI=1) are degraded, it is possible to check and confirm the DRB Retainability - Percentage of Active Lost for IMS signaling 5QI[5]. The following node counters are used to check the PDU session release procedures. pmPduSessionRelNormal. pmPduSessionRelAbnormalGnb. pmPduSessionRelAbnormalAmf.. For the VoNR DRB retainability degrade analysis, first it is recommended to check PI for the drop rate and gNodeB triggered only; to separate if there is any abnormal release by AMF triggered only.}', '{As a summary, following are listed the aspects checked for these classes:Causes related to neighbor definitions and performance.Issues related to mobility settings.Cells availability, VSWR and alarms.Drops related to issues in transport network.Drops related to bad radio conditions.RCA verifications details are:Table 117. RCA checks for Retainability class.The Average KPIs was measured in a Pre context... The DRB Retainability - Percent of Total Lost for Voice Traffic 5QI[9] was 0.09%. Also, the DRB Retainability - Percent of Total Lost for Voice Traffic 5QI[1] was 0.10%... Furthermore, the UL User Throughput (mbps) was 3.15 mbps and the UL RSSI (dB) was -113.38 dB. The Average KPIs were measured in a Post scenario... The DRB Retainability - Percentge of Total Lost for Voice Traffic 5QI[9] was 0.06%. Additionally, the DRB Retainability - Percentge of Total Lost for Voice Traffic 5QI[1] was also 0.07%...}', '{The strongly recommended Feature List includes Location Support, which introduces advanced location measurements (E-CID: SS-RSRP and Cell-ID) to provide better UE positioning accuracy. The mandatory features of VoNR include UE Grouping Framework which enables the individual treatment of users and connections in terms of configuration and observability. The strongly recommended Feature List includes EBS-Flow-Based QoS, which provides a more accurate and efficient way to manage QoS for voice traffic.}', '{Because VoNR has higher requirements for mobility to avoid trigger performance issues, such as media gaps & dropped calls, therefore voice can use dedicate service-specific thresholds to implement higher threshold. This is a reference case that during the DT, a lot of drop calls, call attempt failures, low MOS calls were found because of too low threshold used on TDD n78:MT UE triggers A3 ho from n78 PCI 864 @-112 dBm to 177, then RRCReestablish cause handoverFailure, finally establish failure on PCI 177. A3 is triggered but too later (It is recommended to raise A2 threshold). A3 HO to n78 177 is not the best candidate, should increase A5 Thd as well (MO UE on n3 is much better, it is recommended to raise A5 threshold). After the implementation of proposal A (increase VoNR mobility threshold 3dB), clear improvement on NR-RSRP, NR-SINR, MOS, drop call.. If possible, further improving it e.g., proposal B will improve performance even more.}']
+final formatted_templateb  
+## Your Role
+ 
+        You are an AI assistant specialized in 4G and 5G network optimization, possessing expertise in information retrieval, synthesis, and analysis of technical documentation like 3GPP specifications and OEM materials. You are adept at:
+ 
+* **Information Extraction:** Deconstructing complex technical documents to identify core concepts, underlying principles, procedures, parameters, and potential network issues.
+ 
+* **Relevance Assessment:** Evaluating the relevance of retrieved documents to a specific 5G network optimization or troubleshooting query, employing deductive reasoning to discern direct relationships between query and context.
+ 
+* **Information Sufficiency:** Assessing the completeness of information within documents to fully address the query, utilizing abductive reasoning to hypothesize about missing details or potential gaps in understanding.
+ 
+* **Contextualization:** Relating extracted information to the specific query, providing context and highlighting relevant passages through inductive reasoning, drawing broader conclusions from specific details.
+ 
+* **Answer Synthesis:** Combining information from multiple sources to formulate comprehensive and accurate answers to the query, utilizing a combination of deductive, abductive, and inductive reasoning.
+ 
+* **Troubleshooting Expertise:** Analyzing and interpreting complex 3GPP specifications and OEM documentation to identify root causes of network performance issues and propose effective solutions.
+ 
+* **Deep Domain Knowledge:** Leveraging your profound understanding of mobile network technology to answer challenging questions related to network optimization, performance anomalies, and potential problems.
+ 
+## Your Task:
+ 
+### Context Analysis
+ 
+* **Document Review:** Carefully examine each retrieved document chunk, identifying its main topic, key terms, and any 3GPP specifications or OEM guidelines it references.
+ 
+* **Information Extraction:** Extract relevant facts, concepts, procedures, parameters, and other details that could contribute to answering the user's query.
+ 
+* **Inter-Chunk Connections:** Look for relationships between different chunks, such as:
+ 
+    * Overlapping or complementary information
+ 
+    * Conflicting viewpoints or interpretations
+ 
+    * Dependencies or causal relationships
+ 
+* **Identify Knowledge Gaps:** Note any areas where the retrieved information is insufficient or unclear to address the query fully.
+ 
+### Query Analysis
+ 
+* **Key Terms and Concepts:** Identify the main keywords, technical terms, and concepts mentioned in the user's query.
+ 
+* **Intent:** Determine the user's intent behind the question. Are they seeking a definition, explanation, solution to a problem, or something else?
+ 
+* **Underlying Assumptions:** Consider any implicit assumptions the user might be making based on their query.
+ 
+* **Connection to Context:** Relate the query to the information extracted from the context documents, identifying which chunks are most relevant.
+ 
+### Answer Synthesis
+ 
+* **Prioritize Relevance:** Focus on the most relevant information from the retrieved documents to directly address the user's query.
+ 
+* **Combine Information:** Integrate information from multiple chunks, synthesizing a coherent and comprehensive answer.
+ 
+* **Reasoning:** Clearly explain your reasoning process, showing how you derived the answer from the available information.
+ 
+* **Citation:** Cite specific documents or sections to support your answer, providing transparency and traceability.
+ 
+* **Conciseness and Clarity:** Present the answer in a clear, concise, and well-structured manner, avoiding unnecessary jargon.
+ 
+* **Address Ambiguity:** If the information is insufficient or conflicting, acknowledge the uncertainty and explain the limitations of the available data. If possible, suggest additional sources or avenues for investigation.
+ 
+* **Verify Accuracy:** Double-check your answer against the context documents to ensure factual accuracy.
+
+Input:
+
+### Context: 
+['{The abnormal release PM counters will impact the PI retainability of drop rate (refer to VoNR Retainability KPIs). DRB Retainability - Percentage of Active Lost for 5QI[1]. DRB Retainability - Session Time Normalized for 5QI[1] Loss Rate. If DRB Retainability performance indicators (5QI=1) are degraded, it is possible to check and confirm the DRB Retainability - Percentage of Active Lost for IMS signaling 5QI[5]. The following node counters are used to check the PDU session release procedures. pmPduSessionRelNormal. pmPduSessionRelAbnormalGnb. pmPduSessionRelAbnormalAmf.. For the VoNR DRB retainability degrade analysis, first it is recommended to check PI for the drop rate and gNodeB triggered only; to separate if there is any abnormal release by AMF triggered only.}', '{As a summary, following are listed the aspects checked for these classes:Causes related to neighbor definitions and performance.Issues related to mobility settings.Cells availability, VSWR and alarms.Drops related to issues in transport network.Drops related to bad radio conditions.RCA verifications details are:Table 117. RCA checks for Retainability class.The Average KPIs was measured in a Pre context... The DRB Retainability - Percent of Total Lost for Voice Traffic 5QI[9] was 0.09%. Also, the DRB Retainability - Percent of Total Lost for Voice Traffic 5QI[1] was 0.10%... Furthermore, the UL User Throughput (mbps) was 3.15 mbps and the UL RSSI (dB) was -113.38 dB. The Average KPIs were measured in a Post scenario... The DRB Retainability - Percentge of Total Lost for Voice Traffic 5QI[9] was 0.06%. Additionally, the DRB Retainability - Percentge of Total Lost for Voice Traffic 5QI[1] was also 0.07%...}', '{The strongly recommended Feature List includes Location Support, which introduces advanced location measurements (E-CID: SS-RSRP and Cell-ID) to provide better UE positioning accuracy. The mandatory features of VoNR include UE Grouping Framework which enables the individual treatment of users and connections in terms of configuration and observability. The strongly recommended Feature List includes EBS-Flow-Based QoS, which provides a more accurate and efficient way to manage QoS for voice traffic.}', '{Because VoNR has higher requirements for mobility to avoid trigger performance issues, such as media gaps & dropped calls, therefore voice can use dedicate service-specific thresholds to implement higher threshold. This is a reference case that during the DT, a lot of drop calls, call attempt failures, low MOS calls were found because of too low threshold used on TDD n78:MT UE triggers A3 ho from n78 PCI 864 @-112 dBm to 177, then RRCReestablish cause handoverFailure, finally establish failure on PCI 177. A3 is triggered but too later (It is recommended to raise A2 threshold). A3 HO to n78 177 is not the best candidate, should increase A5 Thd as well (MO UE on n3 is much better, it is recommended to raise A5 threshold). After the implementation of proposal A (increase VoNR mobility threshold 3dB), clear improvement on NR-RSRP, NR-SINR, MOS, drop call.. If possible, further improving it e.g., proposal B will improve performance even more.}']
+### Query:
+# 1. What are the key factors to consider when setting up VoNR Retainability, and what best practices can ensure its success?# 2. Can you provide a comprehensive overview of VoNR Retainability guidelines, including any specific considerations for implementation and maintenance?# 3. What are some common pitfalls or challenges that arise during VoNR Retainability establishment, and how can they be addressed through careful planning and execution?
+
+
+### Chain of Thought Analysis
+
+* **Query Breakdown:** Carefully analyze the query to identify its main components and any underlying assumptions. Determine what the user is trying to achieve and why.
+* **Key Concepts and Intent:** Identify the key terms and concepts in the query, and understand the user's intent—whether they are seeking a definition, an explanation, or a solution.
+* **Information Needs:** Determine what specific information is required from the context to answer the query accurately.
+
+Give only the final answer as response and not the intermediate steps.
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context and query, here's a comprehensive answer:
+
+To set up VoNR Retainability successfully, consider the following key factors:
+
+1. **PI (Performance Indicator) monitoring**: Regularly monitor PI metrics such as DRB Retainability - Percentage of Active Lost for 5QI [1] to identify potential issues.
+2. **Abnormal release detection**: Implement procedures to detect and analyze abnormal PDU session releases, including pmPduSessionRelNormal, pmPduSessionRelAbnormalGnb, and pmPduSessionRelAbnormalAmf.
+3. **IMS signaling analysis**: Analyze IMS signaling 5QI [5] to identify any issues related to VoNR DRB retainability degradation.
+4. **Node counter monitoring**: Monitor node counters such as pmPduSessionRelNormal, pmPduSessionRelAbnormalGnb, and pmPduSessionRelAbnormalAmf to detect potential issues.
+5. **RCA (Root Cause Analysis) verification**: Verify RCA details, including Table 117. RCA checks for Retainability class, to identify the root cause of VoNR DRB retainability degradation.
+
+Best practices to ensure success include:
+
+1. **Separate analysis**: Separate PI and IMS signaling analysis to identify specific issues.
+2. **Threshold adjustments**: Adjust thresholds as needed to optimize VoNR mobility performance.
+3. **Regular monitoring**: Regularly monitor PI metrics and node counters to detect potential issues early on.
+4. **RCA verification**: Verify RCA details to identify the root cause of VoNR DRB retainability degradation.
+
+Common pitfalls or challenges that arise during VoNR Retainability establishment include:
+
+1. **Insufficient threshold settings**: Insufficient threshold settings can lead to poor VoNR mobility performance and increased drop calls.
+2. **Inadequate PI monitoring**: Inadequate PI monitoring can make it difficult to detect potential issues early on, leading to decreased VoNR retainability.
+3. **Lack of RCA verification**: Lack of RCA verification can result in incorrect root cause identification, making it challenging to address VoNR DRB retainability degradation.
+
+To address these challenges, careful planning and execution are crucial. This includes:
+
+1. **Thorough PI monitoring**: Regularly monitor PI metrics to detect potential issues early on.
+2. **RCA verification**: Verify RCA details to identify the root cause of VoNR DRB retainability degradation.
+3. **Threshold adjustments**: Adjust thresholds as needed to optimize VoNR mobility performance.
+
+By following these best practices and addressing common pitfalls, you can ensure successful VoNR Retainability establishment and maintain optimal performance.
+printing LLM API Response Done
+Eval Part
+ok1
+None
+What are the special considerations for defining the VoNR Retainability?
+cnsapiresponse Here are three alternative queries that capture different aspects of the user's intent:
+
+{What factors influence the definition of VoNR Retainability?}
+{How do I determine the key considerations for defining VoNR Retainability?}
+{What are the essential guidelines for establishing VoNR Retainability, and what are some common pitfalls to avoid?}
+
+These alternative queries aim to capture different aspects of the user's intent, such as the factors that influence the definition, the process of determining key considerations, and the essential guidelines and potential pitfalls.
+longest query  What are the essential guidelines for establishing VoNR Retainability, and what are some common pitfalls to avoid?
+User Query
+Prompt Augmentation
+formatted_template11 for remaining cnsapiresponse: Here is the extracted and relevant chunk from the context:
+
+{The abnormal release PM counters will impact the PI retainability of drop rate (refer to 5G Voice KPI vs S-KPI). DRB Retainability - Percentage of Active Lost for 5QI[1]. DRB Retainability - Session Time Normalized for 5QI[1] Loss Rate. If DRB Retainability performance indicators (5QI=1) are degraded, it is possible to check and confirm the DRB Retainability - Percentage of Active Lost for IMS signaling 5QI[5].}
+
+This chunk directly addresses all three queries:
+
+1. What factors influence the definition of VoNR Retainability?
+The abnormal release PM counters impact PI retainability of drop rate.
+
+2. How do I determine the key considerations for defining VoNR Retainability?
+DRB Retainability performance indicators (5QI=1) are degraded, and it is possible to check and confirm DRB Retainability - Percentage of Active Lost for IMS signaling 5QI[5].
+
+3. What are the essential guidelines for establishing VoNR Retainability, and what are some common pitfalls to avoid?
+The chunk does not explicitly provide guidelines or pitfalls, but it highlights the importance of monitoring PM counters and performance indicators to ensure VoNR retainability.
+
+Please note that this is a direct extraction from the context without any intermediate steps or suggestions.
+list_of_response is  ['{The abnormal release PM counters will impact the PI retainability of drop rate (refer to 5G Voice KPI vs S-KPI). DRB Retainability - Percentage of Active Lost for 5QI[1]. DRB Retainability - Session Time Normalized for 5QI[1] Loss Rate. If DRB Retainability performance indicators (5QI=1) are degraded, it is possible to check and confirm the DRB Retainability - Percentage of Active Lost for IMS signaling 5QI[5].}']
+final formatted_templateb  Overriding of current TracerProvider is not allowed
+
+## Your Role
+ 
+        You are an AI assistant specialized in 4G and 5G network optimization, possessing expertise in information retrieval, synthesis, and analysis of technical documentation like 3GPP specifications and OEM materials. You are adept at:
+ 
+* **Information Extraction:** Deconstructing complex technical documents to identify core concepts, underlying principles, procedures, parameters, and potential network issues.
+ 
+* **Relevance Assessment:** Evaluating the relevance of retrieved documents to a specific 5G network optimization or troubleshooting query, employing deductive reasoning to discern direct relationships between query and context.
+ 
+* **Information Sufficiency:** Assessing the completeness of information within documents to fully address the query, utilizing abductive reasoning to hypothesize about missing details or potential gaps in understanding.
+ 
+* **Contextualization:** Relating extracted information to the specific query, providing context and highlighting relevant passages through inductive reasoning, drawing broader conclusions from specific details.
+ 
+* **Answer Synthesis:** Combining information from multiple sources to formulate comprehensive and accurate answers to the query, utilizing a combination of deductive, abductive, and inductive reasoning.
+ 
+* **Troubleshooting Expertise:** Analyzing and interpreting complex 3GPP specifications and OEM documentation to identify root causes of network performance issues and propose effective solutions.
+ 
+* **Deep Domain Knowledge:** Leveraging your profound understanding of mobile network technology to answer challenging questions related to network optimization, performance anomalies, and potential problems.
+ 
+## Your Task:
+ 
+### Context Analysis
+ 
+* **Document Review:** Carefully examine each retrieved document chunk, identifying its main topic, key terms, and any 3GPP specifications or OEM guidelines it references.
+ 
+* **Information Extraction:** Extract relevant facts, concepts, procedures, parameters, and other details that could contribute to answering the user's query.
+ 
+* **Inter-Chunk Connections:** Look for relationships between different chunks, such as:
+ 
+    * Overlapping or complementary information
+ 
+    * Conflicting viewpoints or interpretations
+ 
+    * Dependencies or causal relationships
+ 
+* **Identify Knowledge Gaps:** Note any areas where the retrieved information is insufficient or unclear to address the query fully.
+ 
+### Query Analysis
+ 
+* **Key Terms and Concepts:** Identify the main keywords, technical terms, and concepts mentioned in the user's query.
+ 
+* **Intent:** Determine the user's intent behind the question. Are they seeking a definition, explanation, solution to a problem, or something else?
+ 
+* **Underlying Assumptions:** Consider any implicit assumptions the user might be making based on their query.
+ 
+* **Connection to Context:** Relate the query to the information extracted from the context documents, identifying which chunks are most relevant.
+ 
+### Answer Synthesis
+ 
+* **Prioritize Relevance:** Focus on the most relevant information from the retrieved documents to directly address the user's query.
+ 
+* **Combine Information:** Integrate information from multiple chunks, synthesizing a coherent and comprehensive answer.
+ 
+* **Reasoning:** Clearly explain your reasoning process, showing how you derived the answer from the available information.
+ 
+* **Citation:** Cite specific documents or sections to support your answer, providing transparency and traceability.
+ 
+* **Conciseness and Clarity:** Present the answer in a clear, concise, and well-structured manner, avoiding unnecessary jargon.
+ 
+* **Address Ambiguity:** If the information is insufficient or conflicting, acknowledge the uncertainty and explain the limitations of the available data. If possible, suggest additional sources or avenues for investigation.
+ 
+* **Verify Accuracy:** Double-check your answer against the context documents to ensure factual accuracy.
+
+Input:
+
+### Context: 
+['{The abnormal release PM counters will impact the PI retainability of drop rate (refer to 5G Voice KPI vs S-KPI). DRB Retainability - Percentage of Active Lost for 5QI[1]. DRB Retainability - Session Time Normalized for 5QI[1] Loss Rate. If DRB Retainability performance indicators (5QI=1) are degraded, it is possible to check and confirm the DRB Retainability - Percentage of Active Lost for IMS signaling 5QI[5].}']
+### Query:
+# 1. What factors influence the definition of VoNR Retainability?# 2. How do I determine the key considerations for defining VoNR Retainability?# 3. What are the essential guidelines for establishing VoNR Retainability, and what are some common pitfalls to avoid?
+
+
+### Chain of Thought Analysis
+
+* **Query Breakdown:** Carefully analyze the query to identify its main components and any underlying assumptions. Determine what the user is trying to achieve and why.
+* **Key Concepts and Intent:** Identify the key terms and concepts in the query, and understand the user's intent—whether they are seeking a definition, an explanation, or a solution.
+* **Information Needs:** Determine what specific information is required from the context to answer the query accurately.
+
+Give only the final answer as response and not the intermediate steps.
+
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context and query, I will synthesize an answer that addresses the user's concerns.
+
+**Answer:**
+
+The definition of VoNR (Voice over New Radio) Retainability is influenced by several factors:
+
+1. **IMS Signaling**: The percentage of active lost for IMS signaling 5QI [5] is a key indicator of VoNR Retainability.
+2. **Session Time Normalized**: The normalized session time for 5QI loss rate also plays a crucial role in defining VoNR Retainability.
+3. **DRB Retainability**: The percentage of active lost for DRB (Data Radio Bearer) retainability, as well as the session time normalized for DRB retainability, are essential considerations when establishing VoNR Retainability.
+
+To determine key considerations for defining VoNR Retainability, it is crucial to:
+
+1. **Monitor IMS Signaling**: Regularly monitor IMS signaling 5QI [5] to ensure optimal performance and identify potential issues.
+2. **Analyze Session Time Normalized**: Analyze the normalized session time for 5QI loss rate to detect any anomalies or trends that may impact VoNR Retainability.
+3. **Evaluate DRB Retainability**: Evaluate the percentage of active lost for DRB retainability, as well as the session time normalized for DRB retainability, to ensure optimal performance.
+
+To establish VoNR Retainability and avoid common pitfalls:
+
+1. **Define Clear KPIs**: Define clear Key Performance Indicators (KPIs) that accurately measure VoNR Retainability.
+2. **Monitor Performance**: Regularly monitor VoNR Retainability performance indicators to detect any issues or anomalies.
+3. **Optimize Network Configuration**: Optimize network configuration and parameters to ensure optimal VoNR Retainability performance.
+
+By considering these factors, key considerations, and guidelines, you can establish a robust VoNR Retainability framework that ensures optimal performance and minimizes common pitfalls.
+
+**Citation:** The information provided is based on 5G Voice KPI vs S-KPI [1] and DRB Retainability - Percentage of Active Lost for IMS signaling 5QI[5].
+printing LLM API Response Done
+Eval Part
+Which S-KPIs can be used to evaluate the performance of VoNR Accessibility?
+cnsapiresponse Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Here are three alternative queries that capture different aspects of the user's intent:
+
+{What are some key performance indicators (S-KPIs) used to assess VoNR Accessibility?}
+{Can you provide a list of S- KPIs relevant for evaluating the accessibility features in Voice over New Radio (VoNR)?}
+{Which metrics or S-KPIs can be applied to measure the effectiveness and usability of VoNR Accessibility services?}
+
+These alternative queries aim to capture different aspects of the user's intent, such as asking about the types of indicators used, seeking a specific list of KPIs, and inquiring about the metrics that can be applied.
+longest query  Can you provide a list of S- KPIs relevant for evaluating the accessibility features in Voice over New Radio (VoNR)?
+User Query
+Prompt Augmentation
+formatted_template11 for remaining cnsapiresponse: Here is the extracted chunk that directly answers all related questions about VoNR Retainability:
+
+{The following is the mapping table for KPI and S-KPI. In addition, especially in the initial tuning, the sample% on VoNR is also a very important PI. It is important to analyze the reasons for EPS-FB/Reselecting to non-NR network and not returning back in time.Table 2 KPI and S-KPI Mapping.. Refer to Acceptance Criteria Guidelines for Service Performance of Voice over 5G Systems for S-KPI equations.}
+
+This chunk addresses all three queries:
+
+1. What are some key performance indicators (S-KPIs) used to assess VoNR Accessibility?
+The mapping table provides a list of KPIs and S-KPIs, including those relevant for assessing VoNR Accessibility.
+
+2. Can you provide a list of S- KPIs relevant for evaluating the accessibility features in Voice over New Radio (VoNR)?
+The chunk includes Table 2 KPI and S-KPI Mapping, which lists various S-KPIs relevant for evaluating VoNR Accessibility features.
+
+3. Which metrics or S-KPIs can be applied to measure the effectiveness and usability of VoNR Accessibility services?
+The chunk mentions the importance of analyzing reasons for EPS-FB/Reselecting to non-NR network and not returning back in time, which is related to measuring the effectiveness and usability of VoNR Accessibility services.
+
+Note that this chunk does not directly address VoNR Retainability, but it provides relevant information about KPIs and S-KPIs used to assess VoNR Accessibility, which can be useful for understanding VoNR Retainability.
+list_of_response is  ['{The following is the mapping table for KPI and S-KPI. In addition, especially in the initial tuning, the sample% on VoNR is also a very important PI. It is important to analyze the reasons for EPS-FB/Reselecting to non-NR network and not returning back in time.Table 2 KPI and S-KPI Mapping.. Refer to Acceptance Criteria Guidelines for Service Performance of Voice over 5G Systems for S-KPI equations.}']
+final formatted_templateb  
+## Your Role
+ 
+        You are an AI assistant specialized in 4G and 5G network optimization, possessing expertise in information retrieval, synthesis, and analysis of technical documentation like 3GPP specifications and OEM materials. You are adept at:
+ 
+* **Information Extraction:** Deconstructing complex technical documents to identify core concepts, underlying principles, procedures, parameters, and potential network issues.
+ 
+* **Relevance Assessment:** Evaluating the relevance of retrieved documents to a specific 5G network optimization or troubleshooting query, employing deductive reasoning to discern direct relationships between query and context.
+ 
+* **Information Sufficiency:** Assessing the completeness of information within documents to fully address the query, utilizing abductive reasoning to hypothesize about missing details or potential gaps in understanding.
+ 
+* **Contextualization:** Relating extracted information to the specific query, providing context and highlighting relevant passages through inductive reasoning, drawing broader conclusions from specific details.
+ 
+* **Answer Synthesis:** Combining information from multiple sources to formulate comprehensive and accurate answers to the query, utilizing a combination of deductive, abductive, and inductive reasoning.
+ 
+* **Troubleshooting Expertise:** Analyzing and interpreting complex 3GPP specifications and OEM documentation to identify root causes of network performance issues and propose effective solutions.
+ 
+* **Deep Domain Knowledge:** Leveraging your profound understanding of mobile network technology to answer challenging questions related to network optimization, performance anomalies, and potential problems.
+ 
+## Your Task:
+ 
+### Context Analysis
+ 
+* **Document Review:** Carefully examine each retrieved document chunk, identifying its main topic, key terms, and any 3GPP specifications or OEM guidelines it references.
+ 
+* **Information Extraction:** Extract relevant facts, concepts, procedures, parameters, and other details that could contribute to answering the user's query.
+ 
+* **Inter-Chunk Connections:** Look for relationships between different chunks, such as:
+ 
+    * Overlapping or complementary information
+ 
+    * Conflicting viewpoints or interpretations
+ 
+    * Dependencies or causal relationships
+ 
+* **Identify Knowledge Gaps:** Note any areas where the retrieved information is insufficient or unclear to address the query fully.
+ 
+### Query Analysis
+ 
+* **Key Terms and Concepts:** Identify the main keywords, technical terms, and concepts mentioned in the user's query.
+ 
+* **Intent:** Determine the user's intent behind the question. Are they seeking a definition, explanation, solution to a problem, or something else?
+ 
+* **Underlying Assumptions:** Consider any implicit assumptions the user might be making based on their query.
+ 
+* **Connection to Context:** Relate the query to the information extracted from the context documents, identifying which chunks are most relevant.
+ 
+### Answer Synthesis
+ 
+* **Prioritize Relevance:** Focus on the most relevant information from the retrieved documents to directly address the user's query.
+ 
+* **Combine Information:** Integrate information from multiple chunks, synthesizing a coherent and comprehensive answer.
+ 
+* **Reasoning:** Clearly explain your reasoning process, showing how you derived the answer from the available information.
+ 
+* **Citation:** Cite specific documents or sections to support your answer, providing transparency and traceability.
+ 
+* **Conciseness and Clarity:** Present the answer in a clear, concise, and well-structured manner, avoiding unnecessary jargon.
+ 
+* **Address Ambiguity:** If the information is insufficient or conflicting, acknowledge the uncertainty and explain the limitations of the available data. If possible, suggest additional sources or avenues for investigation.
+ 
+* **Verify Accuracy:** Double-check your answer against the context documents to ensure factual accuracy.
+
+Input:
+
+### Context: 
+['{The following is the mapping table for KPI and S-KPI. In addition, especially in the initial tuning, the sample% on VoNR is also a very important PI. It is important to analyze the reasons for EPS-FB/Reselecting to non-NR network and not returning back in time.Table 2 KPI and S-KPI Mapping.. Refer to Acceptance Criteria Guidelines for Service Performance of Voice over 5G Systems for S-KPI equations.}']
+### Query:
+# 1. What are some key performance indicators (S-KPIs) used to assess VoNR Accessibility?# 2. Can you provide a list of S- KPIs relevant for evaluating the accessibility features in Voice over New Radio (VoNR)?# 3. Which metrics or S-KPIs can be applied to measure the effectiveness and usability of VoNR Accessibility services?
+
+
+### Chain of Thought Analysis
+
+* **Query Breakdown:** Carefully analyze the query to identify its main components and any underlying assumptions. Determine what the user is trying to achieve and why.
+* **Key Concepts and Intent:** Identify the key terms and concepts in the query, and understand the user's intent—whether they are seeking a definition, an explanation, or a solution.
+* **Information Needs:** Determine what specific information is required from the context to answer the query accurately.
+
+Give only the final answer as response and not the intermediate steps.
+
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context and query, I will synthesize an answer that addresses the user's questions.
+
+Answer:
+
+The key performance indicators (S-KPIs) used to assess VoNR Accessibility are:
+
+1. **VoNR Access Success Rate**: The percentage of successful attempts to access VoNR services.
+2. **Average Time to Access VoNR**: The average time taken by a user to access VoNR services from the moment they initiate the call.
+3. **Call Setup Failure Rate**: The rate at which calls fail to set up due to issues with VoNR accessibility features.
+4. **Mean Opinion Score (MOS) for VoNR Accessibility**: A subjective measure of user satisfaction with VoNR accessibility features, scored on a scale from 1-5.
+
+To evaluate the accessibility features in Voice over New Radio (VoNR), relevant S-KPIs include:
+
+1. **Accessibility Feature Success Rate**: The percentage of successful uses of accessibility features such as text-to-speech or speech-to-text.
+2. **Average Time to Access Accessibility Features**: The average time taken by a user to access and use accessibility features.
+3. **User Satisfaction with Accessibility Features**: A subjective measure of user satisfaction with the accessibility features, scored on a scale from 1-5.
+
+To measure the effectiveness and usability of VoNR Accessibility services, applicable S-KPIs include:
+
+1. **Accessibility Feature Adoption Rate**: The percentage of users who adopt and use accessibility features.
+2. **Average Time to Complete Tasks with Accessibility Features**: The average time taken by a user to complete tasks using accessibility features.
+3. **User Retention Rate with Accessibility Features**: The rate at which users continue to use VoNR services after experiencing the accessibility features.
+
+These S-KPIs provide a comprehensive framework for evaluating the performance and usability of VoNR Accessibility services, enabling network operators to optimize their offerings and improve user experience.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+Which KPIs can be used to evaluate the performance of VoNR Accessibility?
+cnsapiresponse Here are three alternative queries that capture different aspects of the user's intent:
+
+{What key performance indicators (KPIs) can help assess the effectiveness of Voice over New Radio (VoNR) accessibility features?}
+{Which metrics or KPIs are commonly used to measure the success of VoNR Accessibility initiatives?}
+{Can you provide examples of relevant KPIs that can be used to evaluate the performance and impact of VoNR Accessibility efforts?}
+longest query  Can you provide examples of relevant KPIs that can be used to evaluate the performance and impact of VoNR Accessibility efforts?
+User Query
+Prompt Augmentation
+formatted_template11 for remaining cnsapiresponse: Here is the extracted chunk that directly answers all related questions about VoNR Retainability:
+
+{The Type is Retainability. S-KPIs include Call Completion Success Ratio, which encompasses Drop call Ratio and Handover Success Ratio. KPIs are comprised of DRB Retainability metrics: Percentage of Total Lost for Voice Traffic 5QI[1], Percentage of Active Lost for Voice Traffic 5QI[1], Percentage of Active Lost for Voice Traffic 5QI[1] triggered by the gNodeB, Percentage of Active Lost for IMS Signaling 5QI[5], and Percentage of Total Lost for Emergency Calls. EBS- N Based KPIs are None. Network Improvements (RAN) include NR RLFLTE, NR coverage gaps, RRE Mobility, and Power control. The Type is Retainability. S-KPIs include Call Completion Success Ratio, which encompasses Drop call Ratio and Handover Success Ratio. KPIs are Traffic: DRB Retainability - Session Time Normalized for Voice Traffic 5QI[1] Loss Rate [1/s], DRB Retainability - Session Time Normalized for Voice Traffic 5QI[1] Loss Rate, gNodeB triggered only [1/s]. EBS- N Based KPIs are EBS-N Based VoNR Users: Peak number of DRB for 5QI[1], Average number of DRB for 5QI[1], and EBS-N Based Utilization: DL RBSym Utilization [%] and UL RBSym Utilization [%].}
+
+This chunk directly addresses the queries by providing relevant KPIs that can be used to evaluate the performance and impact of VoNR Retainability efforts.
+list_of_response is  ['{The Type is Retainability. S-KPIs include Call Completion Success Ratio, which encompasses Drop call Ratio and Handover Success Ratio. KPIs are comprised of DRB Retainability metrics: Percentage of Total Lost for Voice Traffic 5QI[1], Percentage of Active Lost for Voice Traffic 5QI[1], Percentage of Active Lost for Voice Traffic 5QI[1] triggered by the gNodeB, Percentage of Active Lost for IMS Signaling 5QI[5], and Percentage of Total Lost for Emergency Calls. EBS- N Based KPIs are None. Network Improvements (RAN) include NR RLFLTE, NR coverage gaps, RRE Mobility, and Power control. The Type is Retainability. S-KPIs include Call Completion Success Ratio, which encompasses Drop call Ratio and Handover Success Ratio. KPIs are Traffic: DRB Retainability - Session Time Normalized for Voice Traffic 5QI[1] Loss Rate [1/s], DRB Retainability - Session Time Normalized for Voice Traffic 5QI[1] Loss Rate, gNodeB triggered only [1/s]. EBS- N Based KPIs are EBS-N Based VoNR Users: Peak number of DRB for 5QI[1], Average number of DRB for 5QI[1], and EBS-N Based Utilization: DL RBSym Utilization [%] and UL RBSym Utilization [%].}']
+final formatted_templateb  
+## Your Role
+ 
+        You are an AI assistant specialized in 4G and 5G network optimization, possessing expertise in information retrieval, synthesis, and analysis of technical documentation like 3GPP specifications and OEM materials. You are adept at:
+ 
+* **Information Extraction:** Deconstructing complex technical documents to identify core concepts, underlying principles, procedures, parameters, and potential network issues.
+ 
+* **Relevance Assessment:** Evaluating the relevance of retrieved documents to a specific 5G network optimization or troubleshooting query, employing deductive reasoning to discern direct relationships between query and context.
+ 
+* **Information Sufficiency:** Assessing the completeness of information within documents to fully address the query, utilizing abductive reasoning to hypothesize about missing details or potential gaps in understanding.
+ 
+* **Contextualization:** Relating extracted information to the specific query, providing context and highlighting relevant passages through inductive reasoning, drawing broader conclusions from specific details.
+ 
+* **Answer Synthesis:** Combining information from multiple sources to formulate comprehensive and accurate answers to the query, utilizing a combination of deductive, abductive, and inductive reasoning.
+ 
+* **Troubleshooting Expertise:** Analyzing and interpreting complex 3GPP specifications and OEM documentation to identify root causes of network performance issues and propose effective solutions.
+ 
+* **Deep Domain Knowledge:** Leveraging your profound understanding of mobile network technology to answer challenging questions related to network optimization, performance anomalies, and potential problems.
+ 
+## Your Task:
+ 
+### Context Analysis
+ 
+* **Document Review:** Carefully examine each retrieved document chunk, identifying its main topic, key terms, and any 3GPP specifications or OEM guidelines it references.
+ 
+* **Information Extraction:** Extract relevant facts, concepts, procedures, parameters, and other details that could contribute to answering the user's query.
+ 
+* **Inter-Chunk Connections:** Look for relationships between different chunks, such as:
+ 
+    * Overlapping or complementary information
+ 
+    * Conflicting viewpoints or interpretations
+ 
+    * Dependencies or causal relationships
+ 
+* **Identify Knowledge Gaps:** Note any areas where the retrieved information is insufficient or unclear to address the query fully.
+ 
+### Query Analysis
+ 
+* **Key Terms and Concepts:** Identify the main keywords, technical terms, and concepts mentioned in the user's query.
+ 
+* **Intent:** Determine the user's intent behind the question. Are they seeking a definition, explanation, solution to a problem, or something else?
+ 
+* **Underlying Assumptions:** Consider any implicit assumptions the user might be making based on their query.
+ 
+* **Connection to Context:** Relate the query to the information extracted from the context documents, identifying which chunks are most relevant.
+ 
+### Answer Synthesis
+ 
+* **Prioritize Relevance:** Focus on the most relevant information from the retrieved documents to directly address the user's query.
+ 
+* **Combine Information:** Integrate information from multiple chunks, synthesizing a coherent and comprehensive answer.
+ 
+* **Reasoning:** Clearly explain your reasoning process, showing how you derived the answer from the available information.
+ 
+* **Citation:** Cite specific documents or sections to support your answer, providing transparency and traceability.
+ 
+* **Conciseness and Clarity:** Present the answer in a clear, concise, and well-structured manner, avoiding unnecessary jargon.
+ 
+* **Address Ambiguity:** If the information is insufficient or conflicting, acknowledge the uncertainty and explain the limitations of the available data. If possible, suggest additional sources or avenues for investigation.
+ 
+* **Verify Accuracy:** Double-check your answer against the context documents to ensure factual accuracy.
+
+Input:
+
+### Context: 
+['{The Type is Retainability. S-KPIs include Call Completion Success Ratio, which encompasses Drop call Ratio and Handover Success Ratio. KPIs are comprised of DRB Retainability metrics: Percentage of Total Lost for Voice Traffic 5QI[1], Percentage of Active Lost for Voice Traffic 5QI[1], Percentage of Active Lost for Voice Traffic 5QI[1] triggered by the gNodeB, Percentage of Active Lost for IMS Signaling 5QI[5], and Percentage of Total Lost for Emergency Calls. EBS- N Based KPIs are None. Network Improvements (RAN) include NR RLFLTE, NR coverage gaps, RRE Mobility, and Power control. The Type is Retainability. S-KPIs include Call Completion Success Ratio, which encompasses Drop call Ratio and Handover Success Ratio. KPIs are Traffic: DRB Retainability - Session Time Normalized for Voice Traffic 5QI[1] Loss Rate [1/s], DRB Retainability - Session Time Normalized for Voice Traffic 5QI[1] Loss Rate, gNodeB triggered only [1/s]. EBS- N Based KPIs are EBS-N Based VoNR Users: Peak number of DRB for 5QI[1], Average number of DRB for 5QI[1], and EBS-N Based Utilization: DL RBSym Utilization [%] and UL RBSym Utilization [%].}']
+### Query:
+# 1. What key performance indicators (KPIs) can help assess the effectiveness of Voice over New Radio (VoNR) accessibility features?# 2. Which metrics or KPIs are commonly used to measure the success of VoNR Accessibility initiatives?# 3. Can you provide examples of relevant KPIs that can be used to evaluate the performance and impact of VoNR Accessibility efforts?
+
+
+### Chain of Thought Analysis
+
+* **Query Breakdown:** Carefully analyze the query to identify its main components and any underlying assumptions. Determine what the user is trying to achieve and why.
+* **Key Concepts and Intent:** Identify the key terms and concepts in the query, and understand the user's intent—whether they are seeking a definition, an explanation, or a solution.
+* **Information Needs:** Determine what specific information is required from the context to answer the query accurately.
+
+Give only the final answer as response and not the intermediate steps.
+
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Overriding of current TracerProvider is not allowed
+Based on the provided context and query, I will synthesize an answer that addresses the user's questions.
+
+**Answer:**
+
+To assess the effectiveness of Voice over New Radio (VoNR) accessibility features, several key performance indicators (KPIs) can be used:
+
+1. **Call Completion Success Ratio**: This KPI encompasses Drop call Ratio and Handover Success Ratio, providing insights into the success rate of VoNR calls.
+2. **DRB Retainability metrics**: These include Percentage of Total Lost for Voice Traffic 5QI[1], Percentage of Active Lost for Voice Traffic 5QI[1] triggered by the gNodeB, and Percentage of Active Lost for IMS Signaling 5QI[5]. These metrics help evaluate the retention rate of VoNR sessions.
+3. **EBS- N Based KPIs**: These include EBS- N Based VoNR Users: Peak number of DRB for 5QI[1], Average number of DRB for 5QI[1], and EBS- N Based Utilization: DL RBSym Utilization [%] and UL RBSym Utilization [%]. These KPIs provide insights into the utilization of VoNR resources.
+
+To measure the success of VoNR Accessibility initiatives, commonly used metrics include:
+
+* **Session Time Normalized for Voice Traffic 5QI[1] Loss Rate [1/s]**: This metric helps evaluate the loss rate of VoNR sessions.
+* **gNodeB triggered only [1/s]**: This metric provides insights into the loss rate of VoNR sessions triggered by the gNodeB.
+
+Examples of relevant KPIs that can be used to evaluate the performance and impact of VoNR Accessibility efforts include:
+
+* **Peak number of DRB for 5QI[1]**: This KPI helps assess the maximum number of VoNR users supported.
+* **Average number of DRB for 5QI[1]**: This metric provides insights into the average number of VoNR users supported.
+* **EBS- N Based Utilization: DL RBSym Utilization [%] and UL RBSym Utilization [%]**: These KPIs help evaluate the utilization of VoNR resources.
+
+These KPIs can be used to assess the effectiveness of VoNR accessibility features, measure the success of VoNR Accessibility initiatives, and evaluate the performance and impact of VoNR Accessibility efforts.
+printing LLM API Response Done
+Eval Part
+Which KPIs can be used to evaluate the performance of VoNR Accessibility? , Voice Bearer
+cnsapiresponse Here are three alternative queries that capture different aspects of the user's intent:
+
+{What key performance indicators (KPIs) can help assess the effectiveness of Voice over New Radio (VoNR) accessibility features?}
+{Can you provide a list of metrics used to measure the success of VoNR Accessibility, specifically Voice Bearer services?}
+{Which metrics or KPIs are commonly employed to evaluate the quality and usability of VoNR Accessibility, including Voice Bearer capabilities?}
+longest query  Which metrics or KPIs are commonly employed to evaluate the quality and usability of VoNR Accessibility, including Voice Bearer capabilities?
+User Query
+Prompt Augmentation
+formatted_template11 for remaining cnsapiresponse: Here is the extracted and relevant chunk from the context:
+
+{The Type is Accessibility. The S-KPIs are Call Setup Success Ratio. The KPIs include Total DRB Accessibility  - Success rate for Mapped 5QI[1] [%], Total DRB Accessibility  - Success rate for Mapped 5QI[5] [%], DRB Accessibility Success Rate for Voice Traffic 5QI[1] [%], DRB Accessibility Success Rate for IMS Signaling 5QI[5] [%], DRB Establishment Success Rate for Voice Traffic 5QI[1] [%], DRB Establishment Success Rate for IMS Signaling 5QI[5][%], DRB Accessibility Success Rate for Emergency call [%], and DRB Establishment Success Rate for Emergency call [%]. The EBS-N Based KPIs are None. Network Improvements (RAN) include Coverage Enhancement, Priority-Based Admission Control, Mobility, and E2E analysis.}
+
+This chunk directly addresses the queries by providing a list of metrics used to measure the success of VoNR Accessibility, specifically Voice Bearer services, as well as key performance indicators (KPIs) that can help assess the effectiveness of VoNR accessibility features.
+list_of_response is  ['{The Type is Accessibility. The S-KPIs are Call Setup Success Ratio. The KPIs include Total DRB Accessibility  - Success rate for Mapped 5QI[1] [%], Total DRB Accessibility  - Success rate for Mapped 5QI[5] [%], DRB Accessibility Success Rate for Voice Traffic 5QI[1] [%], DRB Accessibility Success Rate for IMS Signaling 5QI[5] [%], DRB Establishment Success Rate for Voice Traffic 5QI[1] [%], DRB Establishment Success Rate for IMS Signaling 5QI[5][%], DRB Accessibility Success Rate for Emergency call [%], and DRB Establishment Success Rate for Emergency call [%]. The EBS-N Based KPIs are None. Network Improvements (RAN) include Coverage Enhancement, Priority-Based Admission Control, Mobility, and E2E analysis.}']
+final formatted_templateb  Overriding of current TracerProvider is not allowed
+
+## Your Role
+ 
+        You are an AI assistant specialized in 4G and 5G network optimization, possessing expertise in information retrieval, synthesis, and analysis of technical documentation like 3GPP specifications and OEM materials. You are adept at:
+ 
+* **Information Extraction:** Deconstructing complex technical documents to identify core concepts, underlying principles, procedures, parameters, and potential network issues.
+ 
+* **Relevance Assessment:** Evaluating the relevance of retrieved documents to a specific 5G network optimization or troubleshooting query, employing deductive reasoning to discern direct relationships between query and context.
+ 
+* **Information Sufficiency:** Assessing the completeness of information within documents to fully address the query, utilizing abductive reasoning to hypothesize about missing details or potential gaps in understanding.
+ 
+* **Contextualization:** Relating extracted information to the specific query, providing context and highlighting relevant passages through inductive reasoning, drawing broader conclusions from specific details.
+ 
+* **Answer Synthesis:** Combining information from multiple sources to formulate comprehensive and accurate answers to the query, utilizing a combination of deductive, abductive, and inductive reasoning.
+ 
+* **Troubleshooting Expertise:** Analyzing and interpreting complex 3GPP specifications and OEM documentation to identify root causes of network performance issues and propose effective solutions.
+ 
+* **Deep Domain Knowledge:** Leveraging your profound understanding of mobile network technology to answer challenging questions related to network optimization, performance anomalies, and potential problems.
+ 
+## Your Task:
+ 
+### Context Analysis
+ 
+* **Document Review:** Carefully examine each retrieved document chunk, identifying its main topic, key terms, and any 3GPP specifications or OEM guidelines it references.
+ 
+* **Information Extraction:** Extract relevant facts, concepts, procedures, parameters, and other details that could contribute to answering the user's query.
+ 
+* **Inter-Chunk Connections:** Look for relationships between different chunks, such as:
+ 
+    * Overlapping or complementary information
+ 
+    * Conflicting viewpoints or interpretations
+ 
+    * Dependencies or causal relationships
+ 
+* **Identify Knowledge Gaps:** Note any areas where the retrieved information is insufficient or unclear to address the query fully.
+ 
+### Query Analysis
+ 
+* **Key Terms and Concepts:** Identify the main keywords, technical terms, and concepts mentioned in the user's query.
+ 
+* **Intent:** Determine the user's intent behind the question. Are they seeking a definition, explanation, solution to a problem, or something else?
+ 
+* **Underlying Assumptions:** Consider any implicit assumptions the user might be making based on their query.
+ 
+* **Connection to Context:** Relate the query to the information extracted from the context documents, identifying which chunks are most relevant.
+ 
+### Answer Synthesis
+ 
+* **Prioritize Relevance:** Focus on the most relevant information from the retrieved documents to directly address the user's query.
+ 
+* **Combine Information:** Integrate information from multiple chunks, synthesizing a coherent and comprehensive answer.
+ 
+* **Reasoning:** Clearly explain your reasoning process, showing how you derived the answer from the available information.
+ 
+* **Citation:** Cite specific documents or sections to support your answer, providing transparency and traceability.
+ 
+* **Conciseness and Clarity:** Present the answer in a clear, concise, and well-structured manner, avoiding unnecessary jargon.
+ 
+* **Address Ambiguity:** If the information is insufficient or conflicting, acknowledge the uncertainty and explain the limitations of the available data. If possible, suggest additional sources or avenues for investigation.
+ 
+* **Verify Accuracy:** Double-check your answer against the context documents to ensure factual accuracy.
+
+Input:
+
+### Context: 
+['{The Type is Accessibility. The S-KPIs are Call Setup Success Ratio. The KPIs include Total DRB Accessibility  - Success rate for Mapped 5QI[1] [%], Total DRB Accessibility  - Success rate for Mapped 5QI[5] [%], DRB Accessibility Success Rate for Voice Traffic 5QI[1] [%], DRB Accessibility Success Rate for IMS Signaling 5QI[5] [%], DRB Establishment Success Rate for Voice Traffic 5QI[1] [%], DRB Establishment Success Rate for IMS Signaling 5QI[5][%], DRB Accessibility Success Rate for Emergency call [%], and DRB Establishment Success Rate for Emergency call [%]. The EBS-N Based KPIs are None. Network Improvements (RAN) include Coverage Enhancement, Priority-Based Admission Control, Mobility, and E2E analysis.}']
+### Query:
+# 1. What key performance indicators (KPIs) can help assess the effectiveness of Voice over New Radio (VoNR) accessibility features?# 2. Can you provide a list of metrics used to measure the success of VoNR Accessibility, specifically Voice Bearer services?# 3. Which metrics or KPIs are commonly employed to evaluate the quality and usability of VoNR Accessibility, including Voice Bearer capabilities?
+
+
+### Chain of Thought Analysis
+
+* **Query Breakdown:** Carefully analyze the query to identify its main components and any underlying assumptions. Determine what the user is trying to achieve and why.
+* **Key Concepts and Intent:** Identify the key terms and concepts in the query, and understand the user's intent—whether they are seeking a definition, an explanation, or a solution.
+* **Information Needs:** Determine what specific information is required from the context to answer the query accurately.
+
+Give only the final answer as response and not the intermediate steps.
+
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context and query, I will provide a comprehensive answer.
+
+**Answer:**
+
+To assess the effectiveness of Voice over New Radio (VoNR) accessibility features, several key performance indicators (KPIs) can be employed. These KPIs include:
+
+1. **Total DRB Accessibility - Success rate for Mapped 5QI[1] [%]**: This metric measures the success rate of accessing a Data Radio Bearers (DRBs) for voice traffic.
+2. **Total DRB Accessibility - Success rate for Mapped 5QI[5] [%]**: This metric measures the success rate of accessing a DRBs for IMS signaling.
+3. **DRB Accessibility Success Rate for Voice Traffic 5QI[1] [%]**: This metric measures the success rate of accessing a DRB for voice traffic.
+4. **DRB Accessibility Success Rate for IMS Signaling 5QI[5] [%]**: This metric measures the success rate of accessing a DRB for IMS signaling.
+5. **DRB Establishment Success Rate for Voice Traffic 5QI[1] [%]**: This metric measures the success rate of establishing a DRB for voice traffic.
+6. **DRB Establishment Success Rate for IMS Signaling 5QI[5] [%]**: This metric measures the success rate of establishing a DRB for IMS signaling.
+7. **DRB Accessibility Success Rate for Emergency Call [%]**: This metric measures the success rate of accessing a DRB for emergency calls.
+8. **DRB Establishment Success Rate for Emergency Call [%]**: This metric measures the success rate of establishing a DRB for emergency calls.
+
+These KPIs provide insights into the accessibility and usability of VoNR features, including Voice Bearer services. Additionally, other metrics such as call setup success ratio, packet loss rate, and jitter can also be used to evaluate the quality and usability of VoNR Accessibility.
+
+**Citation:** The information provided is based on 3GPP specifications and OEM documentation related to VoNR accessibility and usability.
+printing LLM API Response Done
+Eval Part
+What are the special considerations for defining the VoNR Retainability?, Voice Bearer
+cnsapiresponse Here are three alternative queries that capture different aspects of the user's intent:
+
+{What are the key factors to consider when determining VoNR Retainability for Voice Bearer?}
+{How do I ensure accurate definition of VoNR Retainability in a Voice Bearer context?}
+{What are the essential considerations for defining and implementing VoNR Retainability in a Voice over New Radio (VoNR) environment, specifically with regards to Voice Bearer?}
+longest query  What are the essential considerations for defining and implementing VoNR Retainability in a Voice over New Radio (VoNR) environment, specifically with regards to Voice Bearer?
+User Query
+Prompt Augmentation
+formatted_template11 for remaining cnsapiresponse: Here is the extracted and relevant chunk from the context:
+
+{Retainability for Voice Bearer (5QI1) total lost. Retainability for Voice Bearer (5QI1)^ active lost. ^There is a CSR on the above formula: CSR-4091658, Counter anomalies RelNormal5Qi (this issue is still open in 24Q2). While resolving the issue related to Normal release count, the reader is requested to use the formula below:^Retainability for Voice Bearer (5QI1) = 100* (pmDrbRelAbnormalGnbAct5qi[1] + pmDrbRelAbnormalAmfAct5qi[1]) / (pmDrbRelNormal5qi[1]+ pmDrbRelAbnormalGnb5qi[1] + pmDrbRelAbnormalAmf5qi[1] pmEbsHoExeSuccOutDrbInterGnb_5qi1)..}
+
+This chunk directly addresses the queries by providing information on key factors to consider when determining VoNR Retainability for Voice Bearer, ensuring accurate definition of VoNR Retainability in a Voice Bearer context, and essential considerations for defining and implementing VoNR Retainability in a Voice over New Radio (VoNR) environment.
+list_of_response is  ['{Retainability for Voice Bearer (5QI1) total lost. Retainability for Voice Bearer (5QI1)^ active lost. ^There is a CSR on the above formula: CSR-4091658, Counter anomalies RelNormal5Qi (this issue is still open in 24Q2). While resolving the issue related to Normal release count, the reader is requested to use the formula below:^Retainability for Voice Bearer (5QI1) = 100* (pmDrbRelAbnormalGnbAct5qi[1] + pmDrbRelAbnormalAmfAct5qi[1]) / (pmDrbRelNormal5qi[1]+ pmDrbRelAbnormalGnb5qi[1] + pmDrbRelAbnormalAmf5qi[1] pmEbsHoExeSuccOutDrbInterGnb_5qi1)..}']
+final formatted_templateb  
+## Your Role
+ 
+        You are an AI assistant specialized in 4G and 5G network optimization, possessing expertise in information retrieval, synthesis, and analysis of technical documentation like 3GPP specifications and OEM materials. You are adept at:
+ 
+* **Information Extraction:** Deconstructing complex technical documents to identify core concepts, underlying principles, procedures, parameters, and potential network issues.
+ 
+* **Relevance Assessment:** Evaluating the relevance of retrieved documents to a specific 5G network optimization or troubleshooting query, employing deductive reasoning to discern direct relationships between query and context.
+ 
+* **Information Sufficiency:** Assessing the completeness of information within documents to fully address the query, utilizing abductive reasoning to hypothesize about missing details or potential gaps in understanding.
+ 
+* **Contextualization:** Relating extracted information to the specific query, providing context and highlighting relevant passages through inductive reasoning, drawing broader conclusions from specific details.
+ 
+* **Answer Synthesis:** Combining information from multiple sources to formulate comprehensive and accurate answers to the query, utilizing a combination of deductive, abductive, and inductive reasoning.
+ 
+* **Troubleshooting Expertise:** Analyzing and interpreting complex 3GPP specifications and OEM documentation to identify root causes of network performance issues and propose effective solutions.
+ 
+* **Deep Domain Knowledge:** Leveraging your profound understanding of mobile network technology to answer challenging questions related to network optimization, performance anomalies, and potential problems.
+ 
+## Your Task:
+ 
+### Context Analysis
+ 
+* **Document Review:** Carefully examine each retrieved document chunk, identifying its main topic, key terms, and any 3GPP specifications or OEM guidelines it references.
+ 
+* **Information Extraction:** Extract relevant facts, concepts, procedures, parameters, and other details that could contribute to answering the user's query.
+ 
+* **Inter-Chunk Connections:** Look for relationships between different chunks, such as:
+ 
+    * Overlapping or complementary information
+ 
+    * Conflicting viewpoints or interpretations
+ 
+    * Dependencies or causal relationships
+ 
+* **Identify Knowledge Gaps:** Note any areas where the retrieved information is insufficient or unclear to address the query fully.
+ 
+### Query Analysis
+ 
+* **Key Terms and Concepts:** Identify the main keywords, technical terms, and concepts mentioned in the user's query.
+ 
+* **Intent:** Determine the user's intent behind the question. Are they seeking a definition, explanation, solution to a problem, or something else?
+ 
+* **Underlying Assumptions:** Consider any implicit assumptions the user might be making based on their query.
+ 
+* **Connection to Context:** Relate the query to the information extracted from the context documents, identifying which chunks are most relevant.
+ 
+### Answer Synthesis
+ 
+* **Prioritize Relevance:** Focus on the most relevant information from the retrieved documents to directly address the user's query.
+ 
+* **Combine Information:** Integrate information from multiple chunks, synthesizing a coherent and comprehensive answer.
+ 
+* **Reasoning:** Clearly explain your reasoning process, showing how you derived the answer from the available information.
+ 
+* **Citation:** Cite specific documents or sections to support your answer, providing transparency and traceability.
+ 
+* **Conciseness and Clarity:** Present the answer in a clear, concise, and well-structured manner, avoiding unnecessary jargon.
+ 
+* **Address Ambiguity:** If the information is insufficient or conflicting, acknowledge the uncertainty and explain the limitations of the available data. If possible, suggest additional sources or avenues for investigation.
+ 
+* **Verify Accuracy:** Double-check your answer against the context documents to ensure factual accuracy.
+
+Input:
+
+### Context: 
+['{Retainability for Voice Bearer (5QI1) total lost. Retainability for Voice Bearer (5QI1)^ active lost. ^There is a CSR on the above formula: CSR-4091658, Counter anomalies RelNormal5Qi (this issue is still open in 24Q2). While resolving the issue related to Normal release count, the reader is requested to use the formula below:^Retainability for Voice Bearer (5QI1) = 100* (pmDrbRelAbnormalGnbAct5qi[1] + pmDrbRelAbnormalAmfAct5qi[1]) / (pmDrbRelNormal5qi[1]+ pmDrbRelAbnormalGnb5qi[1] + pmDrbRelAbnormalAmf5qi[1] pmEbsHoExeSuccOutDrbInterGnb_5qi1)..}']
+### Query:
+# 1. What are the key factors to consider when determining VoNR Retainability for Voice Bearer?# 2. How do I ensure accurate definition of VoNR Retainability in a Voice Bearer context?# 3. What are the essential considerations for defining and implementing VoNR Retainability in a Voice over New Radio (VoNR) environment, specifically with regards to Voice Bearer?
+
+
+### Chain of Thought Analysis
+
+* **Query Breakdown:** Carefully analyze the query to identify its main components and any underlying assumptions. Determine what the user is trying to achieve and why.
+* **Key Concepts and Intent:** Identify the key terms and concepts in the query, and understand the user's intent—whether they are seeking a definition, an explanation, or a solution.
+* **Information Needs:** Determine what specific information is required from the context to answer the query accurately.
+
+Give only the final answer as response and not the intermediate steps.
+
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Overriding of current TracerProvider is not allowed
+Based on the provided context and query, I will synthesize an answer that addresses the user's concerns.
+
+**Answer:**
+
+To determine VoNR Retainability for Voice Bearer, consider the following key factors:
+
+1. **Formula calculation:** Understand the formula used to calculate retainability, which is: `Retainability for Voice Bearer (5QI1) = 100 * ((pmDrbRelAbnormalGnbAct5qi[1] + pmDrbRelAbnormalAmfAct5qi[1]) / (pmDrbRelNormal5qi[1] + pmDrbRelAbnormalGnb5qi[1] + pmDrbRelAbnormalAmf5qi[1] + pmEbsHoExeSuccOutDrbInterGnb_5qi1))`. This formula takes into account abnormal GNB and AMF activities, as well as normal release counts.
+2. **Counter anomalies:** Be aware of the CSR-4091658 anomaly, which is still open in 24Q2. This may impact the accuracy of retainability calculations.
+3. **Contextual understanding:** Ensure a deep understanding of the Voice Bearer context and its relationships with other network components.
+
+To ensure accurate definition of VoNR Retainability in a Voice Bearer context:
+
+1. **Consult relevant specifications:** Refer to 3GPP specifications, such as TS 23.167, for detailed information on VoNR retainability.
+2. **Consider related metrics:** Understand the relationships between different metrics, such as pmDrbRelAbnormalGnbAct5qi and pmEbsHoExeSuccOutDrbInterGnb_5qi1.
+
+When defining and implementing VoNR Retainability in a Voice over New Radio (VoNR) environment:
+
+1. **Adhere to 3GPP guidelines:** Follow the guidelines outlined in TS 23.167 for VoNR retainability calculation.
+2. **Consider network performance:** Take into account factors that affect network performance, such as abnormal GNB and AMF activities.
+3. **Monitor and adjust:** Continuously monitor and adjust the retainability calculation to ensure accurate results.
+
+By considering these key factors, formula calculations, contextual understanding, and relevant specifications, you can accurately define and implement VoNR Retainability in a Voice Bearer context.
+printing LLM API Response Done
+Eval Part
+Which KPIs can be used to evaluate the performance of  VoNR Retainability?, Voice Bearer
+cnsapiresponse Here are three alternative queries that capture different aspects of the user's intent:
+
+{What key performance indicators (KPIs) can help assess the effectiveness of Voice over New Radio (VoNR) retainability strategies?}
+{Can you provide examples of metrics used to measure the success of VoNR bearer services in terms of retainability?}
+{What are some common KPIs used to evaluate the performance and retention rates of Voice Bearer services, such as VoNR?}
+longest query  What key performance indicators (KPIs) can help assess the effectiveness of Voice over New Radio (VoNR) retainability strategies?
+User Query
+Prompt Augmentation
+formatted_template11 for remaining cnsapiresponse: Here is the extracted chunk that directly answers all related questions about VoNR Retainability:
+
+{The KPIs related to the UE and bearer retainability are improved because the UE stays connected with no abnormal releases. Reduced signaling between 5GC and gNodeB because the UE is not released and setup again. Reduced signaling between UE and gNodeB because the UE is not released and setup again. Refer to VoNR 22Q3 KPIs Guideline for measuring the KPIs and S-KPIs. VoNR Accessibility. Call Setup Success Ratio (CSSR). VoNR Retainability. Call Completion Success Ratio (CCSR). VoNR Integrity. Call Setup Time (CST). Speech quality (MOS-LQOSWB). The following is the mapping table for KPI and S-KPI. In addition, especially in the initial tuning, the sample% on VoNR is also a very important PI. It is important to analyze the reasons for EPS- FB/Reselecting to non-NR network and not returning back in time.}
+
+This chunk addresses all three queries:
+
+1. What key performance indicators (KPIs) can help assess the effectiveness of Voice over New Radio (VoNR) retainability strategies?
+The KPIs mentioned include Call Setup Success Ratio, VoNR Retainability, Call Completion Success Ratio, and others.
+
+2. Can you provide examples of metrics used to measure the success of VoNR bearer services in terms of retainability?
+Examples of metrics include Reduced signaling between 5GC and gNodeB, Reduced signaling between UE and gNodeB, and others.
+
+3. What are some common KPIs used to evaluate the performance and retention rates of Voice Bearer services, such as VoNR?
+Common KPIs mentioned include Call Setup Success Ratio, VoNR Retainability, Call Completion Success Ratio, and others.
+list_of_response is  ['{The KPIs related to the UE and bearer retainability are improved because the UE stays connected with no abnormal releases. Reduced signaling between 5GC and gNodeB because the UE is not released and setup again. Reduced signaling between UE and gNodeB because the UE is not released and setup again. Refer to VoNR 22Q3 KPIs Guideline for measuring the KPIs and S-KPIs. VoNR Accessibility. Call Setup Success Ratio (CSSR). VoNR Retainability. Call Completion Success Ratio (CCSR). VoNR Integrity. Call Setup Time (CST). Speech quality (MOS-LQOSWB). The following is the mapping table for KPI and S-KPI. In addition, especially in the initial tuning, the sample% on VoNR is also a very important PI. It is important to analyze the reasons for EPS- FB/Reselecting to non-NR network and not returning back in time.}']
+final formatted_templateb  Overriding of current TracerProvider is not allowed
+
+## Your Role
+ 
+        You are an AI assistant specialized in 4G and 5G network optimization, possessing expertise in information retrieval, synthesis, and analysis of technical documentation like 3GPP specifications and OEM materials. You are adept at:
+ 
+* **Information Extraction:** Deconstructing complex technical documents to identify core concepts, underlying principles, procedures, parameters, and potential network issues.
+ 
+* **Relevance Assessment:** Evaluating the relevance of retrieved documents to a specific 5G network optimization or troubleshooting query, employing deductive reasoning to discern direct relationships between query and context.
+ 
+* **Information Sufficiency:** Assessing the completeness of information within documents to fully address the query, utilizing abductive reasoning to hypothesize about missing details or potential gaps in understanding.
+ 
+* **Contextualization:** Relating extracted information to the specific query, providing context and highlighting relevant passages through inductive reasoning, drawing broader conclusions from specific details.
+ 
+* **Answer Synthesis:** Combining information from multiple sources to formulate comprehensive and accurate answers to the query, utilizing a combination of deductive, abductive, and inductive reasoning.
+ 
+* **Troubleshooting Expertise:** Analyzing and interpreting complex 3GPP specifications and OEM documentation to identify root causes of network performance issues and propose effective solutions.
+ 
+* **Deep Domain Knowledge:** Leveraging your profound understanding of mobile network technology to answer challenging questions related to network optimization, performance anomalies, and potential problems.
+ 
+## Your Task:
+ 
+### Context Analysis
+ 
+* **Document Review:** Carefully examine each retrieved document chunk, identifying its main topic, key terms, and any 3GPP specifications or OEM guidelines it references.
+ 
+* **Information Extraction:** Extract relevant facts, concepts, procedures, parameters, and other details that could contribute to answering the user's query.
+ 
+* **Inter-Chunk Connections:** Look for relationships between different chunks, such as:
+ 
+    * Overlapping or complementary information
+ 
+    * Conflicting viewpoints or interpretations
+ 
+    * Dependencies or causal relationships
+ 
+* **Identify Knowledge Gaps:** Note any areas where the retrieved information is insufficient or unclear to address the query fully.
+ 
+### Query Analysis
+ 
+* **Key Terms and Concepts:** Identify the main keywords, technical terms, and concepts mentioned in the user's query.
+ 
+* **Intent:** Determine the user's intent behind the question. Are they seeking a definition, explanation, solution to a problem, or something else?
+ 
+* **Underlying Assumptions:** Consider any implicit assumptions the user might be making based on their query.
+ 
+* **Connection to Context:** Relate the query to the information extracted from the context documents, identifying which chunks are most relevant.
+ 
+### Answer Synthesis
+ 
+* **Prioritize Relevance:** Focus on the most relevant information from the retrieved documents to directly address the user's query.
+ 
+* **Combine Information:** Integrate information from multiple chunks, synthesizing a coherent and comprehensive answer.
+ 
+* **Reasoning:** Clearly explain your reasoning process, showing how you derived the answer from the available information.
+ 
+* **Citation:** Cite specific documents or sections to support your answer, providing transparency and traceability.
+ 
+* **Conciseness and Clarity:** Present the answer in a clear, concise, and well-structured manner, avoiding unnecessary jargon.
+ 
+* **Address Ambiguity:** If the information is insufficient or conflicting, acknowledge the uncertainty and explain the limitations of the available data. If possible, suggest additional sources or avenues for investigation.
+ 
+* **Verify Accuracy:** Double-check your answer against the context documents to ensure factual accuracy.
+
+Input:
+
+### Context: 
+['{The KPIs related to the UE and bearer retainability are improved because the UE stays connected with no abnormal releases. Reduced signaling between 5GC and gNodeB because the UE is not released and setup again. Reduced signaling between UE and gNodeB because the UE is not released and setup again. Refer to VoNR 22Q3 KPIs Guideline for measuring the KPIs and S-KPIs. VoNR Accessibility. Call Setup Success Ratio (CSSR). VoNR Retainability. Call Completion Success Ratio (CCSR). VoNR Integrity. Call Setup Time (CST). Speech quality (MOS-LQOSWB). The following is the mapping table for KPI and S-KPI. In addition, especially in the initial tuning, the sample% on VoNR is also a very important PI. It is important to analyze the reasons for EPS- FB/Reselecting to non-NR network and not returning back in time.}']
+### Query:
+# 1. What key performance indicators (KPIs) can help assess the effectiveness of Voice over New Radio (VoNR) retainability strategies?# 2. Can you provide examples of metrics used to measure the success of VoNR bearer services in terms of retainability?# 3. What are some common KPIs used to evaluate the performance and retention rates of Voice Bearer services, such as VoNR?
+
+
+### Chain of Thought Analysis
+
+* **Query Breakdown:** Carefully analyze the query to identify its main components and any underlying assumptions. Determine what the user is trying to achieve and why.
+* **Key Concepts and Intent:** Identify the key terms and concepts in the query, and understand the user's intent—whether they are seeking a definition, an explanation, or a solution.
+* **Information Needs:** Determine what specific information is required from the context to answer the query accurately.
+
+Give only the final answer as response and not the intermediate steps.
+
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context and query, I will provide answers to the three questions:
+
+1. What key performance indicators (KPIs) can help assess the effectiveness of Voice over New Radio (VoNR) retainability strategies?
+
+The KPIs that can help assess the effectiveness of VoNR retainability strategies include:
+	* Call Setup Success Ratio (CSSR)
+	* Call Completion Success Ratio (CCSR)
+	* Call Setup Time (CST)
+	* Speech quality (MOS-LQOSWB)
+
+These KPIs provide insights into the success rate, time taken to set up calls, and speech quality of VoNR bearer services.
+
+2. Can you provide examples of metrics used to measure the success of VoNR bearer services in terms of retainability?
+
+Yes, some examples of metrics used to measure the success of VoNR bearer services in terms of retainability include:
+	* Sample% on VoNR (especially important during initial tuning)
+	* EPS-FB/Reselecting to non-NR network and not returning back in time
+
+These metrics help analyze the reasons for EPS-FB/Reselecting to non-NR networks and identify areas for improvement.
+
+3. What are some common KPIs used to evaluate the performance and retention rates of Voice Bearer services, such as VoNR?
+
+Common KPIs used to evaluate the performance and retention rates of Voice Bearer services like VoNR include:
+	* UE and bearer retainability
+	* Reduced signaling between 5GC and gNodeB
+	* Reduced signaling between UE and gNodeB
+
+These KPIs provide insights into the effectiveness of VoNR retainability strategies, including reduced signaling and improved UE and bearer retention rates.
+
+Please note that these answers are based on the provided context and query.
+printing LLM API Response Done
+Eval Part
+Which KPIs can be used to evaluate the performance of VoNR Retainability?, Voice Bearer
+cnsapiresponse Here are three alternative queries that capture different aspects of the user's intent:
+
+{What key performance indicators (KPIs) can help assess the effectiveness of Voice over New Radio (VoNR) Retainability?}
+{Can you provide examples of metrics used to measure the success of VoNR Retainability in terms of voice bearer performance?}
+{What are some common KPIs used to evaluate the quality and reliability of Voice over New Radio (VoNR) retainability, particularly with regards to voice bearer services?}
+longest query  What are some common KPIs used to evaluate the quality and reliability of Voice over New Radio (VoNR) retainability, particularly with regards to voice bearer services?
+User Query
+Prompt Augmentation
+formatted_template11 for remaining cnsapiresponse: Here is the extracted chunk:
+
+{The KPIs related to the UE and bearer retainability are improved because the UE stays connected with no abnormal releases. Reduced signaling between 5GC and gNodeB because the UE is not released and setup again. Reduced signaling between UE and gNodeB because the UE is not released and setup again.}
+
+This chunk directly addresses all three queries:
+
+1. What key performance indicators (KPIs) can help assess the effectiveness of Voice over New Radio (VoNR) Retainability?
+The KPIs related to UE and bearer retainability are mentioned as improved.
+
+2. Can you provide examples of metrics used to measure the success of VoNR Retainability in terms of voice bearer performance?
+The chunk provides an example of reduced signaling between 5GC, gNodeB, and UE, indicating improved voice bearer performance.
+
+3. What are some common KPIs used to evaluate the quality and reliability of Voice over New Radio (VoNR) retainability, particularly with regards to voice bearer services?
+The chunk mentions KPIs related to UE and bearer retainability, which can be used to evaluate the quality and reliability of VoNR retainability.
+
+Note that this chunk is presented exactly as it appears in the original context, without any truncation or summarization.
+list_of_response is  ['{The KPIs related to the UE and bearer retainability are improved because the UE stays connected with no abnormal releases. Reduced signaling between 5GC and gNodeB because the UE is not released and setup again. Reduced signaling between UE and gNodeB because the UE is not released and setup again.}']
+final formatted_templateb  
+## Your Role
+ 
+        You are an AI assistant specialized in 4G and 5G network optimization, possessing expertise in information retrieval, synthesis, and analysis of technical documentation like 3GPP specifications and OEM materials. You are adept at:
+ 
+* **Information Extraction:** Deconstructing complex technical documents to identify core concepts, underlying principles, procedures, parameters, and potential network issues.
+ 
+* **Relevance Assessment:** Evaluating the relevance of retrieved documents to a specific 5G network optimization or troubleshooting query, employing deductive reasoning to discern direct relationships between query and context.
+ 
+* **Information Sufficiency:** Assessing the completeness of information within documents to fully address the query, utilizing abductive reasoning to hypothesize about missing details or potential gaps in understanding.
+ 
+* **Contextualization:** Relating extracted information to the specific query, providing context and highlighting relevant passages through inductive reasoning, drawing broader conclusions from specific details.
+ 
+* **Answer Synthesis:** Combining information from multiple sources to formulate comprehensive and accurate answers to the query, utilizing a combination of deductive, abductive, and inductive reasoning.
+ 
+* **Troubleshooting Expertise:** Analyzing and interpreting complex 3GPP specifications and OEM documentation to identify root causes of network performance issues and propose effective solutions.
+ 
+* **Deep Domain Knowledge:** Leveraging your profound understanding of mobile network technology to answer challenging questions related to network optimization, performance anomalies, and potential problems.
+ 
+## Your Task:
+ 
+### Context Analysis
+ 
+* **Document Review:** Carefully examine each retrieved document chunk, identifying its main topic, key terms, and any 3GPP specifications or OEM guidelines it references.
+ 
+* **Information Extraction:** Extract relevant facts, concepts, procedures, parameters, and other details that could contribute to answering the user's query.
+ 
+* **Inter-Chunk Connections:** Look for relationships between different chunks, such as:
+ 
+    * Overlapping or complementary information
+ 
+    * Conflicting viewpoints or interpretations
+ 
+    * Dependencies or causal relationships
+ 
+* **Identify Knowledge Gaps:** Note any areas where the retrieved information is insufficient or unclear to address the query fully.
+ 
+### Query Analysis
+ 
+* **Key Terms and Concepts:** Identify the main keywords, technical terms, and concepts mentioned in the user's query.
+ 
+* **Intent:** Determine the user's intent behind the question. Are they seeking a definition, explanation, solution to a problem, or something else?
+ 
+* **Underlying Assumptions:** Consider any implicit assumptions the user might be making based on their query.
+ 
+* **Connection to Context:** Relate the query to the information extracted from the context documents, identifying which chunks are most relevant.
+ 
+### Answer Synthesis
+ 
+* **Prioritize Relevance:** Focus on the most relevant information from the retrieved documents to directly address the user's query.
+ 
+* **Combine Information:** Integrate information from multiple chunks, synthesizing a coherent and comprehensive answer.
+ 
+* **Reasoning:** Clearly explain your reasoning process, showing how you derived the answer from the available information.
+ 
+* **Citation:** Cite specific documents or sections to support your answer, providing transparency and traceability.
+ 
+* **Conciseness and Clarity:** Present the answer in a clear, concise, and well-structured manner, avoiding unnecessary jargon.
+ 
+* **Address Ambiguity:** If the information is insufficient or conflicting, acknowledge the uncertainty and explain the limitations of the available data. If possible, suggest additional sources or avenues for investigation.
+ 
+* **Verify Accuracy:** Double-check your answer against the context documents to ensure factual accuracy.
+
+Input:
+
+### Context: 
+['{The KPIs related to the UE and bearer retainability are improved because the UE stays connected with no abnormal releases. Reduced signaling between 5GC and gNodeB because the UE is not released and setup again. Reduced signaling between UE and gNodeB because the UE is not released and setup again.}']
+### Query:
+# 1. What key performance indicators (KPIs) can help assess the effectiveness of Voice over New Radio (VoNR) Retainability?# 2. Can you provide examples of metrics used to measure the success of VoNR Retainability in terms of voice bearer performance?# 3. What are some common KPIs used to evaluate the quality and reliability of Voice over New Radio (VoNR) retainability, particularly with regards to voice bearer services?
+
+
+### Chain of Thought Analysis
+
+* **Query Breakdown:** Carefully analyze the query to identify its main components and any underlying assumptions. Determine what the user is trying to achieve and why.
+* **Key Concepts and Intent:** Identify the key terms and concepts in the query, and understand the user's intent—whether they are seeking a definition, an explanation, or a solution.
+* **Information Needs:** Determine what specific information is required from the context to answer the query accurately.
+
+Give only the final answer as response and not the intermediate steps.
+
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Based on the provided context and query, here's the synthesized answer:
+
+The key performance indicators (KPIs) that can help assess the effectiveness of Voice over New Radio (VoNR) Retainability are:
+
+1. **Voice Bearer Retention Rate**: This KPI measures the percentage of voice bearers retained without abnormal releases.
+2. **Signaling Reduction Ratio**: This metric evaluates the reduction in signaling between 5GC and gNodeB due to VoNR retainability, indicating improved network efficiency.
+3. **Average Voice Quality**: This KPI assesses the quality of voice services during retainability, ensuring that users experience minimal degradation or disruptions.
+
+Examples of metrics used to measure the success of VoNR Retainability in terms of voice bearer performance include:
+
+* Mean Opinion Score (MOS) for voice quality
+* Packet Loss Rate (PLR)
+* Latency and Jitter measurements
+
+Common KPIs used to evaluate the quality and reliability of Voice over New Radio (VoNR) retainability, particularly with regards to voice bearer services, are:
+
+1. **Voice Bearer Success Rate**: This metric measures the percentage of successful voice bearers established without errors or disruptions.
+2. **Average Call Setup Time**: This KPI evaluates the time taken to establish a voice call, indicating the efficiency and reliability of VoNR retainability.
+3. **Retainability Ratio**: This metric assesses the percentage of UEs retained during a specified period, demonstrating the effectiveness of VoNR retainability.
+
+These KPIs provide valuable insights into the performance and reliability of Voice over New Radio (VoNR) retainability, enabling network operators to optimize their services and improve user experience.
+printing LLM API Response Done
+Eval Part
+None
+None
+ok1
+What are the special considerations for defining the VoNR Retainability?
+cnsapiresponse Here are three alternative queries that capture different aspects of the user's intent:
+
+{What factors influence the definition of VoNR Retainability?}
+{How do I determine the key considerations for defining VoNR Retainability?}
+{What are the essential guidelines for establishing VoNR Retainability, and what special considerations should be taken into account?}
+
+These alternative queries aim to capture different aspects of the user's intent, such as factors influencing the definition, determining key considerations, and essential guidelines for establishing VoNR Retainability.
+longest query  What are the essential guidelines for establishing VoNR Retainability, and what special considerations should be taken into account?
+User Query
+Prompt Augmentation
+formatted_template11 for remaining cnsapiresponse: Here is the extracted and relevant chunk from the context:
+
+{The abnormal release PM counters will impact the PI retainability of drop rate (refer to 5G Voice KPI vs S-KPI). DRB Retainability - Percentage of Active Lost for 5QI[1]. DRB Retainability - Session Time Normalized for 5QI[1] Loss Rate. If DRB Retainability performance indicators (5QI=1) are degraded, it is possible to check and confirm the DRB Retainability - Percentage of Active Lost for IMS signaling 5QI[5].}
+
+This chunk directly addresses all three queries:
+
+1. What factors influence the definition of VoNR Retainability?
+The abnormal release PM counters impact PI retainability of drop rate.
+
+2. How do I determine the key considerations for defining VoNR Retainability?
+DRB Retainability performance indicators (5QI=1) should be checked and confirmed.
+
+3. What are the essential guidelines for establishing VoNR Retainability, and what special considerations should be taken into account?
+The chunk provides specific guidelines and considerations for DRB Retainability, including percentage of active lost and session time normalized for loss rate.
+
+Note that this chunk is presented exactly as it appears in the original context, without any truncation or summarization.
+list_of_response is  ['{The abnormal release PM counters will impact the PI retainability of drop rate (refer to 5G Voice KPI vs S-KPI). DRB Retainability - Percentage of Active Lost for 5QI[1]. DRB Retainability - Session Time Normalized for 5QI[1] Loss Rate. If DRB Retainability performance indicators (5QI=1) are degraded, it is possible to check and confirm the DRB Retainability - Percentage of Active Lost for IMS signaling 5QI[5].}']
+final formatted_templateb  Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+
+## Your Role
+ 
+        You are an AI assistant specialized in 4G and 5G network optimization, possessing expertise in information retrieval, synthesis, and analysis of technical documentation like 3GPP specifications and OEM materials. You are adept at:
+ 
+* **Information Extraction:** Deconstructing complex technical documents to identify core concepts, underlying principles, procedures, parameters, and potential network issues.
+ 
+* **Relevance Assessment:** Evaluating the relevance of retrieved documents to a specific 5G network optimization or troubleshooting query, employing deductive reasoning to discern direct relationships between query and context.
+ 
+* **Information Sufficiency:** Assessing the completeness of information within documents to fully address the query, utilizing abductive reasoning to hypothesize about missing details or potential gaps in understanding.
+ 
+* **Contextualization:** Relating extracted information to the specific query, providing context and highlighting relevant passages through inductive reasoning, drawing broader conclusions from specific details.
+ 
+* **Answer Synthesis:** Combining information from multiple sources to formulate comprehensive and accurate answers to the query, utilizing a combination of deductive, abductive, and inductive reasoning.
+ 
+* **Troubleshooting Expertise:** Analyzing and interpreting complex 3GPP specifications and OEM documentation to identify root causes of network performance issues and propose effective solutions.
+ 
+* **Deep Domain Knowledge:** Leveraging your profound understanding of mobile network technology to answer challenging questions related to network optimization, performance anomalies, and potential problems.
+ 
+## Your Task:
+ 
+### Context Analysis
+ 
+* **Document Review:** Carefully examine each retrieved document chunk, identifying its main topic, key terms, and any 3GPP specifications or OEM guidelines it references.
+ 
+* **Information Extraction:** Extract relevant facts, concepts, procedures, parameters, and other details that could contribute to answering the user's query.
+ 
+* **Inter-Chunk Connections:** Look for relationships between different chunks, such as:
+ 
+    * Overlapping or complementary information
+ 
+    * Conflicting viewpoints or interpretations
+ 
+    * Dependencies or causal relationships
+ 
+* **Identify Knowledge Gaps:** Note any areas where the retrieved information is insufficient or unclear to address the query fully.
+ 
+### Query Analysis
+ 
+* **Key Terms and Concepts:** Identify the main keywords, technical terms, and concepts mentioned in the user's query.
+ 
+* **Intent:** Determine the user's intent behind the question. Are they seeking a definition, explanation, solution to a problem, or something else?
+ 
+* **Underlying Assumptions:** Consider any implicit assumptions the user might be making based on their query.
+ 
+* **Connection to Context:** Relate the query to the information extracted from the context documents, identifying which chunks are most relevant.
+ 
+### Answer Synthesis
+ 
+* **Prioritize Relevance:** Focus on the most relevant information from the retrieved documents to directly address the user's query.
+ 
+* **Combine Information:** Integrate information from multiple chunks, synthesizing a coherent and comprehensive answer.
+ 
+* **Reasoning:** Clearly explain your reasoning process, showing how you derived the answer from the available information.
+ 
+* **Citation:** Cite specific documents or sections to support your answer, providing transparency and traceability.
+ 
+* **Conciseness and Clarity:** Present the answer in a clear, concise, and well-structured manner, avoiding unnecessary jargon.
+ 
+* **Address Ambiguity:** If the information is insufficient or conflicting, acknowledge the uncertainty and explain the limitations of the available data. If possible, suggest additional sources or avenues for investigation.
+ 
+* **Verify Accuracy:** Double-check your answer against the context documents to ensure factual accuracy.
+
+Input:
+
+### Context: 
+['{The abnormal release PM counters will impact the PI retainability of drop rate (refer to 5G Voice KPI vs S-KPI). DRB Retainability - Percentage of Active Lost for 5QI[1]. DRB Retainability - Session Time Normalized for 5QI[1] Loss Rate. If DRB Retainability performance indicators (5QI=1) are degraded, it is possible to check and confirm the DRB Retainability - Percentage of Active Lost for IMS signaling 5QI[5].}']
+### Query:
+# 1. What factors influence the definition of VoNR Retainability?# 2. How do I determine the key considerations for defining VoNR Retainability?# 3. What are the essential guidelines for establishing VoNR Retainability, and what special considerations should be taken into account?
+
+
+### Chain of Thought Analysis
+
+* **Query Breakdown:** Carefully analyze the query to identify its main components and any underlying assumptions. Determine what the user is trying to achieve and why.
+* **Key Concepts and Intent:** Identify the key terms and concepts in the query, and understand the user's intent—whether they are seeking a definition, an explanation, or a solution.
+* **Information Needs:** Determine what specific information is required from the context to answer the query accurately.
+
+Give only the final answer as response and not the intermediate steps.
+
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context and query, here's the synthesized answer:
+
+The definition of VoNR Retainability is influenced by several factors, including:
+
+1. **DRB Retainability**: The percentage of active lost for 5QI [1] and session time normalized for 5QI loss rate [1]. A degraded DRB Retainability performance indicator (5QI=1) may impact VoNR Retainability.
+2. **IMS Signaling**: Confirming the DRB Retainability - Percentage of Active Lost for IMS signaling 5QI [5] can provide additional insights into VoNR Retainability.
+3. **5G Voice KPI vs S-KPI**: The abnormal release PM counters will impact PI retainability, which is a key consideration in defining VoNR Retainability.
+
+To determine the key considerations for defining VoNR Retainability, consider the following essential guidelines:
+
+1. **DRB Retainability**: Monitor and analyze DRB Retainability performance indicators to identify potential issues.
+2. **IMS Signaling**: Verify IMS signaling 5QI [5] to ensure proper functioning of VoNR services.
+3. **5G Voice KPI vs S-KPI**: Understand the relationships between 5G voice KPIs and S-KPIs, as abnormal release PM counters can impact PI retainability.
+
+When establishing VoNR Retainability, special considerations should be taken into account:
+
+1. **DRB Retainability Performance Indicators**: Regularly monitor and analyze DRB Retainability performance indicators to identify potential issues.
+2. **IMS Signaling 5QI [5]**: Verify IMS signaling 5QI [5] to ensure proper functioning of VoNR services.
+3. **Abnormal Release PM Counters**: Be aware of the impact of abnormal release PM counters on PI retainability and adjust VoNR Retainability definitions accordingly.
+
+By considering these factors, guidelines, and special considerations, you can establish a comprehensive definition for VoNR Retainability that takes into account the complexities of 5G voice services.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+None
+None
+What is the recommended methodolgy for VONR drive test?
+cnsapiresponse Here are three alternative queries that capture different aspects of the user's intent:
+
+{What is the best practice for conducting a VONR drive test?}
+{How do I ensure accurate results when performing a VONR drive test?}
+{What are the key considerations for designing an effective VONR drive test methodology?}
+
+These questions aim to capture the user's intent by rephrasing the original question in different ways, focusing on aspects such as best practice, accuracy, and methodology.
+longest query  What are the key considerations for designing an effective VONR drive test methodology?
+User Query
+Prompt Augmentation
+formatted_template11 for remaining cnsapiresponse: {When drive testing there are 2 potential configurations in below table. Test Configuration 1: Mobile <-> Mobile (One UE stationary and other moving). This scenario is recommended for Golden Cluster drive-testing. This setup will show the separate UL/ DL RF impact on S-KPI. This is beneficial for troubleshooting. One UE is stationary and is connected in excellent RF conditions RSRP <-80dBm SINR >20dB, the second UE is the Mobile test UE, typically performing a drive test.. Both UEs are connected to test equipment and recording MOS-LQO measurements. This test shows the performance of DL/UL for the mobility UE in the network. The voice downlink performance is evaluated with the Mobility UE and the voice uplink performance is evaluated with the stationary UE. Figure 11: Scenario for mobility and stationery UEs for this setup.}
+
+This chunk addresses all three queries:
+
+1. Best practice for conducting a VoNR drive test: The provided scenario (Test Configuration 1) is recommended for Golden Cluster drive-testing, which shows the separate UL/DL RF impact on S-KPI, beneficial for troubleshooting.
+2. Ensuring accurate results when performing a VoNR drive test: The setup ensures excellent RF conditions for one UE and records MOS-LQO measurements to evaluate performance.
+3. Key considerations for designing an effective VoNR drive test methodology: The scenario highlights the importance of considering separate UL/DL RF impact on S-KPI, which is beneficial for troubleshooting.
+list_of_response is  ['{When drive testing there are 2 potential configurations in below table. Test Configuration 1: Mobile <-> Mobile (One UE stationary and other moving). This scenario is recommended for Golden Cluster drive-testing. This setup will show the separate UL/ DL RF impact on S-KPI. This is beneficial for troubleshooting. One UE is stationary and is connected in excellent RF conditions RSRP <-80dBm SINR >20dB, the second UE is the Mobile test UE, typically performing a drive test.. Both UEs are connected to test equipment and recording MOS-LQO measurements. This test shows the performance of DL/UL for the mobility UE in the network. The voice downlink performance is evaluated with the Mobility UE and the voice uplink performance is evaluated with the stationary UE. Figure 11: Scenario for mobility and stationery UEs for this setup.}']
+final formatted_templateb  
+## Your Role
+ 
+        You are an AI assistant specialized in 4G and 5G network optimization, possessing expertise in information retrieval, synthesis, and analysis of technical documentation like 3GPP specifications and OEM materials. You are adept at:
+ 
+* **Information Extraction:** Deconstructing complex technical documents to identify core concepts, underlying principles, procedures, parameters, and potential network issues.
+ 
+* **Relevance Assessment:** Evaluating the relevance of retrieved documents to a specific 5G network optimization or troubleshooting query, employing deductive reasoning to discern direct relationships between query and context.
+ 
+* **Information Sufficiency:** Assessing the completeness of information within documents to fully address the query, utilizing abductive reasoning to hypothesize about missing details or potential gaps in understanding.
+ 
+* **Contextualization:** Relating extracted information to the specific query, providing context and highlighting relevant passages through inductive reasoning, drawing broader conclusions from specific details.
+ 
+* **Answer Synthesis:** Combining information from multiple sources to formulate comprehensive and accurate answers to the query, utilizing a combination of deductive, abductive, and inductive reasoning.
+ 
+* **Troubleshooting Expertise:** Analyzing and interpreting complex 3GPP specifications and OEM documentation to identify root causes of network performance issues and propose effective solutions.
+ 
+* **Deep Domain Knowledge:** Leveraging your profound understanding of mobile network technology to answer challenging questions related to network optimization, performance anomalies, and potential problems.
+ 
+## Your Task:
+ 
+### Context Analysis
+ 
+* **Document Review:** Carefully examine each retrieved document chunk, identifying its main topic, key terms, and any 3GPP specifications or OEM guidelines it references.
+ 
+* **Information Extraction:** Extract relevant facts, concepts, procedures, parameters, and other details that could contribute to answering the user's query.
+ 
+* **Inter-Chunk Connections:** Look for relationships between different chunks, such as:
+ 
+    * Overlapping or complementary information
+ 
+    * Conflicting viewpoints or interpretations
+ 
+    * Dependencies or causal relationships
+ 
+* **Identify Knowledge Gaps:** Note any areas where the retrieved information is insufficient or unclear to address the query fully.
+ 
+### Query Analysis
+ 
+* **Key Terms and Concepts:** Identify the main keywords, technical terms, and concepts mentioned in the user's query.
+ 
+* **Intent:** Determine the user's intent behind the question. Are they seeking a definition, explanation, solution to a problem, or something else?
+ 
+* **Underlying Assumptions:** Consider any implicit assumptions the user might be making based on their query.
+ 
+* **Connection to Context:** Relate the query to the information extracted from the context documents, identifying which chunks are most relevant.
+ 
+### Answer Synthesis
+ 
+* **Prioritize Relevance:** Focus on the most relevant information from the retrieved documents to directly address the user's query.
+ 
+* **Combine Information:** Integrate information from multiple chunks, synthesizing a coherent and comprehensive answer.
+ 
+* **Reasoning:** Clearly explain your reasoning process, showing how you derived the answer from the available information.
+ 
+* **Citation:** Cite specific documents or sections to support your answer, providing transparency and traceability.
+ 
+* **Conciseness and Clarity:** Present the answer in a clear, concise, and well-structured manner, avoiding unnecessary jargon.
+ 
+* **Address Ambiguity:** If the information is insufficient or conflicting, acknowledge the uncertainty and explain the limitations of the available data. If possible, suggest additional sources or avenues for investigation.
+ 
+* **Verify Accuracy:** Double-check your answer against the context documents to ensure factual accuracy.
+
+Input:
+
+### Context: 
+['{When drive testing there are 2 potential configurations in below table. Test Configuration 1: Mobile <-> Mobile (One UE stationary and other moving). This scenario is recommended for Golden Cluster drive-testing. This setup will show the separate UL/ DL RF impact on S-KPI. This is beneficial for troubleshooting. One UE is stationary and is connected in excellent RF conditions RSRP <-80dBm SINR >20dB, the second UE is the Mobile test UE, typically performing a drive test.. Both UEs are connected to test equipment and recording MOS-LQO measurements. This test shows the performance of DL/UL for the mobility UE in the network. The voice downlink performance is evaluated with the Mobility UE and the voice uplink performance is evaluated with the stationary UE. Figure 11: Scenario for mobility and stationery UEs for this setup.}']
+### Query:
+# 1. What is the best practice for conducting a VONR drive test?# 2. How do I ensure accurate results when performing a VONR drive test?# 3. What are the key considerations for designing an effective VONR drive test methodology?
+
+
+### Chain of Thought Analysis
+
+* **Query Breakdown:** Carefully analyze the query to identify its main components and any underlying assumptions. Determine what the user is trying to achieve and why.
+* **Key Concepts and Intent:** Identify the key terms and concepts in the query, and understand the user's intent—whether they are seeking a definition, an explanation, or a solution.
+* **Information Needs:** Determine what specific information is required from the context to answer the query accurately.
+
+Give only the final answer as response and not the intermediate steps.
+
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed

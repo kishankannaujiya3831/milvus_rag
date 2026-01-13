@@ -1,0 +1,240 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8542
+  Network URL: http://10.174.134.137:8542
+  External URL: http://125.21.249.74:8542
+
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+None
+What is the main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC and NR CA?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC, and NR CA is to maximize the achievable throughput while avoiding IP fragmentation by increasing the MTU size on ISP servers, UPF, SMF, switches, and other nodes when using jumbo frames.
+printing LLM API Response Done
+Eval Part
+What is the significance of windowing and filtering operations in OFDM signal transmission?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The significance of windowing and filtering operations in OFDM (Orthogonal Frequency Division Multiplexing) signal transmission lies in their role in mitigating Inter-Symbol Interference (ISI) and improving system performance.
+
+Windowing, specifically rectangular windowing, is used to reduce the impact of ISI by truncating the OFDM symbol's time-domain representation. This helps to minimize the interference between adjacent symbols, thereby reducing errors and improving overall system reliability.
+
+Filtering operations, such as Finite Impulse Response (FIR) filters or Infinite Impulse Response (IIR) filters, are employed to further mitigate ISI effects. These filters can be designed to have a specific frequency response that complements the OFDM signal's characteristics, effectively canceling out unwanted interference and improving system performance.
+
+In the context of the provided documents, windowing and filtering operations are crucial for achieving reliable data transmission over 5G networks. By applying these techniques, network operators can optimize their systems to ensure efficient and error-free data transfer, ultimately enhancing user experience and overall network performance.
+printing LLM API Response Done
+Eval Part
+None
+What is the main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC and NR CA?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC, and NR CA is to determine the optimal configuration settings for achieving maximum aggregated throughput while avoiding IP fragmentation during DL PDCP aggregation. This involves configuring jumbo frames end-to-end (ISP<->TN_Switches<->UPF<->FR2gNB- FR1gNB-UE) and setting the MTU size on ISP servers, UPF, SMF, and switches to ensure efficient data transmission.
+printing LLM API Response Done
+Eval Part
+None
+None
+What is the role of Dual Connectivity in achieving better performance and coverage in NR networks?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The role of Dual Connectivity (DC) in achieving better performance and coverage in NR networks is to enable the aggregation of multiple carrier components, such as FR1 and FR2, to increase the overall throughput and capacity. This is achieved by combining the benefits of both frequency bands, including the higher frequencies of FR2 for increased capacity and the lower frequencies of FR1 for improved penetration and coverage.
+
+In the context of the provided documentation, DC is used to achieve a theoretical aggregated throughput of 5.7 Gbps with Jumbo Frame enabled. This is achieved by combining the capabilities of both frequency bands, including the use of TDD pattern DDDSU (10:2:2) for bidirectional UDP traffic.
+
+The benefits of DC include:
+
+* Increased overall throughput and capacity
+* Improved coverage and penetration in challenging environments
+* Enhanced user experience through reduced latency and increased data rates
+
+In summary, Dual Connectivity plays a crucial role in achieving better performance and coverage in NR networks by enabling the aggregation of multiple carrier components to increase the overall throughput and capacity.
+printing LLM API Response Done
+Eval Part
+None
+What is the main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC and NR CA?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC, and NR CA is to determine the optimal configuration settings for maximizing the aggregated throughput while avoiding IP fragmentation, particularly when using jumbo frames. This involves configuring the MTU size on ISP servers, UPF, SMF, and switches to ensure efficient data transmission and reception.
+printing LLM API Response Done
+Eval Part
+None
+What is the main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC and NR CA?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC, and NR CA is to optimize the downlink (DL) throughput by maximizing the MTU size while avoiding IP fragmentation, ultimately achieving a theoretical aggregated throughput of 5.7 Gbps with Jumbo frames enabled.
+printing LLM API Response Done
+Eval Part
+None
+What is the main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC and NR CA?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC, and NR CA is to determine the optimal configuration settings for achieving maximum aggregated throughput while avoiding IP fragmentation, particularly when using jumbo frames. This involves maximizing the MTU size on ISP servers, UPF, SMF, switches, and other nodes to ensure efficient data transmission and minimize packet loss.
+printing LLM API Response Done
+Eval Part
+What is the main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC and NR CA?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC, and NR CA is to determine the optimal configuration settings for achieving maximum aggregated throughput while avoiding IP fragmentation during DL PDCP aggregation. This involves configuring jumbo frames end-to-end (ISP<->TN_Switches<->UPF<->FR2gNB- FR1gNB-UE) and setting the MTU size on ISP servers, UPF, SMF, and switches to ensure efficient data transmission.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+None
+None
+what is 5g?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+2024-11-25 19:30:49.273 Uncaught app exception
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connection.py", line 196, in _new_conn
+    sock = connection.create_connection(
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connectionpool.py", line 789, in urlopen
+    response = self._make_request(
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connectionpool.py", line 495, in _make_request
+    conn.request(
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connection.py", line 398, in request
+    self.endheaders()
+  File "/usr/local/lib/python3.10/http/client.py", line 1277, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/local/lib/python3.10/http/client.py", line 1037, in _send_output
+    self.send(msg)
+  File "/usr/local/lib/python3.10/http/client.py", line 975, in send
+    self.connect()
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connection.py", line 236, in connect
+    self.sock = self._new_conn()
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connection.py", line 211, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object at 0x7f150a3c3850>: Failed to establish a new connection: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/connectionpool.py", line 843, in urlopen
+    retries = retries.increment(
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='10.174.134.195', port=9011): Max retries exceeded with url: /query_nr_prepend_heading (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f150a3c3850>: Failed to establish a new connection: [Errno 111] Connection refused'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 589, in _run_script
+    exec(code, module.__dict__)
+  File "/home/EKRAUMJ/milvus_rag/densevector_search_prepend/densevector_search_append.py", line 134, in <module>
+    fetched_chunks = find_chunks(prompt)
+  File "/home/EKRAUMJ/milvus_rag/densevector_search_prepend/utils.py", line 25, in find_chunks
+    response = requests.post(url, headers=headers, json=payload)
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='10.174.134.195', port=9011): Max retries exceeded with url: /query_nr_prepend_heading (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f150a3c3850>: Failed to establish a new connection: [Errno 111] Connection refused'))
+Overriding of current TracerProvider is not allowed
+Based on the provided context and query, I will synthesize an answer that addresses the user's question about what 5G is.
+
+**Answer:** 
+
+The provided context appears to be related to 5G network optimization and performance analysis. Specifically, it mentions NR Carrier Aggregation Features, Deployments, and Results, which are key aspects of 5G technology. The query "what is 5G?" can be answered by providing an overview of the 5G network architecture and its capabilities.
+
+**Answer:** 
+
+5G (Fifth Generation) wireless technology is a next-generation mobile network that offers significantly faster data speeds, lower latency, and greater connectivity than its predecessors. It enables a wide range of use cases, including enhanced mobile broadband, massive machine-type communications, and ultra-reliable low-latency communications. 5G networks utilize advanced technologies such as beamforming, massive MIMO, and carrier aggregation to provide high-speed data transmission and support diverse applications like IoT, smart cities, and autonomous vehicles.
+
+**Note:** The provided context does not explicitly mention the definition of 5G, but it provides relevant information about NR Carrier Aggregation Features, which is a key aspect of 5G technology. Therefore, I have synthesized an answer that provides an overview of 5G and its capabilities based on the available context.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+None
+None
+None
+None
+None
+None
+None
+None
+Which KPIs can be used to evaluate the performance of VoNR Integrity?
+User Query
+Prompt Augmentation
+None
+  Stopping...

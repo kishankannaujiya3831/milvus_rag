@@ -1,0 +1,8 @@
+./run_all.sh: line 7: Run: command not found
+Running densevector_search_prepend script
+./run_all.sh: line 13: Run: command not found
+Running parent_heading_search_append script
+./run_all.sh: line 19: Run: command not found
+Running parent_heading_search_prepend script
+./run_all.sh: line 23: 1915078 Terminated              nohup python -u /home/EKRAUMJ/milvus_rag/milvus_parent_append_v6/eval_script.py > /home/EKRAUMJ/milvus_rag/milvus_parent_append_v6/eval_script.log 2>&1
+All scripts have been executed sequentially.

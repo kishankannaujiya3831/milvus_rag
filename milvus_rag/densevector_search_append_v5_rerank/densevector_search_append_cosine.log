@@ -1,0 +1,66 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8551
+  Network URL: http://10.174.134.137:8551
+  External URL: http://125.21.249.74:8551
+
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+None
+None
+What happens when epsFbAtSessionSetup is set to INACTIVE, and what impact does it have on VoNR call establishment?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+When `epsFbAtSessionSetup` is set to `INACTIVE`, it means that EPS fallback will be used only when a new session (i.e., a new call) is being set up, but not during an ongoing VoNR call. This configuration setting does not affect the establishment of VoNR calls.
+printing LLM API Response Done
+Eval Part
+What happens when epsFbAtSessionSetup is set to INACTIVE, and what impact does it have on VoNR call establishment?
+
+
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+When `epsFbAtSessionSetup` is set to `INACTIVE`, all UEs will use measurement-based IRAT handover EPS fallback when the 5G network does not support VoNR, or if the UE does not support VoNR. This means that in cases where VoNR handling is always performed and the 5G network does not support it, the system will automatically switch to a measurement-based IRAT handover EPS fallback mechanism.
+printing LLM API Response Done
+Eval Part
+What happens when epsFbAtSessionSetup is set to INACTIVE, and what impact does it have on VoNR call establishment?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+When `epsFbAtSessionSetup` is set to `INACTIVE`, it means that EPS fallback will be used only when a new session (i.e., a new call) is being set up, but not during an existing VoNR call. In other words, if a VoNR call is already established and then the network becomes inactive, the call will remain active until it naturally ends or is terminated by the user.
+printing LLM API Response Done
+Eval Part
+What happens when epsFbAtSessionSetup is set to INACTIVE, and what impact does it have on VoNR call establishment?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+When `epsFbAtSessionSetup` is set to `INACTIVE`, it means that EPS fallback will be used only when the network is inactive. This configuration setting has no impact on VoNR call establishment because VoNR uses a different mechanism for handling voice calls, which is not affected by this parameter.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+None
+None
+  Stopping...

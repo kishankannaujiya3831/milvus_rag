@@ -1,0 +1,116 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8543
+  Network URL: http://10.174.134.137:8543
+  External URL: http://125.21.249.74:8543
+
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+2024-09-23 00:44:04.656 Uncaught app exception
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/models.py", line 974, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "/usr/local/lib/python3.10/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/usr/local/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/usr/local/lib/python3.10/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 589, in _run_script
+    exec(code, module.__dict__)
+  File "/home/EKRAUMJ/milvus_rag/parent_heading_search_prepend/densevector_search_append.py", line 135, in <module>
+    chunk_score_map = extract_chunks(fetched_chunks)
+  File "/home/EKRAUMJ/milvus_rag/parent_heading_search_prepend/densevector_search_append.py", line 56, in extract_chunks
+    response = response.json()
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/models.py", line 978, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+2024-09-23 00:47:40.220 Uncaught app exception
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/models.py", line 974, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "/usr/local/lib/python3.10/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/usr/local/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/usr/local/lib/python3.10/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 589, in _run_script
+    exec(code, module.__dict__)
+  File "/home/EKRAUMJ/milvus_rag/parent_heading_search_prepend/densevector_search_append.py", line 135, in <module>
+    chunk_score_map = extract_chunks(fetched_chunks)
+  File "/home/EKRAUMJ/milvus_rag/parent_heading_search_prepend/densevector_search_append.py", line 56, in extract_chunks
+    response = response.json()
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/requests/models.py", line 978, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+None
+None
+None
+None
+None
+what is 5g?
+User Query
+Prompt Augmentation
+None
+what is 5g?
+User Query
+Prompt Augmentation
+None
+None
+what is 5g?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+5G is a fifth-generation wireless network technology that provides higher speeds, lower latency, and greater connectivity than its predecessors. It supports a wide range of use cases, including ultra-low latency indoor use cases, voice over 5G (Vo5G), and high-speed data transmission.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+what is 5g?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+5G is a fifth-generation wireless network that offers higher speeds, lower latency, and greater connectivity than its predecessors. It unlocks new sources of spectrum in both mid-band and high-band radio frequencies, enabling unprecedented peak rates and low latency. 5G also supports flexible numerology, allowing for various subcarrier spacings and slot lengths to optimize performance.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+None
+  Stopping...

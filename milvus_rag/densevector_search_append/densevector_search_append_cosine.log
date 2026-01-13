@@ -1,0 +1,129 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8541
+  Network URL: http://10.174.134.137:8541
+  External URL: http://14.143.254.10:8541
+
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+2024-09-26 17:04:04.200 Session with id a92e7732-89bd-4daa-827d-7374015a07b4 is already connected! Connecting to a new session.
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+None
+None
+What is the main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC and NR CA?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The main goal of the link-budget study is to move the limiting NR physical channel to the best layer using Dual Connectivity with LTE FDD or ESS on NR FDD + NR CA.
+printing LLM API Response Done
+Eval Part
+None
+What is the role of Dual Connectivity in achieving better performance and coverage in NR networks?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The role of Dual Connectivity in achieving better performance and coverage in NR networks is to enable utilization of High-Band frequencies for NR SA capable UEs connected to 5GC, thereby increasing the maximum uplink and downlink throughput, and providing offload of packet processing resources from the Master Node to the Secondary Node by using PDCP resources in the High-Band gNodeB for NR-DC connected UEs.
+printing LLM API Response Done
+Eval Part
+What is the main goal of the link-budget study for NR Mid-band considering the network option with ESS, DC and NR CA?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The main goal of the link-budget study is to move the limiting NR physical channel to the best layer using Dual Connectivity with LTE FDD or ESS on NR FDD + NR CA.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+I have a scenario with poor CQI = 10 , Rsrp = -120 and is bieng served by cell which is 4.5 KM away. I have a near by cell whihc is 1.2 km away as well. Based on this scenario provide recommendations based on provided documents only
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided scenario, here are some recommendations:
+
+* Check if the cell is isolated by doing a topology check. Since the inter-site distance value is high (4.5 km), it's likely that the cell is isolated.
+* Perform KPI checks to see if there are any critical events per call and low number of HO attempts per connection, which could indicate cell isolation.
+* Check if the cell is overshooting during hours when class driver KPIs are degraded. Since the CQI is poor (10) and RSRP is -120, it's likely that the cell is overshooting.
+* Check if the value of parameters a2_critical_rsrp_th and RRC connection release thresholds4 are set too low compared to neighbor cells at serving area, making IRAT HO happen maybe early.
+* Check if the filterCoefficientEUtraRsrp at source cell is not aligned with rest of the cells in the serving area (same band) or filterCoefficientEUtraRsrp is set to a very low value and HO_ATT_PER_CONN_REQ is HIGH.
+* Check if there is degradation in performance that can point out User Experience Issues. Since CQI is poor, it's likely that user experience is impacted.
+
+Overall, the recommendations suggest that the cell may be isolated, overshooting, and experiencing poor performance due to its distance from the serving area.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+None
+What are the special considerations related to the release version?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The special consideration related to the release version is the use of measurement-based release-with-redirect EPS fallback, which should always be used. This is mentioned in multiple places throughout the context documents, including the statements "Always use measurement-based release-with-redirect EPS fallback" and "Use [measurement-based release-with-redirect EPS fallback] if the UE supports VoNR, or blind release-with-redirect EPS fallback if not".
+printing LLM API Response Done
+Eval Part
+None
+What are the special considerations related to the release version described in the document?
+
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The special considerations related to the release version described in the document are:
+
+* Always use measurement-based release-with-redirect EPS fallback.
+* Use VoNR if the UE supports it, or measurement-based release-with-redirect EPS fallback if not.
+* Use VoNR if the UE supports it, or blind release-with-redirect EPS fallback if not.
+
+These considerations are specific to the N21. Q2 S20+ UE release version and should be taken into account when implementing or troubleshooting this release.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+None
+None
+None
+None
+None
+None
+None
+  Stopping...

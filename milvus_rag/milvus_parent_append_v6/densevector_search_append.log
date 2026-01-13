@@ -1,0 +1,23 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8562
+  Network URL: http://10.174.134.137:8562
+  External URL: http://14.143.254.10:8562
+
+Overriding of current TracerProvider is not allowed
+2024-11-12 12:20:40.637 Session with id 0c777faa-b6bf-4794-94dd-a5c86049a80c is already connected! Connecting to a new session.
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+None
+None
+None
+None
+None
+None
+  Stopping...

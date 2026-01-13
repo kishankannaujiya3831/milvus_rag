@@ -1,0 +1,1400 @@
+prompt,intend,classifications
+"What happens when epsFbAtSessionSetup is set to INACTIVE, and what impact does it have on VoNR call establishment?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the specific parameter (epsFbAtSessionSetup) and its implications on VoNR (Voice over Narrowband Radio) call establishment. It involves analyzing the relationship between this parameter and the outcome, which is not a straightforward fact but rather a logical deduction based on the context of VoNR technology.
+
+In other words, the question asks for an explanation or analysis of how setting epsFbAtSessionSetup to INACTIVE affects VoNR call establishment, indicating that it falls under the category of Reasoning.","Intention: Seeking information about a specific technical aspect of telecom services.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: epsFbAtSessionSetup, VoNR, INACTIVE, call establishment"
+What is the impact of setting epsFbAtSessionSetup to INACTIVE on non-VoNR capable UE VoNR call establishment?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the technical implications of a specific configuration option (epsFbAtSessionSetup) on network behavior, particularly in relation to VoNR (Voice over Non-standalone Radio) call establishment. It involves analyzing the potential effects of setting this option to INACTIVE and its impact on non-VoNR capable UE (User Equipment). The question does not seek a simple fact but rather an explanation of the consequences of this configuration choice, making it a reasoning question.","Intention: Seeking clarification on a specific technical aspect of telecom services.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: epsFbAtSessionSetup, VoNR, UE, VoNR call establishment"
+"What is the recommended setting for epsFbAtSessionSetup, and why is it important for VoNR call establishment?","**Classification:** Reasoning
+
+**Explanation:** This question requires understanding the context of VoNR (Voice over Narrowband Radio) call establishment and the specific parameter ""epsFbAtSessionSetup"". The user is not asking for a straightforward fact but rather seeking guidance on a recommended setting and its importance. To provide an accurate answer, one needs to consider the technical aspects of VoNR call setup, network configurations, and potential implications of different settings on call quality. This question demands analysis and logical deduction, making it a ""Reasoning"" category.","Intention: Seeking information and clarification on a specific technical setting.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: epsFbAtSessionSetup, VoNR call establishment, 5G technology."
+What is the impact of replacing McfbCellProfile.epsFbAtSessionSetup with McfbCellProfileUeCfg.epsFbAtSessionSetup on VoNR call establishment?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the technical implications of changing a specific configuration parameter (McfbCellProfile.epsFbAtSessionSetup) on the establishment of Voice over Narrowband Radio (VoNR) calls. It involves analyzing the relationship between the configuration and the call setup process, which is not a straightforward fact but rather a logical deduction that requires knowledge of network architecture and VoNR protocols.","Intention: Seeking clarification on a specific technical aspect of VoNR call establishment.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: McfbCellProfileUeCfg, McfbCellProfile.epsFbAtSessionSetup, VoNR"
+What are the essential aspects to consider in planning for ESS performance simulations?,"**Classification:** Reasoning
+
+**Explanation:** This question requires consideration of multiple factors and logical deduction to provide an answer. It involves analyzing various aspects such as simulation requirements, network topology, user behavior, and system capacity to plan for optimal ESS (Energy Storage System) performance. The question does not seek a straightforward fact but rather a comprehensive understanding of the essential considerations involved in planning for ESS performance simulations.","Intention: Planning for ESS performance simulations
+Classification: Informational Query
+Complexity: Simple
+Key Components: ESS (Evolved Structural Subscriber Service), Performance Simulations, Telecom Technologies"
+What are the two main reasons why inter-site anchoring is a powerful tool in extending 5G usage?,"**Classification:** Reasoning
+
+**Explanation:** This question requires logical deduction and analysis to infer the answer. Inter-site anchoring is a technique used to extend 5G coverage, but the question asks for ""the two main reasons"" why it's powerful, implying that there are multiple factors at play. The user wants an explanation of the underlying principles or benefits of inter-site anchoring, rather than just a list of facts.","Intention: Seeking information about a specific topic
+Classification: Informational Query
+Complexity: Simple
+Key Components: Inter-site anchoring, 5G usage"
+What are the implications of losing the 5G service during an LTE handover if inter-site anchoring is not defined?,"**Classification:** Reasoning
+
+**Explanation:** The question requires understanding the technical aspects of 5G and LTE networks, as well as the concept of inter-site anchoring. It involves analyzing the potential consequences of losing 5G service during an LTE handover if inter-site anchoring is not defined, which implies a deeper understanding of network architecture and failure scenarios. This type of question requires logical deduction and problem-solving skills to provide a comprehensive answer.","Intention: Seeking information about the implications of losing 5G service during an LTE handover.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: 5G, LTE, Handover, Inter-site anchoring"
+What are the key considerations for simulating scheduling of LTE and NR users on shared resources?,"**Classification:** Reasoning
+
+**Explanation:** This question requires logical deduction and analysis of multiple factors to provide an answer. It involves understanding the complexities of simulating scheduling of LTE and NR users on shared resources, which implies considering various technical aspects such as network architecture, resource allocation, and user behavior. The question does not seek a straightforward fact or definition but rather a nuanced explanation of key considerations, making it a reasoning question.","Intention: Seeking information on technical aspects of LTE and NR users on shared resources.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: LTE, NR, Shared Resources"
+"What are the main differences between scenario 1 and scenario 2 regarding the definition of proper anchor(s) for ESS carrier, considering TM solutions to push 5G users away from LTE non-anchor carriers?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis and comparison of two scenarios (scenario 1 and scenario 2) related to the definition of proper anchors for ESS (Evolved Subscriber Service) carrier, specifically in the context of TM (Traffic Management) solutions. It involves understanding the nuances of anchor definitions, their implications on 5G user experience, and how TM solutions can mitigate issues with LTE non-anchor carriers. The question demands logical deduction and consideration of multiple factors to provide a comprehensive answer.","Intention: Comparison
+Classification: Comparative
+Complexity: Simple
+Key Components: ESS carrier, TM solutions, 5G users, LTE non-anchor carriers"
+"What are the implications of deploying ESS carrier only over a portion of the territory on UL NR throughput and latency for 5G users, considering the expected largest part of the network?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis of multiple factors to provide an answer. It involves understanding the implications of deploying ESS (Evolved Spectral Transmission Carrier) carrier only over a portion of the territory on UL NR (Uplink New Radio) throughput and latency for 5G users. To answer this question, one needs to consider various aspects such as network coverage, user distribution, traffic patterns, and potential bottlenecks, which suggests that it's a reasoning question.
+
+The question is not direct because it doesn't ask for a simple fact (e.g., ""What is the current UL NR throughput?""). It's also not indirect because it doesn't imply checking specific metrics or conditions (e.g., ""Is the network behaving slower today?"").
+
+By asking about implications and considering various factors, the question requires logical deduction and analysis, making it a reasoning question.","Intention: Seeking information about the implications of deploying ESS carrier only over a portion of the territory on UL NR throughput and latency for 5G users.
+
+Classification: Comparative
+
+Complexity: Complex
+
+Key Components: ESS, carrier deployment, UL NR throughput, latency, 5G users"
+"How do the regions where NR is provided only by ESS differ from areas where ESS and TDD NR layers coexist and are (partially) overlapping, in terms of potential local configurations?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis of different network configurations and their implications. It asks for a comparison between two scenarios: regions with only ESS (Enhanced Spatial Spectral Transmission) provided by Evolved-Universal Terrestrial Radio Access Network (EUTRAN), and areas where both ESS and TDD (Time Division Duplexing) NR layers coexist and overlap. The question seeks to understand the differences in potential local configurations, implying a need for logical deduction and analysis of network architecture.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: NR, ESS, TDD NR, local configurations."
+"What is the significance of optimizing LTE PDCCH in ESS carrier, considering its impact on ESS configuration and load management strategy?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the relationship between LTE PDCCH optimization, ESS (Evolved Strict Quality of Service) configuration, and load management strategy. It involves analyzing the potential effects of optimizing LTE PDCCH on ESS performance and identifying a suitable load management strategy. This type of question demands logical deduction and consideration of multiple factors, making it a reasoning question.","Intention: Seeking information about LTE PDCCH optimization in ESS carrier and its impact on ESS configuration and load management strategy.
+
+Classification: Informational Query
+
+Complexity: Complex
+
+Key Components: LTE, PDCCH, ESS, Load Management Strategy"
+"What are the implications of not deploying ESS carrier over the whole territory on anchor layer for ESS, considering low-band frequency range?","**Classification:** Reasoning
+
+**Explanation:** The question requires an analysis of the potential consequences of not deploying a specific technology (ESS carrier) across an entire territory. It involves understanding the impact on the anchor layer and considering factors like frequency range, which suggests that a logical deduction or problem-solving approach is needed to provide a comprehensive answer.","Intention: Seeking information about the implications of not deploying ESS carrier over the whole territory on anchor layer for ESS, considering low-band frequency range.
+
+Classification: Informational Query
+
+Complexity: Complex
+
+Key Components: ESS (Enhanced Situational Awareness), anchor layer, low-band frequency range"
+"How does the TM adaptation strategy change when offloading ESS layer from 4G users, considering the load management policy and capacity layers?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of complex concepts (TM adaptation strategy, ESS layer, load management policy, and capacity layers) and their interactions. It demands logical analysis to determine how these factors change when offloading the ESS layer from 4G users. The answer cannot be deduced solely based on a straightforward definition or fact; rather, it requires a deeper understanding of the underlying mechanisms and relationships between them.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: TM adaptation strategy, ESS layer, load management policy, capacity layers."
+"What are the specific actions needed to cope with LTE impact due to NR overhead, and how do they affect DL MBB performance?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the relationship between LTE impact due to NR overhead and its effect on DL MBB (Downlink Multi-User Multiple Input Multiple Output) performance. It asks for specific actions needed to cope with this issue, implying a need for analysis and logical deduction rather than just providing a factual answer.","Intention: Seeking information and clarification on LTE impact due to NR overhead and its effect on DL MBB performance.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: LTE, NR overhead, DL MBB performance"
+How do design changes and verification requirements impact the availability of LTE features when introducing ESS in a network?,"**Classification:** Reasoning
+
+**Explanation:** This question requires analysis of multiple factors to provide an answer. It involves understanding the relationship between design changes, verification requirements, and their impact on LTE feature availability when introducing ESS (Emergency Services Switching) in a network. The question does not seek a straightforward fact but rather a logical explanation of how these factors interact to affect the availability of LTE features.","**Intention**: Seeking information about the impact of design changes and verification requirements on LTE features when introducing ESS in a network.
+
+**Classification**: Clarification Query
+
+**Complexity**: Complex
+
+**Key Components**: LTE, ESS, Design Changes, Verification Requirements"
+What is the impact of LTE Physical Downlink Control Channel (PDCCH) Control Format Indicator (CFI) handling on ESS performance?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the technical aspects of LTE network configuration and its impact on ESS (Enhanced Supervisory Information Structure) performance. It involves analyzing the relationship between PDCCH CFI handling and ESS performance, which necessitates a deeper understanding of the underlying technology and its interactions. This type of question cannot be answered with a simple fact or definition but rather requires logical deduction and analysis of technical concepts.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: LTE Physical Downlink Control Channel (PDCCH), Control Format Indicator (CFI), ESS performance, 5G technology"
+"How does ESS impact the handling of LTE features, considering parity with NR features?","**Classification:** Reasoning
+
+**Explanation:** This question requires analysis and comparison between two specific technologies (ESS and NR) to understand their impact on handling LTE features. It involves evaluating the relationship between these technologies and making a logical deduction about how they affect LTE feature handling, which is characteristic of a reasoning question.","Intention: Seeking clarification on the comparison between ESS (Enhanced Spectral Efficiency) and NR (New Radio) features.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: LTE, ESS, NR"
+What are the limitations of using all three symbols for PDCCH in LTE when sharing a carrier with NR?,"**Classification:** Reasoning
+
+**Explanation:** This question requires analysis and understanding of the technical aspects of LTE and NR, specifically how they share a carrier. It involves considering the implications of using multiple symbols for PDCCH (Physical Downlink Control Channel) on network performance and capacity. The question does not seek a simple fact or definition but rather an explanation of the limitations and potential consequences of this configuration.","**Intention**: Seeking information about technical aspects of LTE and NR.
+
+**Classification**: Informational Query
+
+**Complexity**: Simple
+
+**Key Components**: PDCCH, LTE, NR, carrier sharing"
+How does the TM strategy affect the handling of shared carriers between LTE and NR in ESS?,"**Classification:** Reasoning
+
+**Explanation:** This question requires understanding of the TM (Traffic Management) strategy and its implications on shared carrier handling between different network technologies (LTE and NR). It involves analyzing how the TM strategy affects the interaction between these networks, which is a complex task that requires logical deduction and problem-solving. The question does not seek a simple fact or definition but rather an explanation of the underlying mechanisms and their effects.","Intention: Seeking clarification on a specific technical concept
+Classification: Clarification Query
+Complexity: Simple
+Key Components: TM strategy, shared carriers, LTE, NR, ESS"
+"What are the key differences between scenario 1 and scenario 2 regarding the definition of proper anchors for ESS carriers, considering that some areas might not have LTE anchor layers?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis and comparison of two scenarios to understand the differences in defining proper anchors for ESS (Evolved Subscriber Service) carriers. It involves considering various factors such as the presence or absence of LTE anchor layers in different areas, which necessitates logical deduction and problem-solving to arrive at a comprehensive answer.","Intention: Seeking clarification on a specific technical aspect of ESS carriers and proper anchors.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: ESS carriers, LTE anchor layers, 5G technology."
+"What are the implications of having NR provided only by ESS carriers in certain regions, considering that some networks may have holes in their coverage?","**Classification:** Reasoning
+
+**Explanation:** The question requires an analysis of the situation, considering multiple factors such as network coverage and NR (5G) provision. It asks for implications, which implies a deeper understanding of the consequences of having NR provided only by ESS carriers in certain regions, taking into account potential holes in coverage. This type of question demands logical deduction and consideration of various aspects to provide an answer.","Intention: Seeking information about the implications of having NR provided only by ESS carriers in certain regions.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: NR, ESS carriers, coverage holes"
+How does the deployment strategy differ between areas where NR is provided only by ESS carriers and those where ESS and TDD NR layers coexist and are partially overlapping?,"**Classification:** Reasoning
+
+**Explanation:** The question requires analysis of different deployment strategies based on the availability of NR (New Radio) technologies. It involves understanding the differences in how NR is provided by ESS (Evolved Spectral Transmission Technique) carriers versus those where both ESS and TDD (Time Division Duplexing) NR layers coexist and overlap. The question demands a deeper understanding of the deployment strategies, their implications, and potential trade-offs, making it a reasoning question.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: NR, ESS, TDD, 5G"
+"What is the significance of considering TM adaptation to offload ESS layer from 4G users in scenario 2, given that the ESS carrier might not be the main layer used by legacy 4G traffic?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis and understanding of network architecture, specifically the role of TM adaptation and ESS layer. It implies a deeper examination of the scenario, considering factors such as legacy 4G traffic usage patterns, potential implications of offloading ESS layer, and the significance of TM adaptation in this context. The answer will likely involve logical deductions about network performance, optimization strategies, and trade-offs between different network components.","Intention: Seeking clarification on a specific technical concept
+Classification: Clarification Query
+Complexity: Simple
+Key Components: TM adaptation, ESS layer, 4G users, scenario 2, legacy 4G traffic"
+What are the implications of LTE PDCCH optimization in ESS carriers for 5G user latency and throughput?,"**Classification:** Reasoning
+
+**Explanation:** This question requires analysis of multiple factors to provide an answer. It involves understanding the technical aspects of LTE PDCCH optimization, its impact on ESS (Evolved Strict Quality of Service) carriers, and how it affects 5G user latency and throughput. The question does not ask for a straightforward fact but rather seeks a detailed explanation of the implications, making it a reasoning question.","**Intention**: Seeking information about the implications of LTE PDCCH optimization in ESS carriers for 5G user latency and throughput.
+
+**Classification**: Comparative
+
+**Complexity**: Complex
+
+**Key Components**: LTE, PDCCH, ESS, 5G, latency, throughput"
+"What is the definition of MLC itself, considering its scope and functionality within the broader area of focus on mobility and connectivity?","**Classification:** Direct
+
+**Explanation:** The question asks for a straightforward definition of MLC (Mobile Location Capability), which implies providing a factual answer. There's no ambiguity or need for interpretation to infer the exact information needed, making it a direct question.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: MLC, Mobility, Connectivity"
+"What is the functionality of MLSTM, considering its role within telecom systems?","**Classification:** Reasoning
+
+**Explanation:** The question requires understanding the concept of MLSTM (Long Short-Term Memory) and its application in telecom systems. It does not ask for a straightforward definition or fact but rather seeks an explanation of its functionality and role, implying that the answer should provide insight into how MLSTM is used in telecom systems. This type of question demands analysis and understanding of the subject matter to arrive at a comprehensive answer.","Intention: Seeking information about a specific technology
+Classification: Informational Query
+Complexity: Simple
+Key Components: MLSTM, telecom systems"
+"What is the definition of MOM, considering its role within the context of telecom-related data?","**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for a factual definition. It does not require interpretation or analysis of specific circumstances, making it a direct inquiry about a specific term's meaning in the telecom domain.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: MOM, telecom-related data"
+"What is the significance of understanding technical terminology within the context of telecom-related data, given the definition of NAS?","**Classification:** Indirect
+
+**Explanation:** Although the question asks about the significance of understanding technical terminology, it doesn't directly ask for a specific term or its meaning. Instead, it implies that knowing technical terms is important in understanding telecom-related data, particularly in relation to Network Attached Storage (NAS). The question requires interpretation to infer what technical terminology might be relevant and why it's significant.","**Intention**: Seeking clarification on technical terminology within the context of telecom-related data.
+
+**Classification**: Clarification Query
+
+**Complexity**: Simple
+
+**Key Components**: NAS (Network Architecture), 5G technology, telecom-related data."
+"What are the key differences between NR and LTE, considering the term 'NR' as New Radio (5G Radio Interface Standard)?","**Classification:** Direct
+
+**Explanation:** The question is straightforward and seeks factual information about the differences between NR (New Radio) and LTE (Long-Term Evolution). It expects a clear and concise answer outlining the key distinctions between these two technologies, without requiring interpretation or analysis of multiple factors.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: NR, LTE, 5G Radio Interface Standard"
+"What is the role of Master Node within a network deployment, specifically denoting an eNodeB in an EN-DC setup or an FR1 gNodeB in a NR-DC environment?","**Classification:** Direct
+
+**Explanation:** The question asks for a specific definition or description of the role of Master Node within a network deployment. It is a straightforward inquiry that expects a factual answer, and the context provided (e.g., eNodeB in an EN-DC setup or an FR1 gNodeB in a NR-DC environment) suggests a clear and precise definition is required.","Intention: Seeking information about a specific technical concept.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: eNodeB, EN-DC setup, FR1 gNodeB, NR-DC environment"
+"What are the key features of EN-DC, considering its relationship with MR-DC?","**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for specific information about the key features of EN-DC (Elastic Network Domain Control) in relation to MR-DC (Multi-Radio Domain Controller). It expects a factual answer, listing the key features without requiring interpretation or analysis.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: EN-DC, MR-DC"
+"What is the significance of MRL within telecom systems, considering its definition as an information element defined in 3GPP TS 38.413?","**Classification:** Direct
+
+**Explanation:** The question asks for a factual answer regarding the significance of MRL (Mean Rate of Long-term Evolution) within telecom systems, specifically referencing its definition in a standard document (3GPP TS 38.413). It expects an immediate and informative response about the importance or role of MRL in telecom systems.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: MRL, 3GPP TS 38.413, telecom systems"
+"What are the key differences between EN-DC and NR-DC, considering their relationship with MR-DC?","**Classification:** Reasoning
+
+**Explanation:** This question requires understanding the relationships between different technologies (EN-DC, NR-DC, and MR-DC) and analyzing their differences. It involves logical deduction to infer the key distinctions between these technologies, making it a reasoning question. The user is not seeking a simple fact but rather an explanation of how these technologies relate to each other.","Intention: Comparison
+Classification: Comparative
+Complexity: Simple
+Key Components: EN-DC, NR-DC, MR-DC"
+"What are the key features of NSA, considering its definition as a 5G deployment option?","**Classification:** Indirect
+
+**Explanation:** Although the question asks for specific ""key features"" of NSA (Non-Standalone Advanced), it implies understanding what NSA is and how it relates to 5G deployments. The question doesn't directly ask for factual information about NSA's technical specifications or capabilities but rather seeks an explanation of its significance as a 5G deployment option, which requires some interpretation and context understanding.","Intention: Seeking information about NSA as a 5G deployment option.
+
+Classification: Clarification
+
+Complexity: Simple
+
+Key Components: NSA, 5G, deployment option"
+"What is the condition that triggers entry into the search zone for A5 trigger in McpcPCellProfileUeCfg, considering sinrCandidateA5, hysteresis, and threshold1?","**Classification:** Reasoning
+
+**Explanation:** The question requires understanding of specific network parameters (sinrCandidateA5, hysteresis, and threshold1) and their relationships to determine the condition that triggers entry into the search zone for A5 trigger in McpcPCellProfileUeCfg. It involves analyzing these technical details to infer the correct answer, making it a reasoning question.","Intention: Seeking information about a specific condition in telecom services.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: A5 trigger, McpcPCellProfileUeCfg, sinrCandidateA5, hysteresis, threshold1"
+"What is the attribute used in McpcPSCellProfileUeCfg to add checks for A5 trigger, considering sinrCandidateA5, hysteresis, and threshold1Offset?","**Classification:** Reasoning
+
+**Explanation:** The question requires knowledge of specific technical details (McpcPSCellProfileUeCfg attribute) and understanding of the parameters involved (sinrCandidateA5, hysteresis, and threshold1Offset). It also implies a need to analyze or deduce the correct attribute used for adding checks for A5 trigger, which suggests that the answer is not just a simple fact but rather requires logical reasoning or technical expertise.","Intention: Seeking information about a specific attribute used in McpcPSCellProfileUeCfg.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: McpcPSCellProfileUeCfg, A5 trigger, sinrCandidateA5, hysteresis, threshold1Offset"
+"What is the settable value for threshold1Offset when configuring A5 trigger in McpcPSCellProfileUeCfg, considering sinrCandidateA5 and hysteresis?","**Classification:** Direct
+
+**Explanation:** The question asks for a specific numerical value (""settable value"") related to a particular configuration option (""threshold1Offset"") within a specific context (""McpcPSCellProfileUeCfg""). It is a straightforward inquiry seeking an exact, factual answer.","Intention: Seeking information about a specific technical configuration.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: McpcPSCellProfileUeCfg, A5 trigger, sinrCandidateA5, hysteresis"
+"What is the condition that must be fulfilled for SS_SINRtarget when configuring A5 trigger in McpcPSCellProfileUeCfg, considering sinrCandidateA5, threshold2, and hysteresis?","**Classification:** Reasoning
+
+**Explanation:** The question requires understanding of specific network configuration parameters (SS_SINRtarget, sinrCandidateA5, threshold2, and hysteresis) and their relationships to fulfill a condition. It involves analyzing the configuration options and their interactions to determine the required condition for successful A5 trigger in McpcPSCellProfileUeCfg. The question does not seek a simple fact but rather requires logical deduction and understanding of network configuration principles.","Intention: Seeking information about a specific condition for configuring A5 trigger in McpcPSCellProfileUeCfg.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: SS_SINRtarget, sinrCandidateA5, threshold2, hysteresis, A5 trigger, McpcPSCellProfileUeCfg"
+"What is the attribute used in McpcPSCellProfileUeCfg to add checks for A5 trigger, considering sinrCandidateB2 and threshold2?","**Classification:** Direct
+
+**Explanation:** The question is asking for a specific technical detail about a particular attribute in a telecom configuration. It expects an immediate and factual answer regarding the attribute used to add checks for A5 trigger, without requiring any further analysis or interpretation of the context.","Intention: Seeking information about a specific technical attribute.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: McpcPSCellProfileUeCfg, A5 trigger, sinrCandidateB2, threshold2"
+"What is the settable value for A5 trigger when configuring in McpcPSCellProfileUeCfg, considering sinrCandidateA5 and hysteresis?","**Classification:** Direct
+
+**Explanation:** The question asks for a specific, factual value (""settable value"") related to a particular configuration option (A5 trigger) within a specific context (McpcPSCellProfileUeCfg). It does not require interpretation or analysis of multiple factors, making it a straightforward inquiry that expects an immediate and factual answer.","Intention: Seeking information about a specific technical configuration.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: A5 trigger, McpcPSCellProfileUeCfg, sinrCandidateA5, hysteresis"
+"What are the conditions that must be fulfilled for (gNB)McpcPCellProfileUeCfg.sinrCandidateA5.threshold1 to be evaluated, considering the presence of threshold2 and hysteresis?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the parameters involved in evaluating the SINR candidate (sinrCandidateA5) and their relationships with other parameters like threshold2 and hysteresis. It asks for conditions that must be fulfilled, implying a need to analyze the logical constraints and dependencies between these parameters. This type of question demands problem-solving and logical deduction rather than providing a straightforward factual answer.","Intention: Seeking clarification on a specific technical term
+Classification: Clarification Query
+Complexity: Simple
+Key Components: gNB, McpcPCellProfileUeCfg.sinrCandidateA5.threshold1, threshold2, hysteresis"
+"What is the purpose of the A5 trigger in the context of NSA Event A5 Inter-Frequency Candidate, considering the time to trigger and poor coverage?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the technical concept of A5 trigger and its application in NSA Event A5 Inter-Frequency Candidate. It also involves analyzing the factors that affect the timing and effectiveness of the trigger, such as time to trigger and poor coverage. To answer this question accurately, one needs to consider the context and implications of the A5 trigger, making it a reasoning question.","Intention: Seeking clarification on a specific technical concept
+Classification: Clarification Query
+Complexity: Simple
+Key Components: A5 trigger, NSA Event A5 Inter-Frequency Candidate, poor coverage"
+"What are the attributes used in McpcPSCellProfileUeCfg for adding checks, considering settable values and trigger types?","**Classification:** Indirect
+
+**Explanation:** The question asks about specific ""attributes"" used in a particular configuration (McpcPSCellProfileUeCfg), which implies that the user is looking for information on how to configure or troubleshoot this setting. However, it does not directly ask for the values of these attributes or their usage. Instead, it seeks an understanding of what attributes are available and how they can be used, requiring some interpretation to infer the exact information needed.
+
+Note: The question appears to be related to telecommunications, specifically 5G network configuration, which suggests a technical or specialized domain.","Intention: Seeking information about specific attributes used in McpcPSCellProfileUeCfg for adding checks.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: McpcPSCellProfileUeCfg, settable values, trigger types"
+"What is the trigger type used in McpcPSCellProfileUeCfg for A5 trigger, considering rsrqCandidateB2AddTargEval and sinrCandidateB2AddTargEval?","**Classification:** Indirect
+
+**Explanation:** The question asks about a specific ""trigger type"" used in a particular configuration (McpcPSCellProfileUeCfg), but it does not directly ask for the value or details of that trigger type. Instead, it implies that the answer should be related to the conditions under which A5 trigger is applied, specifically rsrqCandidateB2AddTargEval and sinrCandidateB2AddTargEval. The question requires some interpretation to infer the exact information needed about the trigger type used in that context.","Intention: Seeking information about a specific technical detail.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: McpcPSCellProfileUeCfg, A5 trigger, rsrqCandidateB2AddTargEval, sinrCandidateB2AddTargEval"
+"What are the conditions that must be fulfilled for (gNB)McpcPCellProfileUeCfg.sinrCandidateA5.threshold2 to be evaluated, considering threshold1 and hysteresis?","**Classification:** Reasoning
+
+**Explanation:** The question requires understanding of the parameters involved in evaluating `sinrCandidateA5.threshold2` and their relationships with `threshold1` and `hysteresis`. It involves analyzing the conditions under which these parameters interact to produce a valid evaluation, indicating that it's not just about providing a straightforward fact but rather requiring logical deduction or problem-solving.","Intention: Seeking clarification on a specific technical term
+Classification: Clarification Query
+Complexity: Simple
+Key Components: gNB, McpcPCellProfileUeCfg.sinrCandidateA5.threshold2, threshold1, hysteresis"
+"What are the distinctive KPIs recognized by the ML model for a cell load class that exhibits high PRB utilization and excess of data scheduling, leading to degraded user experience?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis of multiple factors (high PRB utilization, excess of data scheduling) to infer the distinctive KPIs recognized by the ML model for a specific cell load class. It doesn't ask for a straightforward fact but rather seeks an explanation or understanding of how these factors impact user experience and network performance.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: KPIs, ML model, cell load class, PRB utilization, excess of data scheduling, degraded user experience"
+"What is the significance of ERAB_DR as a KPI for a cell load class characterized by high PRB utilization and excess data scheduling, impacting user experience?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the relationship between ERAB_DR (Erlang-B Average Rate Algorithm for Dedicated Resources) and its significance as a KPI (Key Performance Indicator) in a specific network scenario. It involves analyzing the characteristics of the cell load class, such as high PRB (Physical Resource Block) utilization and excess data scheduling, to infer why ERAB_DR is an important metric for user experience.
+
+The question is not asking for a straightforward definition or fact but rather seeks an explanation of the significance of ERAB_DR in this context. It requires logical deduction and analysis of the network scenario to understand why ERAB_DR is a relevant KPI.","Intention: Seeking information about a specific telecom concept and its implications on user experience.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: ERAB_DR, KPI, cell load class, PRB utilization, excess data scheduling, user experience."
+What is the impact of high PRB utilization and excess data scheduling on cell performance and user experience in terms of KPIs recognized by the ML model?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an analysis of the relationship between high PRB (Physical Resource Block) utilization, excess data scheduling, and their impact on cell performance and user experience. It asks for a detailed explanation in terms of KPIs recognized by the ML model, indicating that it needs logical deduction and problem-solving to provide a comprehensive answer.","Intention: Seeking information about the impact of high PRB utilization and excess data scheduling on cell performance and user experience.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: PRB utilization, excess data scheduling, cell performance, user experience, KPIs recognized by the ML model."
+What is the characteristic feature of cells classified as Cell Load class in terms of KPIs recognized by the ML model?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific characteristic feature of a particular cell classification (Cell Load class) based on KPIs recognized by an ML model. It is a straightforward inquiry that expects a factual answer, as it does not require interpretation or analysis beyond identifying the correct feature associated with Cell Load class.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: Cell Load class, KPIs, ML model"
+"What are the distinctive KPIs recognized by the ML model for the Cell Load class, considering PDCCH_3_OFDM_SYM_UTIL_RATIO and EUTRAN_ADD_ERAB_STP_SR as distinct characteristics?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis of specific parameters (PDCCH_3_OFDM_SYM_UTIL_RATIO and EUTRAN_ADD_ERAB_STP_SR) to infer the distinctive KPIs recognized by the ML model for the Cell Load class. It involves understanding the relationship between these parameters and the desired outcome, which is a characteristic of reasoning questions that require logical deduction or problem-solving.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: PDCCH_3_OFDM_SYM_UTIL_RATIO, EUTRAN_ADD_ERAB_STP_SR, Cell Load class, ML model"
+What is the significance of EUTRAN_INIT_ERAB_ACC as a distinctive feature for the Cell Load class?,"**Classification:** Direct
+
+**Explanation:** The question asks about the ""significance"" of a specific feature, which implies seeking an explanation or description of its importance. It does not require analysis or interpretation beyond identifying the feature itself, making it a direct question.","Intention: Seeking clarification on a specific technical term
+Classification: Clarification Query
+Complexity: Simple
+Key Components: EUTRAN_INIT_ERAB_ACC, Cell Load class, 5G technology"
+How does the Cell Load class address situations where excess data scheduling and high PRB utilization impact cell performance and user experience?,"**Classification:** Reasoning
+
+**Explanation:** This question requires analysis of multiple factors (excess data scheduling, high PRB utilization) to understand their impact on cell performance and user experience. It does not ask for a direct fact or answer but rather seeks an explanation of how the Cell Load class addresses these specific situations.","Intention: Seeking information about a specific topic related to telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: Cell Load, excess data scheduling, high PRB utilization, cell performance, user experience."
+What are the possible degraded KPIs for a cell classified as Cell Load class?,"**Classification:** Direct
+
+**Explanation:** The question asks for specific ""degraded KPIs"" (Key Performance Indicators) related to a particular cell classification (""Cell Load class""). It is a straightforward inquiry seeking factual information about the expected performance metrics that might be affected by this classification.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: Cell Load class, KPIs, degraded performance"
+What is the significance of Nokia LTE Load related classes in identifying Cell Load class characteristics?,"**Classification:** Indirect
+
+**Explanation:** The question asks about the significance of a specific concept (Nokia LTE Load related classes) in understanding another concept (Cell Load class characteristics). It does not directly ask for a fact or value, but rather seeks an explanation of how these concepts relate to each other. To answer this question accurately, one needs to understand the context and purpose of Nokia LTE Load related classes and their relevance to Cell Load class characteristics.","Intention: Seeking clarification on a specific technical concept
+Classification: Clarification Query
+Complexity: Simple
+Key Components: Nokia LTE Load, Cell Load class characteristics, 5G technology"
+"What are the distinctive KPIs recognized by the ML model for the Cell Load class, considering the association between column0 and PDCCH_3_OFDM_SYM_UTIL_RATIO, as well as the correlation with EUTRAN_ADD_ERAB_STP_SR in column1?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis of multiple factors (column0 and PDCCH_3_OFDM_SYM_UTIL_RATIO) and their association with another factor (EUTRAN_ADD_ERAB_STP_SR in column1). It also involves understanding the context of the ML model's KPIs for the Cell Load class, which implies a need for logical deduction and problem-solving to provide an answer. The question is not asking for a straightforward fact or value but rather seeks an explanation of how these factors are related to each other in the context of the ML model's KPIs.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: KPIs, ML model, Cell Load class, PDCCH_3_OFDM_SYM_UTIL_RATIO, EUTRAN_ADD_ERAB_STP_SR"
+What are the implications of high PRB utilization on cell performance and user experience in a Cell Load class scenario?,"**Classification:** Reasoning
+
+**Explanation:** This question requires analysis of multiple factors to provide an answer. High PRB (Packet Reservation Block) utilization can impact cell performance, but its effects on user experience depend on various network conditions, such as traffic load, channel allocation, and interference levels. The question asks for implications, which implies a need for logical deduction and consideration of multiple variables, making it a reasoning question.","**Intention**: Seeking information about the implications of high PRB utilization on cell performance and user experience in a Cell Load class scenario.
+
+**Classification**: Informational Query
+
+**Complexity**: Simple
+
+**Key Components**: PRB utilization, cell performance, user experience, Cell Load class scenario."
+"What are the possible degraded KPIs that can occur in a Cell Load class scenario, considering the table of recognized distinctive KPIs?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis and consideration of various factors to identify potential degraded Key Performance Indicators (KPIs) in a specific scenario. It does not ask for a straightforward list of facts but rather seeks an understanding of the relationships between different KPIs, their relevance to Cell Load class scenarios, and how they might be affected. The mention of a table of recognized distinctive KPIs suggests that the question anticipates some level of research or analysis on the part of the respondent, further indicating it falls under the reasoning category.","Intention: Seeking information about degraded KPIs in a Cell Load class scenario.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: Cell Load, KPIs, 5G"
+How do the boxplots for the KPIs normalized between 0 and 1 help visualize the characteristics of cells classified as Cell Load in an operator network?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of statistical visualization techniques (boxplots) and their application to specific data sets (KPIs normalized between 0 and 1). It also involves interpreting the characteristics of a particular cell classification (Cell Load) within the context of an operator network. To answer this question, one needs to analyze the relationship between the boxplot visualization and the characteristics of Cell Load cells, which implies a reasoning process rather than simply providing a factual answer or inferring information from a less explicit statement.","Intention: Seeking clarification on a specific telecom concept
+Classification: Clarification Query
+Complexity: Simple
+Key Components: Boxplots, KPIs, Cell Load, Operator Network"
+"What are the KPIs that show a significant improvement of -68.4% after the feature was activated, and what were the initial values?","**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for specific data points (KPIs) with their corresponding values before and after a feature activation. It expects an immediate factual answer without requiring interpretation or analysis of underlying factors.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: KPIs, feature activation, initial values, percentage improvement"
+What is the negligible change observed in CQI Excellent rate% before and after the feature activation?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific numerical value (""negligible change"") related to a specific metric (""CQI Excellent rate%""), implying that it expects a factual answer. There is no ambiguity or need for interpretation, making it a direct question.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: CQI Excellent rate%, feature activation, telecom services"
+"What is the effect of feature activation on UL RLC Traffic, and what were the initial values?","**Classification:** Indirect
+
+**Explanation:** Although the question asks for specific information (effect of feature activation on UL RLC Traffic), it implies a need to understand the context or situation where this feature is activated. The mention of ""initial values"" suggests that there might be some baseline data or conditions that need to be considered, which requires interpretation and possibly additional context to provide an accurate answer.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: UL RLC Traffic, Feature Activation, Initial Values"
+How did the feature activation affect Avg DL PRB Util % and what was the initial value?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for specific information about two metrics (Avg DL PRB Util %) and their values before a feature activation. It does not require interpretation or analysis of multiple factors, making it a direct question that expects an immediate factual answer.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: Avg DL PRB Util %, feature activation, initial value"
+What is the effect of feature activation on Avg UL Cell Thput (Mbps) and what were the initial values?,"**Classification:** Direct
+
+**Explanation:** The question asks for specific effects (""effect"") and values (""initial values""), indicating a straightforward request for factual information about the impact of feature activation on network performance metrics. It does not require interpretation or analysis, making it a direct question.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: Avg UL Cell Thput, feature activation, 5G technology"
+What is the effect of feature activation on Avg DL Cell Thput and what were the initial values?,"**Classification:** Direct
+
+**Explanation:** The question asks for two specific pieces of information - the effect of feature activation on Avg DL Cell Thput (a technical term) and the initial values. It is a straightforward inquiry that expects factual answers, making it a direct question.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: Avg DL Cell Thput, feature activation, initial values"
+What is the change observed in DL MAC Traffic before and after the feature activation?,"**Classification:** Indirect
+
+**Explanation:** Although the question asks for specific data (""DL MAC Traffic""), it implies comparing two states (before and after a feature activation). This comparison requires analyzing the traffic patterns, which goes beyond just providing a factual answer. The question indirectly seeks information about the impact of the feature activation on network performance.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: DL MAC Traffic, feature activation, 5G"
+What is the effect of feature activation on Avg UL PRB Util % and what were the initial values?,"**Classification:** Direct
+
+**Explanation:** The question asks for two specific pieces of information - the effect of a particular action (feature activation) on two metrics (Avg UL PRB Util %), and the initial values. This is a straightforward inquiry that expects factual answers, making it a direct question.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: Avg UL PRB Util %, feature activation, initial values"
+What is the significance of the feature activation that resulted in a decrease of -68.4% in the KPIs after the five-day average period?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the impact of feature activation on Key Performance Indicators (KPIs) and its significance over a specific time frame (five-day average period). It implies that there is a correlation between the feature activation and the decrease in KPIs, which needs to be analyzed and interpreted to provide a meaningful answer. The question does not simply ask for a fact or a straightforward explanation but rather requires logical deduction and analysis of the situation.","Intention: Seeking information about a specific event or metric
+Classification: Informational Query
+Complexity: Simple
+Key Components: Feature activation, KPIs, five-day average period, 5G technology"
+What is the relationship between the activation of certain features and the decline of 38.9% in DL MAC Traffic after the five-day average period?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an analysis of the relationship between specific network features (activation of certain features) and a decline in DL MAC Traffic, which involves understanding the underlying causes and potential correlations. It does not ask for a straightforward fact or a simple explanation but rather seeks a logical connection between variables.","Intention: Seeking information about a specific phenomenon (decline in DL MAC Traffic) and its relationship with feature activation.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: 5G, DL MAC Traffic, Feature Activation"
+How does the activation of certain features affect the Avg UL PRB Util % over a five-day average period?,"**Classification:** Reasoning
+
+**Explanation:** This question requires analysis and understanding of how specific network features impact Average Uplink Packet Reservation Block (Avg UL PRB) utilization. It involves considering various factors, such as feature activation timing, usage patterns, and potential interactions between different network components. To answer this question accurately, one needs to apply logical reasoning and knowledge of network management principles to infer the effect on Avg UL PRB Util % over a five-day average period.","**Intention**: Seeking factual data or explanations
+**Classification**: Informational Query
+**Complexity**: Simple
+**Key Components**: Avg UL PRB Util %, 5-day average period, telecom services, technologies"
+What is the comparison between the pre- and post-activation values of Avg DL Cell Thput over a five-day average period?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an analysis of data points (pre- and post-activation values) over a specific time frame (five-day average period), which implies a need for logical deduction, comparison, and possibly statistical analysis to provide a meaningful answer. It does not ask for a simple fact or value but rather seeks insight into the changes in Avg DL Cell Thput over time.","Intention: Seeking factual data or explanations
+Classification: Comparative
+Complexity: Simple
+Key Components: Avg DL Cell Thput, 5-day average period, pre- and post-activation values"
+"How does the activation of certain features impact the overall KPIs, specifically the UL RLC Traffic, over a five-day average period?","**Classification:** Reasoning
+
+**Explanation:** The question requires an analysis of how specific feature activations affect overall Key Performance Indicators (KPIs), particularly the Uplink RLC Traffic. It involves understanding the relationships between different network components and their impact on KPIs, which is a logical deduction process.","Intention: Seeking information about the impact of feature activation on KPIs.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: UL RLC Traffic, five-day average period, KPIs."
+What is the relationship between the activation of certain features and the change in the KPIs Excellent rate over a five-day average period?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an analysis of the relationship between specific features (activation) and their impact on a key performance indicator (KPI: Excellent rate). It implies a need to understand how changes in one variable affect another, which is a characteristic of reasoning questions.","Intention: Seeking information about the relationship between feature activation and KPIs Excellent rate over a five-day average period.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: 5G, KPIs, Excellent rate, Feature activation"
+How does the activation of certain features affect the Avg UL Cell Thput over a five-day average period?,"**Classification:** Reasoning
+
+**Explanation:** This question requires analysis and understanding of how specific features activate and impact network performance. It involves considering multiple factors, such as feature usage patterns, network capacity, and potential bottlenecks, to deduce the effect on Avg UL Cell Thput (Upload Throughput). The question does not simply ask for a factual answer but rather seeks an explanation or logical deduction about the relationship between feature activation and network performance.","**Intention**: Seeking factual data or explanations
+**Classification**: Informational Query
+**Complexity**: Simple
+**Key Components**: Avg UL Cell Thput, 5-day average period, telecom services and technologies"
+"What is the VP FAJ associated with the Advanced Coverage Extension feature, considering its support for different configurations and modes?","**Classification:** Indirect
+
+**Explanation:** Although the question asks about a specific technical detail (VP FAJ), it implies that the user needs to understand how this feature works in relation to different configurations and modes. The question doesn't directly ask for the VP FAJ's value or configuration, but rather seeks information on its capabilities and usage scenarios, which requires some interpretation to infer the exact details needed.","Intention: Seeking information about a specific telecom feature and its configuration options.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: VP FAJ, Advanced Coverage Extension, configurations, modes"
+What are the supported configurations for the NR RAN solution's IEEE 1588 Time and Phase Synchronization feature?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and clearly states what information is being sought (supported configurations). It does not imply any analysis, interpretation, or context beyond the literal meaning of the words. A factual answer can be provided directly in response to this question.","**Intention**: Seeking factual data or explanations
+**Classification**: Informational Query
+**Complexity**: Simple
+**Key Components**: NR RAN solution, IEEE 1588 Time and Phase Synchronization feature"
+"What is the primary FAJ utilized by the Support for AISG RAE feature in the NR Base Package, considering its supported modes and configurations?","**Classification:** Reasoning
+
+**Explanation:** The question requires specific technical information about a particular feature within a telecom package. It involves understanding the nuances of the ""Support for AISG RAE"" feature, including its supported modes and configurations, to provide an accurate answer. This type of question necessitates analysis and knowledge of the subject matter rather than simply recalling a straightforward fact.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: FAJ, AISG RAE feature, NR Base Package, supported modes and configurations"
+"What are the VP FAJ and regular FAJ associated with the LTE-NR Uplink Aggregation feature, considering its standalone configuration and supported modes?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of technical specifications and configurations related to the LTE-NR Uplink Aggregation feature. It asks for specific details (VP FAJ and regular FAJ) associated with a particular feature, considering its standalone configuration and supported modes. This implies that the answer will involve explaining the differences between these two types of FAJ, their roles in the feature, and how they are configured, which requires analysis and logical deduction rather than just providing a straightforward fact or definition.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: LTE-NR Uplink Aggregation, VP FAJ, regular FAJ, standalone configuration, supported modes"
+What are the supported modes for the NR Multi-Operator RAN feature in CPI guidelines for software version N22.Q4?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and clearly asks for specific information about the supported modes for a particular feature. It expects an immediate and factual answer, which can be found in the CPI guidelines for software version N22.Q4. There is no ambiguity or need for interpretation to infer the exact information needed.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: NR Multi-Operator RAN, CPI guidelines, software version N22.Q4"
+What are the supported modes for the NR Base Package's Support for AISG RAE feature in terms of its link to FAJ 121 2022 and VP FAJ FAJ 801 4002?,"**Classification:** Reasoning
+
+**Explanation:** The question requires analysis of technical specifications, standards (FAJ 121 2022), and features (AISG RAE) to determine the supported modes for the NR Base Package's Support for AISG RAE feature. It involves understanding the relationship between these components and making an informed decision based on that knowledge.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: NR Base Package, AISG RAE feature, FAJ 121 2022, VP FAJ FAJ 801 4002"
+"What are the modes supported by NR RAN solution, considering its support for ESS FDD and IEEE 1588 Time and Phase Synchronization feature?","**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for specific information about the modes supported by NR RAN solution. It expects a factual answer listing the modes, without requiring interpretation or analysis of multiple factors.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: NR RAN solution, ESS FDD, IEEE 1588 Time and Phase Synchronization feature"
+What are the VP FAJs associated with Support for AISG RAE feature in NR Base Package?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for specific information (VP FAJs) related to a particular feature (Support for AISG RAE) within a specific context (NR Base Package). It expects an immediate and factual answer, making it a direct question.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: VP FAJs, Support for AISG RAE feature, NR Base Package"
+"What is the configuration of LTE-NR Uplink Aggregation feature in NR RAN solution, considering its VP FAJ Name and supported modes?","**Classification:** Reasoning
+
+**Explanation:** The question requires specific technical information about a particular feature (LTE-NR Uplink Aggregation) within a specific context (NR RAN solution). It also asks for details on two related aspects: the VP FAJ Name and supported modes. This level of specificity suggests that the answer will require analysis or lookup of technical documentation to provide an accurate response, rather than simply providing a straightforward fact.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: LTE-NR Uplink Aggregation, NR RAN solution, VP FAJ Name, supported modes"
+What are the details of NR Multi-Operator RAN feature in CPI guidelines for software version N22.Q4?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and seeks specific details about a particular feature within a set of guidelines. It expects an immediate and factual answer, which can be provided by referencing the CPI guidelines for software version N22.Q4. There is no ambiguity or need for interpretation to infer the exact information needed.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: NR Multi-Operator RAN, CPI guidelines, software version N22.Q4"
+"What are the limitations of standalone configuration in NR RAN solution, considering its support for SA and NSA modes?","**Classification:** Reasoning
+
+**Explanation:** This question requires analysis and understanding of the NR (New Radio) RAN (Radio Access Network) solution's capabilities and limitations. It asks about specific configurations (standalone vs. non-standalone) and their implications on support for SA (Standalone Mode) and NSA (Non-Standalone Mode) modes, indicating a need for logical deduction and consideration of multiple factors to provide an answer.","**Intention**: Seeking clarification on limitations of standalone configuration in NR RAN solution.
+
+**Classification**: Clarification
+
+**Complexity**: Simple
+
+**Key Components**: NR RAN solution, SA mode, NSA mode"
+"What are the modes supported by NR RAN solution, considering its support for different configurations and features?","**Classification:** Indirect
+
+**Explanation:** Although the question asks about specific ""modes"" supported by NR RAN solution, it implies a need to understand the various configurations and features that these modes might be associated with. The question does not directly ask for a list of modes or their technical specifications but rather seeks an understanding of how these modes are utilized within the context of different configurations and features.","Intention: Seeking information about NR RAN solution
+Classification: Informational Query
+Complexity: Simple
+Key Components: NR RAN solution, different configurations, features"
+What is the feature name of NR Base Package that utilizes FAJ 801 4002 as its primary VP FAJ?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for a specific piece of information (the feature name) related to a particular component (NR Base Package). It expects an immediate and factual answer, making it a direct question.","Intention: Informational
+Classification: Informational Query
+Complexity: Simple
+Key Components: NR Base Package, FAJ 801 4002, VP FAJ"
+"What are the configurations supported by NR Multi-Operator RAN feature, considering its description in CPI guidelines for software version N22.Q4?","**Classification:** Direct
+
+**Explanation:** The question is straightforward and seeks specific information about the configurations supported by a particular feature. It does not require interpretation or analysis of multiple factors to provide an answer. The mention of ""CPI guidelines"" suggests that the user is looking for factual information, likely from documentation or a reference source.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: NR Multi-Operator RAN, CPI guidelines, software version N22.Q4"
+"What is the VP FAJ associated with LTE-NR Uplink Aggregation feature, given its description in NR Base Package?","**Classification:** Direct
+
+**Explanation:** The question asks for specific information about a technical term (""VP FAJ"") and its association with a particular feature (LTE-NR Uplink Aggregation). It expects a factual answer that provides the exact VP FAJ value, making it a direct question.","Intention: Seeking information
+Classification: Informational Query
+Complexity: Simple
+Key Components: LTE-NR Uplink Aggregation, VP FAJ, NR Base Package"
+"What are the modes supported by NR RAN solution for LTE-NR Uplink Aggregation feature, considering its description in NR Base Package?","**Classification:** Direct
+
+**Explanation:** The question is straightforward and seeks specific information about the modes supported by a particular NR RAN solution. It does not require interpretation or analysis of multiple factors to provide an answer, making it a direct question that expects a factual response.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: NR RAN solution, LTE-NR Uplink Aggregation feature, NR Base Package"
+"What is the VP FAJ Name related to Peak Rate Evolution feature, given its description in NR Base Package?","**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for specific information about the ""VP FAJ Name"" related to a particular feature (""Peak Rate Evolution"") within a specific package (""NR Base Package""). It expects an immediate and factual answer, without requiring interpretation or analysis of multiple factors.","Intention: Seeking information about a specific telecom feature.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: VP FAJ Name, Peak Rate Evolution feature, NR Base Package."
+"What are the configurations supported by NR RAN solution for Peak Rate Evolution feature, considering its description in NR Base Package?","**Classification:** Direct
+
+**Explanation:** The question is straightforward and seeks specific information about the configurations supported by a particular feature of the NR RAN solution. It does not require interpretation or analysis beyond identifying the correct configurations, making it a direct question.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: NR RAN solution, Peak Rate Evolution feature, NR Base Package"
+"What are the primary causes of SA Retainability issues in a customer network, considering abnormal active DRB releases triggered by gNodeB for all mapped 5QI on a customer network?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis and understanding of complex network issues related to SA (Session Association) Retainability, DRB (Dynamic Resource Allocation), and gNodeB. It involves identifying the primary causes of these issues, which likely require a deep dive into network configuration, usage patterns, and potential bottlenecks. The mention of specific technical terms like ""abnormal active DRB releases"" and ""mapped 5QI"" suggests that the question is not seeking a simple fact but rather an explanation or analysis of the underlying causes.","Intention: Troubleshooting Query
+Classification: Troubleshooting
+Complexity: Simple
+Key Components: SA Retainability, abnormal active DRB releases, gNodeB, 5QI"
+"How do Bursty DRBs affect SA Retainability issues in a customer network, considering data transfer during the last 100 ms?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of complex technical concepts (Bursty DRBs and SA Retainability) and their interactions. It also involves analyzing specific scenarios (data transfer during the last 100 ms) to infer how Bursty DRBs might impact SA Retainability issues in a customer network. This type of question demands logical deduction, problem-solving, and analysis of multiple factors, making it a ""Reasoning"" question.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: Bursty DRBs, SA Retainability issues, data transfer during the last 100 ms."
+"What are the key KPIs that an ML model recognizes as distinctive for the SA Retainability class, considering degraded and impacted metrics?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis and interpretation of specific metrics related to machine learning (ML) models and their performance in predicting SA Retainability. It asks for a list of key KPIs that the ML model recognizes as distinctive, which implies a need to understand the underlying factors and patterns that influence the model's performance. This type of question requires logical deduction and analysis of multiple factors, making it a ""Reasoning"" classification.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: SA Retainability, degraded metrics, impacted metrics, ML model, KPIs"
+"What is the significance of Root Cause Analytics Module Cell Issue Classifier RCA in identifying Overshooting class, considering Huawei LTE Coverage related classes?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the context and purpose of the Root Cause Analytics Module (RCAM) Cell Issue Classifier (CIC) in relation to identifying Overshooting class. It involves analyzing the relationship between RCAM, CIC, and Huawei LTE Coverage related classes, as well as understanding the significance of Overshooting class. The question does not simply ask for a factual answer but rather seeks an explanation of how these components interact to identify Overshooting class.","Intention: Seeking clarification on a specific technical concept
+Classification: Clarification Query
+Complexity: Simple
+Key Components: Root Cause Analytics Module Cell Issue Classifier RCA, Overshooting class, Huawei LTE Coverage related classes"
+How does the assignment of DRBs as continuous or bursty based on CUUP5qi configuration affect SA Retainability issues?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the relationship between DRB (Dynamic Resource Booking) assignments and SA (Session Association) Retainability issues, specifically how the CUUP5qi configuration influences this relationship. It demands analysis of the technical aspects involved, making it a reasoning question that cannot be answered with a simple fact or direct information.","Intention: Seeking clarification on a specific technical aspect of telecom services.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: DRBs, CUUP5qi configuration, SA Retainability issues, 5G technology."
+What are the common KPIs that show degradation for cells classified as SA Retainability class?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for specific Key Performance Indicators (KPIs) related to a particular network classification. It expects an immediate answer listing the relevant KPIs, without requiring interpretation or analysis of multiple factors.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: SA Retainability class, KPIs, telecom services"
+"What are the main characteristics of SA Retainability class, considering abnormal active DRB releases triggered by gNodeB for all mapped 5QI on a customer network?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis and understanding of specific technical concepts (SA Retainability class, abnormal active DRB releases, gNodeB, and 5QI) to provide an answer. It involves breaking down complex information into its constituent parts and applying knowledge of telecom networks to infer the characteristics of SA Retainability class in a specific context. The question does not simply ask for a fact or definition but rather seeks a nuanced understanding of how these technical elements interact.","Intention: Seeking information about a specific telecom technology and its characteristics.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: SA Retainability class, abnormal active DRB releases, gNodeB, 5QI, customer network."
+"What are the conditions under which a cell is classified as SA Retainability class, considering degraded and impacted KPIs?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of specific technical terms (SA Retainability class) and their implications on network performance. It also involves analyzing the impact of degraded and impacted KPIs on cell classification, which necessitates a deeper understanding of the subject matter and logical deduction to arrive at the correct answer.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: SA Retainability class, degraded KPIs, impacted KPIs."
+"What are the root causes checked by RCA for Overshooting class, considering serving beyond neighbors or open serving area?","**Classification:** Reasoning
+
+**Explanation:** This question requires logical deduction and analysis to identify the root causes checked by Root Cause Analysis (RCA) for Overshooting class. It involves understanding the context of network performance issues and the process of RCA, which typically involves identifying potential causes such as serving beyond neighbors or open serving area. The question does not seek a straightforward fact but rather requires the application of knowledge to infer the root causes checked by RCA.","Intention: Seeking clarification on a specific technical issue
+Classification: Troubleshooting Query
+Complexity: Simple
+Key Components: RCA, Overshooting class, serving beyond neighbors, open serving area"
+What are the KPIs recognized by the ML model as distinctive for SA Retainability class?,"**Classification:** Indirect
+
+**Explanation:** The question asks about specific Key Performance Indicators (KPIs) that a Machine Learning (ML) model recognizes as distinctive for a particular class, but it does not directly ask for their values or definitions. Instead, it requires interpretation to understand what KPIs the ML model uses to determine SA Retainability class.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: SA Retainability, ML model, KPIs"
+"What are the aspects checked by RCA for Overshooting class, considering serving beyond neighbors or open serving area?","**Classification:** Indirect
+
+**Explanation:** The question asks about specific ""aspects"" checked by Root Cause Analysis (RCA) for a particular issue (Overshooting class), but it doesn't directly ask for the details of those aspects. It implies that the user wants to know what factors or parameters are considered when investigating this issue, rather than seeking a straightforward answer. The question requires some interpretation to infer the exact information needed, making it an indirect question.","Intention: Seeking clarification on a specific aspect of RCA (Radio Access) technology.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: RCA, Overshooting class, serving beyond neighbors, open serving area"
+"What is the purpose of SA Retainability class, considering abnormal active DRB releases triggered by gNodeB for all mapped 5QI on a customer network?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis and understanding of specific technical concepts (SA Retainability class, abnormal active DRB releases, gNodeB, and 5QI) to infer the purpose behind their combination. It's not just asking for a straightforward definition or fact but rather seeks an explanation of how these elements interact and relate to each other in the context of network management.","Intention: Seeking clarification on a specific technical concept
+Classification: Clarification Query
+Complexity: Simple
+Key Components: SA Retainability class, abnormal active DRB releases, gNodeB, 5QI, customer network"
+"What are the aspects checked for Retainability class, considering neighbor definitions and performance, mobility settings, cells availability, VSWR and alarms, drops related to issues in transport network, and drops related to bad radio conditions?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis of multiple factors (neighbor definitions, performance, mobility settings, cells availability, VSWR, alarms, drops related to transport network issues, and drops related to bad radio conditions) to understand the aspects checked for Retainability class. It does not ask for a straightforward fact or definition but rather seeks an explanation of what is considered when evaluating retainability.","Intention: Seeking information about Retainability class aspects
+Classification: Informational Query
+Complexity: Simple
+Key Components: Retainability class, neighbor definitions, performance, mobility settings, cells availability, VSWR, alarms, drops related to issues in transport network, and drops related to bad radio conditions"
+"How does MIMO Performance class identify scenarios with poor MIMO performance, considering degraded and impacted KPIs for cells classified as MIMO Performance?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the underlying factors that contribute to poor MIMO performance. It asks for a detailed analysis of how MIMO Performance class identifies scenarios with poor performance, considering specific KPIs (Key Performance Indicators) such as degraded and impacted cell values. This type of question necessitates logical deduction and consideration of multiple factors, making it a reasoning question.","Intention: Seeking information about MIMO Performance class and its relation to degraded and impacted KPIs for cells classified as MIMO Performance.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: MIMO Performance, KPIs, 5G"
+"What features are included in Performance Diagnostics module of NDO Software Portfolio Cognitive Software, considering RAN-Troubleshooting, Cell Issue Classifier, Uplink Interference Classifier, and Root Cause Analysis?","**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for a list of specific features included in the Performance Diagnostics module. It does not require interpretation or analysis of multiple factors to provide an answer, making it a direct question that expects a factual response.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: NDO Software Portfolio Cognitive Software, Performance Diagnostics module, RAN-Troubleshooting, Cell Issue Classifier, Uplink Interference Classifier, Root Cause Analysis"
+"How does Performance Optimizers module in NDO Software Portfolio Cognitive Software provide recommendations on parameter settings and changes in affected or surrounding cells, considering RET optimizer, Power optimizer, UL Interference optimizer, and Mobility optimizer?","**Classification:** Reasoning
+
+**Explanation:** The question requires an analysis of the Performance Optimizers module's functionality, its parameters, and how it interacts with different optimizers. It asks for a detailed explanation of how the module provides recommendations on parameter settings and changes in affected or surrounding cells, considering multiple optimizers. This type of question demands logical deduction, understanding of the software's capabilities, and analysis of various factors to provide an accurate answer.
+
+The question is not direct because it doesn't ask for a simple fact (e.g., ""What is the current network speed?""). It's also not indirect because it explicitly mentions specific optimizers and their interactions. The question requires a deeper understanding of the software's functionality, making it a reasoning question that demands analysis and logical deduction to provide an accurate answer.","Intention: Seeking recommendations on parameter settings and changes in affected or surrounding cells.
+
+Classification: Recommendation Query
+
+Complexity: Simple
+
+Key Components: Performance Optimizers module, NDO Software Portfolio Cognitive Software, RET optimizer, Power optimizer, UL Interference optimizer, Mobility optimizer."
+"What are the primary and secondary causes of an issue related to ARFCNDL for indoor cells identified as tier-1, considering arfcnDL at MO EUTRANINTERNFREQ, min_outgoing_ho_rate, thr_overlap, and dist_factor?","**Classification:** Reasoning
+
+**Explanation:** The question requires analysis of multiple factors (arfcnDL, min_outgoing_ho_rate, thr_overlap, and dist_factor) to identify the primary and secondary causes of an issue related to ARFCNDL for indoor cells identified as tier-1. It does not ask for a straightforward fact or answer but rather seeks a detailed explanation of the underlying causes, indicating a reasoning question.","Intention: Troubleshooting Query
+Classification: Troubleshooting
+Complexity: Simple
+Key Components: ARFCNDL, indoor cells, tier-1, arfcnDL at MO EUTRANINTERNFREQ, min_outgoing_ho_rate, thr_overlap, dist_factor"
+"What are the inputs involved in determining the degradation of user experience, including KPIs and user settings?","**Classification:** Reasoning
+
+**Explanation:** This question requires analysis and interpretation to determine the factors contributing to user experience degradation. It involves identifying relevant KPIs (Key Performance Indicators) and user settings that might impact user experience, such as network latency, packet loss, or device settings like data compression or quality of service (QoS). The question does not provide a straightforward answer but rather seeks an understanding of the underlying factors involved in determining user experience degradation.","**Intention**: Seeking factual data or explanations
+**Classification**: Informational Query
+**Complexity**: Simple
+**Key Components**: KPIs, user settings, degradation of user experience, 5G technology"
+What is the primary cause of a cell performance problem that affects user experience in indoor cells identified as tier-1?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific and factual answer regarding the primary cause of a cell performance problem. It does not require interpretation or analysis, but rather provides enough context to identify the issue directly.","**Intention**: Seeking help with an issue
+**Classification**: Troubleshooting Query
+**Complexity**: Simple
+**Key Components**: Cell performance, tier-1 indoor cells, user experience"
+What is the reason for degradation in performance that can point out User Experience Issues?,"**Classification:** Reasoning
+
+**Explanation:** The question requires identifying the underlying cause of performance degradation that could lead to user experience issues. It involves analyzing potential factors such as network congestion, server overload, or software glitches, and making a logical connection between these factors and their impact on user experience. This type of question demands critical thinking and problem-solving skills to provide an accurate answer.","Intention: Seeking help with an issue
+Classification: Troubleshooting Query
+Complexity: Simple
+Key Components: Degradation, performance, User Experience Issues"
+What are the implications of a cell range that does not meet requirements on cell performance and user experience?,"**Classification:** Indirect
+
+**Explanation:** Although the question asks about specific technical details (cell range meeting requirements), it implies broader consequences on cell performance and user experience. The answer would require interpreting how a non-compliant cell range affects overall network quality, which is not directly stated in the question.","Intention: Seeking information about the implications of a cell range that does not meet requirements on cell performance and user experience.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: Cell range, cell performance, user experience, 5G technology."
+"What is the primary cause of the issue that affects RACH access KPIs, considering the impact on quality of service provided by the cellular network?","**Classification:** Reasoning
+
+**Explanation:** The question requires an in-depth analysis to determine the primary cause of the issue affecting RACH (Radio Access Control) access Key Performance Indicators (KPIs). It involves understanding the relationship between RACH access and quality of service, as well as potential factors that could be contributing to the issue. To provide a comprehensive answer, one would need to consider various aspects such as network congestion, interference, signal strength, and other technical parameters, making it a reasoning question.","Intention: Seeking information on the primary cause of an issue affecting RACH access KPIs and its impact on quality of service.
+
+Classification: Troubleshooting Query
+
+Complexity: Complex
+
+Key Components: RACH (Radio Access Network), KPIs (Key Performance Indicators), Quality of Service, Cellular network."
+"What is the secondary cause of the issue that affects RACH access KPIs, considering the impact on quality of service provided by the cellular network?","**Classification:** Reasoning
+
+**Explanation:** The question requires an analysis of multiple factors to identify the secondary cause of the issue affecting RACH (Radio Access Control) access Key Performance Indicators (KPIs). It involves understanding the relationship between different components of the cellular network and their impact on quality of service. To provide a comprehensive answer, one would need to consider various aspects such as network congestion, interference, signal strength, and other potential causes that could be contributing to the issue.","Intention: Seeking information and clarification on a specific issue
+Classification: Troubleshooting Query
+Complexity: Simple
+Key Components: RACH access KPIs, quality of service, cellular network, secondary cause
+
+Note: The query is focused on understanding the secondary cause of an issue affecting RACH access KPIs and its impact on the quality of service provided by the cellular network. It requires information and clarification to resolve the problem."
+What KPIs were checked to determine if there were poor DL radio conditions that contribute to RACH access KPIs being degraded?,"**Classification:** Indirect
+
+**Explanation:** The question asks about specific KPIs (Key Performance Indicators) and their relation to a particular issue, but it doesn't directly ask for the values or results of those KPIs. Instead, it implies that the answer should be related to the investigation or analysis performed to determine if poor DL radio conditions contributed to degraded RACH access KPIs. The question requires some interpretation to infer the exact information needed, making it an indirect question.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: DL radio conditions, RACH access KPIs, poor network performance."
+What KPIs were verified to determine if there are weak UL signal levels that contribute to RACH access KPIs being degraded?,"**Classification:** Indirect
+
+**Explanation:** The question asks about specific KPIs (Key Performance Indicators) related to network performance, but it doesn't directly ask for the values or results of those KPIs. Instead, it implies that the user wants to know which KPIs were used to determine if there are weak UL (Uplink) signal levels contributing to degraded RACH (Radio Access Network) access KPIs. The question requires some interpretation to infer the exact information needed, making it an indirect question.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: UL signal levels, RACH access KPIs, 5G technology."
+"What is the significance of thr_hours_degraded, thr_impact, and thr_perf_kpis in determining the quality of service provided by the cellular network?","**Classification:** Direct
+
+**Explanation:** The question asks for specific metrics (thr_hours_degraded, thr_impact, and thr_perf_kpis) and their significance, implying a factual answer. It does not require interpretation or analysis beyond identifying the importance of these metrics in determining network quality.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: thr_hours_degraded, thr_impact, thr_perf_kpis, cellular network, quality of service."
+What are the main areas related to network design and optimization activities within Cognitive Software?,"**Classification:** Indirect
+
+**Explanation:** The question asks about specific areas related to network design and optimization, but it doesn't directly ask for a list of facts or figures. Instead, it implies that the user is looking for information on what aspects of cognitive software are involved in these activities. To provide an accurate answer, the user would need some context or clarification on what they mean by ""main areas,"" suggesting that this question requires interpretation to infer the exact information needed.","Intention: Seeking information about network design and optimization activities within Cognitive Software.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: Network design, optimization, Cognitive Software."
+What is the main benefit of using Capacity Planning module in NDO Cognitive Software?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific benefit (main advantage) of using a particular feature (Capacity Planning module) in a software tool (NDO Cognitive Software). It expects an immediate and factual answer, which is the main benefit of using this module.","Intention: Seeking information about a specific telecom service
+Classification: Informational Query
+Complexity: Simple
+Key Components: Capacity Planning, NDO Cognitive Software"
+What is the purpose of Virtualized Drive Test module in NDO Cognitive Software?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific and factual answer about the purpose of a particular feature within a software tool. It does not require interpretation or analysis, making it a straightforward inquiry that can be answered with a clear and concise explanation of its function.","Intention: Seeking information about a specific feature of NDO Cognitive Software.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: Virtualized Drive Test module, NDO Cognitive Software"
+What are the features included in Performance Diagnostics module in NDO Cognitive Software?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for specific information about the features included in a particular module. It expects an immediate and factual answer, listing the features of the Performance Diagnostics module in NDO Cognitive Software.","Intention: Seeking information about a specific feature of a software tool.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: Performance Diagnostics module, NDO Cognitive Software"
+What is the purpose of Performance Optimizers module in NDO Cognitive Software?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific piece of information about the ""Performance Optimizers"" module within the context of NDO Cognitive Software. It expects an immediate and factual answer regarding the purpose of this module, without requiring additional interpretation or analysis.","Intention: Seeking information about a specific module in NDO Cognitive Software.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: Performance Optimizers, NDO Cognitive Software"
+What is the purpose of NR Automated Neighbor Relations (ANR) feature in SA? What types of mobility does it support?,"**Classification:** Direct
+
+**Explanation:** The question asks for two specific facts about the NR ANR feature in SA, which can be answered directly. It doesn't require interpretation or analysis of multiple factors to provide an answer. The user is seeking a clear and factual explanation of the purpose and supported mobility types.","Intention: Seeking information about a specific telecom technology and its features.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: NR Automated Neighbor Relations (ANR), SA, mobility types."
+How does ANR configure the UE to discover the NR Cell Global Identity (CGI) for A3 report? What happens if the signal level of the reported PCI is below a configurable threshold?,"**Classification:** Reasoning
+
+**Explanation:** The question requires understanding of specific network configuration settings (ANR configuring UE discovery) and their implications on network performance (signal level below a configurable threshold). It demands analysis of how these settings interact with each other, making it a reasoning question that cannot be answered with a simple fact or direct information.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: ANR, UE, NR Cell Global Identity (CGI), A3 report, PCI, signal level threshold."
+What are the two types of measurements that can trigger ANR to create NR to LTE relations for IRAT mobility? How does ANR configure the UE for these measurements?,"**Classification:** Reasoning
+
+**Explanation:** The question requires understanding the specific conditions under which ANR (Automatic Network Reconfiguration) creates NR (New Radio) to LTE (Long-Term Evolution) relations for IRAT (Inter- RAT) mobility. It involves analyzing the types of measurements that can trigger this process and how ANR configures the UE (User Equipment). The question demands a deeper understanding of the network configuration and behavior, making it a reasoning question.
+
+In particular, the question asks about specific configurations and processes, which implies a need for logical deduction and analysis to arrive at an answer. It does not simply ask for a factual piece of information but rather seeks an explanation of how ANR operates under certain conditions.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: ANR, NR, LTE, IRAT mobility, UE."
+How does ANR enable the automatic removal of cell relations when LTE to SA handover occurs? What is the default time period for this removal?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the underlying mechanisms and processes involved in ANR (Automatic Network Release) and its interaction with LTE to SA (Long-Term Evolution to Standalone) handover. It asks for specific details about the automatic removal of cell relations, which implies a need for analysis and logical deduction to understand how ANR works and what factors influence its behavior.
+
+The question is not straightforward or factual, as it seeks an explanation of a technical process rather than simply providing a definition or a numerical value. Therefore, it falls into the ""Reasoning"" category, requiring the AI assistant to provide a detailed and analytical answer.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: ANR, LTE to SA handover, cell relations removal, default time period"
+What is the purpose of configuring an NCGI measurement in the UE to discover the NR Cell Global Identity (CGI) for A3 report? How does this configuration relate to neighbor relation creation?,"**Classification:** Reasoning
+
+**Explanation:** The question requires understanding the context and purpose of configuring NCGI measurement, as well as its relationship with neighbor relation creation. It involves analyzing the process of discovering NR Cell Global Identity (CGI) for A3 report and how it relates to the overall network configuration. The question is not asking for a straightforward fact but rather seeks an explanation of the purpose and connection between two specific network configurations.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: NCGI measurement, NR Cell Global Identity (CGI), neighbor relation creation, A3 report."
+What is the purpose of Release-With-Redirect from LTE to NR SA? ,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for a specific piece of information (the purpose) about a technical concept (Release-With-Redirect from LTE to NR SA). It expects an immediate and factual answer, making it a direct question.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: Release-With-Redirect, LTE, NR SA, 5G"
+What is the purpose of Bandwidth Triggered Inter-System Handover (BWTISHO)? ,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific definition or explanation of BWTISHO, which implies seeking an immediate and factual answer. It does not require interpretation or analysis of multiple factors to provide the response.","**Intention**: Seeking information about a specific telecom technology.
+
+**Classification**: Informational Query
+
+**Complexity**: Simple
+
+**Key Components**: Bandwidth Triggered Inter-System Handover (BWTISHO), telecommunications."
+What triggers Release-With-Redirect from NR SA to LTE? ,"**Classification:** Indirect
+
+**Explanation:** The question asks about the trigger for a specific event (Release-With-Redirect), which is not directly stated. It requires some interpretation of the context and understanding of network management processes to infer that it's related to Network Release With Redirect (NR SWR) from Non-Redundant Signaling Area (NR SA) to LTE. The question doesn't explicitly ask for a fact, but rather seeks information about a specific event or process.","Intention: Seeking information about a specific telecom technology
+Classification: Informational Query
+Complexity: Simple
+Key Components: Release-With-Redirect, NR SA, LTE"
+What is the purpose of Release-With-Redirect from NR SA to LTE when an Event A2 is triggered? ,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific technical explanation regarding the purpose of a particular feature (Release-With-Redirect) in a specific context (NR SA to LTE when an Event A2 is triggered). It expects a factual answer that describes the purpose of this feature, without requiring additional interpretation or analysis.","Intention: Seeking clarification on a specific technical concept
+Classification: Clarification Query
+Complexity: Simple
+Key Components: Release-With-Redirect, NR SA to LTE, Event A2"
+What is the mechanism used by Release-With-Redirect from LTE to NR SA? ,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific technical detail about the ""Release-With-Redirect"" mechanism in LTE to NR SA (S1AP), which implies seeking an immediate and factual answer. It does not require interpretation or analysis of multiple factors, making it a direct question.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: Release-With-Redirect, LTE, NR SA"
+What is the purpose of setting Mcfb.mcfbCellProfileEnabled = true for EPS fallback in NR?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific piece of information (""the purpose"") about a particular configuration option (Mcfb.mcfbCellProfileEnabled) related to EPS fallback in NR. It expects a factual answer, making it a direct question.","Intention: Seeking information about a specific technical aspect of telecom services.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: Mcfb.mcfbCellProfileEnabled, EPS fallback, NR (5G technology)"
+What are the three mechanisms that can be triggered according to network configuration and UE capability for EPS fallback in NR?,"**Classification:** Reasoning
+
+**Explanation:** This question requires understanding of specific technical concepts (EPS fallback, NR) and their interactions with network configuration and UE capabilities. It demands analysis of multiple factors to identify the correct mechanisms that can be triggered under different conditions, making it a reasoning question.","**Intention**: Seeking factual data/explanation
+**Classification**: Informational Query
+**Complexity**: Simple
+**Key Components**: EPS fallback, NR, UE capability, network configuration"
+What happens if no B1 measurement report is received before McfbCellProfile.epsFbSearchTimer expires for EPS fallback in NR?,"**Classification:** Reasoning
+
+**Explanation:** The question requires understanding the context of EPS (Evolved Packet Switched) fallback in NR (New Radio), specifically what happens when a certain condition is not met. It involves analyzing the relationship between B1 measurement report, McfbCellProfile.epsFbSearchTimer, and EPS fallback, which suggests that a logical deduction or problem-solving approach is needed to provide an answer.","Intention: Seeking information about a specific technical aspect of 5G network performance.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: B1 measurement report, McfbCellProfile.epsFbSearchTimer, EPS fallback, NR (New Radio)"
+What happens if an A2 critical measurement report is received before a B1 measurement report for EPS fallback in NR?,"**Classification:** Indirect
+
+**Explanation:** The question asks about the consequences of a specific event (receiving an A2 critical measurement report before a B1 measurement report) on EPS fallback in NR, rather than directly asking for the outcome or behavior. It requires interpretation to understand the implications of this timing difference on the network's performance and decision-making process.","Intention: Seeking clarification on a specific technical aspect of 5G network performance.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: A2 critical measurement report, B1 measurement report, EPS fallback in NR"
+What is the purpose of setting EPSfallbackOperation for EPS fallback in NR?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific technical detail (""purpose"") about a particular configuration option (""EPSfallbackOperation""), indicating that it expects an immediate and factual answer. There's no ambiguity or need for interpretation, making it a direct question.","Intention: Seeking information
+Classification: Informational Query
+Complexity: Simple
+Key Components: EPSfallbackOperation, NR (5G), EPS (Evolved Packet Switching)"
+What is the purpose of NR Service-Adaptive Prescheduling feature in VoNR?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for a specific piece of information about the ""NR Service-Adaptive Prescheduling feature"" in VoNR (Voice over Narrowband Radio). It expects an immediate and factual answer regarding the purpose of this feature.","Intention: Seeking information
+Classification: Informational Query
+Complexity: Simple
+Key Components: NR Service-Adaptive Prescheduling, VoNR, 5G"
+How does the NR DL Carrier Aggregation feature impact VoNR integrity?,"**Classification:** Reasoning
+
+**Explanation:** This question requires understanding the technical aspects of NR (New Radio) and its features, as well as the relationship between carrier aggregation and VoNR (Voice over Narrowband Radio) integrity. To answer this question accurately, one needs to analyze the technical implications of NR DL Carrier Aggregation on VoNR performance, considering factors such as signal quality, interference, and network architecture. The question does not seek a simple fact but rather an explanation of how these features interact, making it a reasoning question.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: NR DL Carrier Aggregation, VoNR integrity"
+What is the potential impact on SRB and RTP delivery for poor RF conditions in VoNR?,"**Classification:** Indirect
+
+**Explanation:** The question asks about specific technical aspects (SRB and RTP delivery) that may be affected by a particular condition (poor RF conditions in VoNR). It does not directly ask for the impact, but rather seeks information on what might happen as a result of poor RF conditions. This requires interpretation to infer the potential effects on SRB and RTP delivery.","Intention: Seeking information about a specific technical issue
+Classification: Troubleshooting Query
+Complexity: Simple
+Key Components: SRB, RTP, RF conditions, VoNR"
+How does the NRCA Functionality improvement impact voice services in VoNR?,"**Classification:** Indirect
+
+**Explanation:** The question asks about the impact of a specific functionality improvement on a particular service (voice services in VoNR), but it doesn't directly ask for details about the improvement itself. It requires some interpretation to understand what is being asked, as ""NRCA Functionality improvement"" might refer to various aspects of network performance or features. To provide an accurate answer, one would need to infer which specific aspect of NRCA (Network Resource Control and Allocation) is being referred to and its potential effects on voice services in VoNR.","Intention: Seeking information about a specific technology improvement and its impact on voice services.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: NRCA Functionality, VoNR (Voice over Narrowband Radio Access), Voice Services"
+What warning is given for VoNR performance impact in the provided table?,"**Classification:** Indirect
+
+**Explanation:** The question asks about a specific warning related to VoNR (Voice over Narrowband Radio) performance, but it does not directly ask for the warning itself. Instead, it implies that the user wants to know what warning is associated with the impact of VoNR performance, which requires looking at the provided table to infer the exact information needed.","Intention: Seeking information about a specific warning related to VoNR performance impact.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: VoNR, performance impact, warning"
+"What is the default value for the telecom parameter ""TC"" in VoNR gnodeB configuration, and how does it affect the performance of RTP packets?","**Classification:** Direct
+
+**Explanation:** The question asks for a specific factual answer regarding the default value of the ""TC"" parameter in VoNR gnodeB configuration. It is clear that the user expects an immediate and precise response about the default value and its impact on RTP packet performance, without requiring further analysis or interpretation.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: VoNR, gnodeB configuration, TC parameter, RTP packets"
+"What is the average Service Wireline Mean Opinion Score (MOS) in VoNR gnodeB configuration, and what does it indicate about the quality of service?","**Classification:** Reasoning
+
+**Explanation:** The question requires an analysis of the MOS value to understand its implications on the quality of service. It asks for both a factual answer (average MOS value) and an interpretation of what the score indicates, which involves understanding the context of VoNR gnodeB configuration and its relationship with network quality. This type of question demands logical deduction and problem-solving skills to provide a comprehensive answer.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: Service Wireline Mean Opinion Score (MOS), VoNR, gnodeB configuration, quality of service"
+"What is the relationship between the iBLER DL(%) and rBLER DL(%) values in VoNR gnodeB configuration, and what do they indicate about packet loss rates?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the underlying concepts and relationships between the iBLER DL(%) and rBLER DL(%) values. It asks for a detailed explanation of their relationship and what they indicate about packet loss rates, which involves analysis and logical deduction rather than simply providing a factual answer.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: iBLER DL(%), rBLER DL(%) values, VoNR gnodeB configuration, packet loss rates"
+What is the impact of varying tReassemblyDl values on RTP packet loss rates and jitter in VoNR gnodeB configuration?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the relationship between different parameters (tReassemblyDl) and their effects on network performance metrics (RTP packet loss rates and jitter). It demands analysis of how changes to one parameter might impact others, indicating a need for logical deduction and problem-solving.","Intention: Seeking information about the impact of varying tReassemblyDl values on RTP packet loss rates and jitter in VoNR gnodeB configuration.
+
+Classification: Informational Query
+
+Complexity: Complex
+
+Key Components: tReassemblyDl, RTP packet loss rates, jitter, VoNR, gnodeB"
+"What is the relationship between the iBLER UL(%) and rBLER UL(%) values in VoNR gnodeB configuration, and what do they indicate about packet loss rates in the uplink direction?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the technical terms ""iBLER UL(%)"" and ""rBLER UL(%)"", as well as their relationship to packet loss rates in the uplink direction. It also implies a need for analysis of how these values are used in VoNR gnodeB configuration, which suggests that the answer cannot be provided without some technical knowledge or explanation. The question is not asking for a simple fact, but rather seeks an understanding of the underlying concepts and their implications.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: iBLER UL(%), rBLER UL(%) values, VoNR gnodeB configuration, packet loss rates in uplink direction"
+What is the purpose of the Down Link Data Notification (DDN) in a 5G implementation?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific and factual answer about the purpose of DDN in a 5G implementation, without requiring any additional context or analysis. It is a straightforward inquiry that expects an immediate and clear response.","**Intention**: Seeking information about a specific telecom technology.
+
+**Classification**: Informational Query
+
+**Complexity**: Simple
+
+**Key Components**: Down Link Data Notification (DDN), 5G implementation, latency."
+What does the term 'Enhanced Voice Service' (EVS) refer to in the context of 5G?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for a factual definition of ""Enhanced Voice Service"" (EVS). It expects an immediate answer, which is a clear and concise explanation of what EVS refers to in the context of 5G. There's no ambiguity or need for interpretation, making it a direct question.","Intention: Informational
+Classification: Informational
+Complexity: Simple
+Key Components: 5G, Enhanced Voice Service (EVS)"
+What is the significance of 'Mean Opinion Score' (MOS) in a telecommunication system?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific definition or explanation of ""Mean Opinion Score"" (MOS), which implies seeking an immediate and factual answer. MOS is a widely used metric in telecommunications to evaluate the quality of voice services, and providing its significance would be a straightforward response.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: Mean Opinion Score (MOS), telecommunication system, 5G technology"
+What does the term 'Paging Procedure Failure' (PPF) refer to in a 5G implementation?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and expects an immediate factual answer. It asks for a definition of a specific term (""Paging Procedure Failure"" or PPF), which can be provided directly without requiring additional context, analysis, or interpretation.","**Intention**: Seeking information about a specific technical term.
+
+**Classification**: Clarification Query
+
+**Complexity**: Simple
+
+**Key Components**: 5G, Paging Procedure Failure (PPF)"
+What role does the 'Secondary Gateway' (SGW) play in a 5G implementation?,"**Classification:** Direct
+
+**Explanation:** This question is direct because it asks for a specific and factual answer about the role of the ""Secondary Gateway"" (SGW) in a 5G implementation. The term 'Direct' implies that the question seeks an immediate, clear-cut response without requiring interpretation or analysis beyond identifying the function of SGW.","Intention: Informational
+Classification: Informational
+Complexity: Simple
+Key Components: 5G, Secondary Gateway (SGW)"
+What is the purpose of Release-With-Redirect from LTE to NR SA?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific technical term and its purpose, which can be answered with a straightforward definition. It does not require interpretation or analysis of multiple factors, making it a direct question.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: Release-With-Redirect, LTE, NR SA, 5G"
+What is Bandwidth Triggered Inter-System Handover (BWTISHO)?,"**Classification:** Direct
+
+**Explanation:** The question asks for the definition or explanation of a specific term (""Bandwidth Triggered Inter-System Handover (BWTISHO"")), which implies seeking an immediate and factual answer. It does not require interpretation, analysis, or logical deduction to provide an answer.","Intention: Informational
+Classification: Informational Query
+Complexity: Simple
+Key Components: Bandwidth Triggered Inter-System Handover (BWTISHO), 5G technology"
+What is the purpose of Intra-Frequency PCell Handover SA?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for a specific piece of information about ""Intra-Frequency PCell Handover SA"". It expects an immediate and factual answer, which is the definition or purpose of this term. There's no ambiguity or need for interpretation to provide a clear response.","Intention: Seeking information
+Classification: Informational Query
+Complexity: Simple
+Key Components: Intra-Frequency PCell Handover SA, 5G"
+What is the purpose of Release-With-Redirect from NR SA to LTE?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific technical term (""Release-With-Redirect"") and its purpose in a particular context (NR SA to LTE). It expects an immediate and factual answer, making it a direct question.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: Release-With-Redirect, NR SA, LTE"
+What is the purpose of Intra-Frequency PCell Handover SA?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for a specific piece of information about ""Intra-Frequency PCell Handover SA"". It expects an immediate and factual answer, which is the definition or purpose of this term. There's no ambiguity or need for interpretation to provide a clear response.","Intention: Seeking information
+Classification: Informational Query
+Complexity: Simple
+Key Components: Intra-Frequency PCell Handover SA, 5G"
+What is the purpose of the MO Class parameter McpcPCellProfileUeCfg.rsrpCandidateB2?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and seeks a factual answer about the specific purpose of the MO Class parameter. It does not require interpretation or analysis, making it a direct question that can be answered with a clear definition or explanation of its function.","Intention: Seeking information about a specific telecom parameter.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: MO Class, McpcPCellProfileUeCfg.rsrpCandidateB2, 5G"
+What are the threshold values for detecting critical coverage in terms of RSRP A2 measurement report criteria?,"**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for specific numerical values (thresholds) related to a technical metric (RSRP A2). It expects an immediate and factual answer, making it a direct question.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: RSRP A2 measurement report criteria, critical coverage, 5G technology"
+What is the role of IRAT Handover with Event B2 in VoNR Mobility Connected Mode Procedures?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific technical detail (""What is the role..."") about a particular procedure (IRAT Handover with Event B2), indicating that it expects an immediate and factual answer. There's no ambiguity or need for interpretation, making it a direct question.","**Intention**: Seeking factual data or explanations
+**Classification**: Informational Query
+**Complexity**: Simple
+**Key Components**: IRAT Handover, Event B2, VoNR Mobility Connected Mode Procedures"
+What happens when the MO Class parameter McpcPCellProfileUeCfg.rsrpCandidateB2 is used in VoNR Mobility Connected Mode Procedures?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of specific technical parameters and their implications on network behavior. It involves analyzing the role of the MO Class parameter McpcPCellProfileUeCfg.rsrpCandidateB2 in VoNR Mobility Connected Mode Procedures, which suggests a need for logical deduction and knowledge of related concepts to provide a comprehensive answer.
+
+In this classification, the question is not directly asking for a simple fact (like ""What is the current network speed?"") or an explicit statement (""Is the network behaving slower today?""). Instead, it requires a deeper understanding of technical parameters and their interactions within the context of VoNR Mobility Connected Mode Procedures.","Intention: Seeking information about a specific technical aspect of VoNR Mobility Connected Mode Procedures.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: McpcPCellProfileUeCfg.rsrpCandidateB2, VoNR Mobility Connected Mode Procedures"
+What are the conditions required for IRAT Handover with Event B2 to occur in VoNR Mobility Connected Mode Procedures?,"**Classification:** Reasoning
+
+**Explanation:** This question requires understanding of specific technical procedures and protocols (IRAT Handover, Event B2, VoNR Mobility) and their interactions. It demands analysis of the conditions under which these procedures occur, rather than simply providing a factual answer or seeking a straightforward explanation. The question implies a need for logical deduction and understanding of complex network processes to arrive at an accurate answer.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: IRAT Handover, Event B2, VoNR Mobility Connected Mode Procedures"
+"What is the configuration option for VOLTE in Option 3x that utilizes EN-DC (NSA) and CS Fallback, as mentioned in the troubleshooting tips?","**Classification:** Direct
+
+**Explanation:** The question is straightforward and asks for a specific configuration option. It expects an immediate and factual answer regarding the VOLTE configuration, without requiring interpretation or analysis of multiple factors.","Intention: Seeking information about a specific configuration option for VOLTE.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: VOLTE, EN-DC (NSA), CS Fallback"
+"What is the role of SRVCC in the VOLTE configuration option for Option 3x, as described in the troubleshooting tips?","**Classification:** Direct
+
+**Explanation:** The question asks for a specific technical detail about SRVCC (Session Relocation Via Call Forwarding) in relation to VOLTE (Voice over LTE) configuration. It expects an immediate and factual answer regarding the role of SRVCC, without requiring interpretation or analysis of multiple factors.","Intention: Seeking information about telecom services and technologies.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: SRVCC, VOLTE configuration option, 5G technology."
+"What is the purpose of CS Fallback in the VOLTE configuration option for Option 3x, as described in the troubleshooting tips?","**Classification:** Direct
+
+**Explanation:** The question asks for a specific piece of information (""the purpose"") about a particular configuration option (""CS Fallback in the VOLTE configuration option""), without requiring any additional context or analysis. It expects a straightforward answer that can be provided based on existing knowledge.","Intention: Seeking information about a specific telecom configuration option.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: CS Fallback, VOLTE configuration option, 5G technology."
+"What is the significance of EN-DC (NSA) in the VOLTE configuration option for Option 3x, as described in the troubleshooting tips?","**Classification:** Indirect
+
+**Explanation:** The question asks about the significance of a specific configuration option (""EN-DC (NSA)"") within a broader context (""VOLTE configuration option for Option 3x""), which implies that the exact details or implications of this option are not immediately clear. To answer this question, one would need to understand the VOLTE configuration options and their purposes, as well as the specific role of EN-DC (NSA) in those configurations.","Intention: Seeking clarification on a specific technical term
+Classification: Clarification Query
+Complexity: Simple
+Key Components: EN-DC (NSA), VOLTE, Option 3x"
+"What is the impact of EN-DC (NSA) on the VOLTE configuration option for Option 3x, as described in the troubleshooting tips?","**Classification:** Indirect
+
+**Explanation:** The question asks about the impact of a specific network configuration option (""EN-DC (NSA)"") on another configuration option (""VOLTE configuration option""), which implies that it wants to know if this configuration affects the VOLTE option. It does not directly ask for the fact itself, but rather its effect or consequence, making it an indirect question.","Intention: Seeking clarification on a specific technical configuration option.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: EN-DC (NSA), VOLTE, Option 3x, troubleshooting tips."
+What is the default setting for the UE Group Selection Profile in VoNR operations?,"**Classification:** Direct
+
+**Explanation:** This question is direct because it asks for a specific, factual answer regarding the default setting for a particular parameter (UE Group Selection Profile) in a specific context (VoNR operations). The expected response should provide a clear and concise definition or value of this setting.","Intention: Seeking factual data or explanations
+Classification: Informational Query
+Complexity: Simple
+Key Components: UE Group Selection Profile, VoNR operations, 5G technology"
+What is the recommended value for the tWaitForRrcReestRequest parameter in VoNR operations?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific numerical value (""recommended value"") without any ambiguity or interpretation required. It seeks an immediate and factual answer, making it a direct question.","Intention: Seeking information
+Classification: Informational Query
+Complexity: Simple
+Key Components: tWaitForRrcReestRequest, VoNR operations, telecom services"
+What is the Admission Control method recommended for MO in VoNR operations?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific technical detail (""Admission Control method"") related to a particular technology (""MO in VoNR operations""), implying that the expected answer will be a factual, immediate response. There is no ambiguity or need for interpretation beyond identifying the correct technical term.","Intention: Seeking information
+Classification: Informational Query
+Complexity: Simple
+Key Components: Admission Control, MO, VoNR operations"
+What is the recommended value for the rrcEmergencyPrio parameter in VoNR operations?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific value (""recommended"") and provides context about its use (""VoNR operations""), indicating that it expects a factual answer. There's no ambiguity or need for interpretation, making it a direct question.","Intention: Seeking information
+Classification: Informational Query
+Complexity: Simple
+Key Components: rrcEmergencyPrio, VoNR operations, parameter value recommendation"
+What is the baseline setting for the MO in VoNR operations?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific, factual answer regarding the baseline setting for the Mobility Management (MO) in Voice over Narrowband Radio (VoNR) operations. It expects an immediate and clear response without requiring interpretation or analysis of multiple factors.","Intention: Seeking information
+Classification: Informational Query
+Complexity: Simple
+Key Components: MO, VoNR, operations"
+What is the primary purpose of FAJ 121 5293 NR Radio Resource Partitioning (RRP) in network slicing?,"**Classification:** Direct
+
+**Explanation:** The question asks for a specific piece of information about the ""FAJ 121 5293 NR Radio Resource Partitioning"" without any ambiguity or need for interpretation. It seeks a factual answer regarding the primary purpose of this technology, which is a clear and direct query.","Intention: Seeking information about a specific telecom technology
+Classification: Informational Query
+Complexity: Simple
+Key Components: FAJ 121 5293 NR Radio Resource Partitioning, network slicing, radio resource partitioning"
+How does the RAN scheduler ensure that assigned resource shares are maintained during high load situations?,"**Classification:** Reasoning
+
+**Explanation:** This question requires understanding the inner workings of the RAN (Radio Access Network) scheduler and its decision-making process. It involves analyzing how the scheduler ensures fair sharing of resources during high load situations, which implies a deeper understanding of the system's behavior and potential trade-offs involved in resource allocation. The question does not simply seek a factual answer but rather requires logical deduction and analysis to understand the scheduler's mechanisms and their impact on resource sharing.","Intention: Seeking information about telecom technologies and their implementation.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: RAN scheduler, resource sharing, high load situations, 5G technology."
+"What is the significance of monitoring relevant throughput and resource utilization KPIs on slice, service, and partition levels?","**Classification:** Indirect
+
+**Explanation:** Although the question asks about specific metrics (throughput and resource utilization), it implies a broader context of network performance and management. The mention of ""slice,"" ""service,"" and ""partition"" levels suggests that the question is related to network slicing, which is a complex topic in telecom networks. The indirect nature of the question lies in its focus on the significance of monitoring these metrics rather than just providing a factual answer about their values or definitions.","**Intention**: Seeking information about telecom services and technologies.
+
+**Classification**: Informational Query
+
+**Complexity**: Simple
+
+**Key Components**: Throughput, resource utilization, slice, service, partition levels."
+How does the distribution of UpLink (UL) and DownLink (DL) spectrum resources to bearers associated with partitions in an NR Cell work?,"**Classification:** Reasoning
+
+**Explanation:** The question requires a detailed understanding of the underlying mechanisms and technical specifications involved in the distribution of spectrum resources. It involves analyzing the relationships between different components, such as UL/DL spectrum allocation, bearer associations, and partitioning in an NR Cell. To provide a comprehensive answer, one needs to consider various factors, including network architecture, radio resource management, and 5G technology specifics. The question does not simply seek a factual answer but rather requires logical deduction and analysis of the technical aspects involved.","Intention: Informational Query
+Classification: Informational
+Complexity: Simple
+Key Components: UpLink (UL), DownLink (DL) spectrum resources, NR Cell, partitions"
+What is the importance of homogeneous configuration of partition shares across all cells in a geographical area?,"**Classification:** Reasoning
+
+**Explanation:** This question requires logical deduction and understanding of network architecture. The concept of ""homogeneous configuration"" implies that the configuration of partition shares should be consistent across all cells, which suggests a need for analysis of network design and implementation. The question does not ask for a straightforward fact but rather an explanation of why homogeneous configuration is important, indicating a reasoning-based classification.","Intention: Seeking clarification on a specific technical aspect of telecom services.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: Homogeneous configuration, partition shares, cells in a geographical area."
+"What are the recommended settings for epsFbAtSessionSetup, and what impact do they have on VoNR call establishment?","**Classification:** Reasoning
+
+**Explanation:** The question requires understanding the implications of different settings for epsFbAtSessionSetup on VoNR (Voice over Narrowband Radio) call establishment. It involves analyzing the relationship between these settings and the outcome, rather than simply providing a list of recommended values or their direct effects.","Intention: Seeking information and clarification on specific settings and their impact.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: epsFbAtSessionSetup, VoNR call establishment, 5G technology."
+"What happens when epsFbAtSessionSetup is set to INACTIVE, and what impact does it have on VoNR call establishment?","**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the specific parameter (epsFbAtSessionSetup) and its implications on VoNR (Voice over Narrowband Radio) call establishment. It involves analyzing the relationship between this parameter and the outcome, which is not a straightforward fact but rather a logical deduction based on the context of VoNR technology.
+
+In other words, the question asks for an explanation or analysis of how setting epsFbAtSessionSetup to INACTIVE affects VoNR call establishment, indicating that it falls under the category of Reasoning.","Intention: Seeking information about a specific technical aspect of telecom services.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: epsFbAtSessionSetup, VoNR, INACTIVE, call establishment"
+What is the impact of setting epsFbAtSessionSetup to INACTIVE on non-VoNR capable UE VoNR call establishment?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the technical implications of setting a specific parameter (epsFbAtSessionSetup) on network behavior, particularly in relation to VoNR (Voice over Non-standalone Radio) call establishment. It involves analyzing the interaction between this parameter and the capabilities of non-VoNR capable UE (User Equipment), which suggests that a logical deduction or problem-solving approach is needed to provide an accurate answer.","Intention: Seeking clarification on a specific technical aspect of telecom services.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: epsFbAtSessionSetup, VoNR, UE, VoNR call establishment"
+"What is the recommended setting for epsFbAtSessionSetup, and why is it important for VoNR call establishment?","**Classification:** Reasoning
+
+**Explanation:** This question requires understanding the context of VoNR (Voice over Narrowband Radio) call establishment and the specific parameter ""epsFbAtSessionSetup"". The user is not asking for a straightforward fact but rather seeking guidance on a recommended setting and its importance. To provide an accurate answer, one needs to consider the technical aspects of VoNR, network configuration, and the role of this parameter in ensuring successful call setup.","Intention: Seeking information and clarification on a specific technical setting.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: epsFbAtSessionSetup, VoNR call establishment, 5G technology."
+What is the impact of replacing McfbCellProfile.epsFbAtSessionSetup with McfbCellProfileUeCfg.epsFbAtSessionSetup on VoNR call establishment?,"**Classification:** Reasoning
+
+**Explanation:** The question requires an understanding of the technical implications of changing a specific configuration parameter (McfbCellProfile.epsFbAtSessionSetup) on the establishment of Voice over Narrowband Radio (VoNR) calls. It involves analyzing the relationship between the configuration and the call setup process, which is not a straightforward fact but rather a logical deduction that requires knowledge of network protocols and VoNR architecture.","Intention: Seeking clarification on a specific technical aspect of VoNR call establishment.
+
+Classification: Clarification Query
+
+Complexity: Simple
+
+Key Components: McfbCellProfileUeCfg, McfbCellProfile.epsFbAtSessionSetup, VoNR"
+What are the two main reasons why inter-site anchoring is a powerful tool in extending 5G usage?,"**Classification:** Reasoning
+
+**Explanation:** This question requires logical deduction and analysis to infer the exact reasons behind the effectiveness of inter-site anchoring. It's not asking for a straightforward fact, but rather understanding the underlying principles or factors that contribute to its power in extending 5G usage. The question implies a need for deeper knowledge about the topic, making it a reasoning question.","**Intention**: Seeking information about a specific topic
+**Classification**: Informational Query
+**Complexity**: Simple
+**Key Components**: Inter-site anchoring, 5G usage"
+What are the implications of losing the 5G service during an LTE handover if inter-site anchoring is not defined?,"**Classification:** Reasoning
+
+**Explanation:** The question requires understanding the consequences of a specific event (losing 5G service during an LTE handover) and analyzing its impact on network operations. It involves considering the absence of inter-site anchoring, which implies that the questioner needs to think critically about how this omission might affect the network's behavior in such a scenario. The answer will likely require explaining the potential effects on network performance, security, or user experience, making it a reasoning question.","Intention: Seeking information about the implications of losing 5G service during an LTE handover.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: 5G, LTE, Handover, Inter-site anchoring"
+What are the key considerations for simulating scheduling of LTE and NR users on shared resources?,"**Classification:** Reasoning
+
+**Explanation:** This question requires logical deduction and analysis of multiple factors to provide an answer. It involves understanding the complexities of simulating scheduling of LTE and NR users on shared resources, which implies considering various technical aspects such as network architecture, resource allocation, and user behavior. The question does not seek a straightforward fact or definition but rather a nuanced explanation of key considerations, making it a reasoning question.","Intention: Seeking information on technical aspects of LTE and NR users on shared resources.
+
+Classification: Informational Query
+
+Complexity: Simple
+
+Key Components: LTE, NR, Shared Resources"

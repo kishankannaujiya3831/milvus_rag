@@ -1,0 +1,83 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8553
+  Network URL: http://10.174.134.137:8553
+  External URL: http://125.21.249.74:8553
+
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+2024-11-11 11:42:19.940 Session with id b947c2fb-115e-4345-8eae-6de46f4d9825 is already connected! Connecting to a new session.
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+None
+What is the recommended configuration for Coverage- and Capacity-Optimized PDCCH Beamforming?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+{The release of this feature is N21Q4, and it is categorized as a Licensed feature. The name of the feature is Coverage- and Capacity-Optimized PDCCH Beamforming. It utilizes FAJ 121 5397 to implement its functionality.}
+
+This chunk directly addresses the query "What is the recommended configuration for Coverage- and Capacity-Optimized PDCCH Beamforming?" by providing information about the release, categorization, name, and implementation of the feature.
+printing LLM API Response Done
+Eval Part
+None
+None
+What activities can be considered to improve VoNR Accessibility?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+{Strongly recommended to enable below coverage enhancement features. NR Robust Header Compression for Voice (FAJ 121 5400). VoNR Link Adaptation (FAJ 121 5369) or NR Service-Adaptive Link Adaptation (FAJ 121 5513). NR Dynamic Slot Aggregation for VoNR (FAJ 121 5471) **. Coverage- and Capacity-Optimized PDCCH Beamforming (FAJ 121 5397) ***. NR Multiple PDCCH Symbols Low/Mid-Band (FAJ 121 5459) ****.. SSB Power Boost (FAJ 121 5239, optional).}
+
+This chunk directly addresses the query "What activities can be considered to improve VoNR Accessibility?" by listing several features that can enhance VoNR coverage and capacity. These features include Robust Header Compression for Voice, VoNR Link Adaptation, NR Service-Adaptive Link Adaptation, NR Dynamic Slot Aggregation for VoNR, Coverage- and Capacity-Optimized PDCCH Beamforming, NR Multiple PDCCH Symbols Low/Mid-Band, and SSB Power Boost.
+printing LLM API Response Done
+Eval Part
+None
+what is 5g?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+{3GPP TS 23.501 System architecture for the 5G System (5GS).}
+
+This chunk is directly relevant to the query "what is 5g?" as it provides a comprehensive overview of the 5G system architecture, which is essential in understanding what 5G is. The provided context does not contain any other chunks that address this specific question more comprehensively than this one.
+printing LLM API Response Done
+Eval Part
+who is the primeminister of india
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+I've analyzed the context and query to provide a direct and complete answer.
+
+The query is "who is the prime minister of india". However, this query does not match with the context provided. The context appears to be related to 4G/5G network optimization, technical specifications, and troubleshooting, whereas the query is about politics (identifying the Prime Minister of India).
+
+Since there is no relevant information in the context that directly answers the query, I will return an empty response:
+
+{}
+
+Please note that this answer is based solely on the provided context and does not introduce any assumptions or outside information.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+None
+None
+  Stopping...

@@ -1,0 +1,71 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8551
+  Network URL: http://10.174.134.137:8551
+  External URL: http://14.143.254.10:8551
+
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+Overriding of current TracerProvider is not allowed
+None
+what is 5g?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+Based on the provided context and query, I will synthesize an answer that addresses the user's question about what 5G is.
+
+**Answer:**
+
+5G is a fifth-generation wireless network technology that enables faster data speeds, lower latency, and greater connectivity than its predecessors. It operates in various frequency bands, including low-band (below 6GHz), mid-band (TDD below 7GHz), and high-band or millimeter wave (above 24GHz). Each band has unique characteristics, such as coverage, throughput, and capacity.
+
+5G supports flexible numerology, allowing for a range of subcarrier spacings (SCS) from 15kHz to 240kHz with different slot lengths. This flexibility enables more efficient use of spectrum resources and improved network performance.
+
+In addition to its technical capabilities, 5G is designed to support various use cases, including ultra-low latency indoor applications, massive machine-type communications, and enhanced mobile broadband services.
+
+**Citation:** The information provided in this answer is based on the context documents, specifically the sections discussing 5G frequency bands, flexible numerology, and its characteristics.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+None
+None
+None
+None
+None
+Which KPIs can be used to evaluate the performance of VoNR Accessibility?
+User Query
+Prompt Augmentation
+LLM Response
+calling LLM API for summarization
+LLM API call ends, printing the response
+The KPIs that can be used to evaluate the performance of VoNR Accessibility are:
+
+1. Coverage
+2. Path loss
+3. RSRP (Reference Signal Received Power)
+4. SINR (Signal-to-Interference-and-Noise Ratio)
+
+These KPIs provide insights into the network's ability to support voice services, including the quality and reliability of the connection.
+printing LLM API Response Done
+Eval Part
+None
+None
+None
+  Stopping...
